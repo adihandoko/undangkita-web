@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Undangan Digital - UndangKita</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts: Cormorant Garamond (Serif Elegan) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            display: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            gold: {
+              100: '#fdfbf7',
+              200: '#f7f1e5',
+              300: '#eedfbe',
+              500: '#c5a059',
+              600: '#b08b43',
+              700: '#8e6c2d',
+            },
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-serif-title {
+      font-family: 'Playfair Display', serif;
+    }
+    .font-serif-body {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    /* Subtle background floral/geometric texture */
+    .bg-pattern {
+      background-color: #faf8f5;
+      background-image: radial-gradient(#dfd7ca 0.75px, transparent 0.75px), radial-gradient(#dfd7ca 0.75px, #faf8f5 0.75px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+    }
+    /* Smooth entrance animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-pattern text-stone-800 antialiased min-h-screen selection:bg-amber-600 selection:text-white">
+
+  <!-- COVER SCREEN / MODAL PEMBUKA UNDANGAN -->
+  <div id="cover-screen" class="fixed inset-0 z-50 bg-stone-900/95 flex flex-col items-center justify-center p-6 text-center text-white backdrop-blur-md transition-all duration-700">
+    <div class="max-w-md w-full bg-stone-900/80 border border-amber-500/30 p-8 sm:p-10 rounded-3xl shadow-2xl relative overflow-hidden backdrop-blur-xl">
+      
+      <!-- Ornamen Sudut -->
+      <div class="absolute top-3 left-3 text-amber-400/40 text-xl"><i class="fa-solid fa-feather"></i></div>
+      <div class="absolute top-3 right-3 text-amber-400/40 text-xl transform scale-x-[-1]"><i class="fa-solid fa-feather"></i></div>
+      <div class="absolute bottom-3 left-3 text-amber-400/40 text-xl transform scale-y-[-1]"><i class="fa-solid fa-feather"></i></div>
+      <div class="absolute bottom-3 right-3 text-amber-400/40 text-xl transform scale-[-1]"><i class="fa-solid fa-feather"></i></div>
+
+      <div class="inline-block px-4 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-medium tracking-widest uppercase mb-4">
+        Undangan Resmi
+      </div>
+
+      <p class="text-xs uppercase tracking-widest text-amber-200/80 font-medium mb-1" id="cover-keperluan">
+        Tasyakuran & Syukuran
+      </p>
+
+      <h1 class="text-3xl sm:text-4xl font-serif-title font-bold text-amber-100 mb-6 leading-snug" id="cover-title">
+        Dimas & Anisa
+      </h1>
+
+      <div class="my-6 py-4 px-5 bg-stone-800/80 border border-stone-700/80 rounded-2xl">
+        <p class="text-xs text-stone-400 mb-1">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+        <p class="text-lg font-bold text-amber-300" id="cover-tamu">Tamu Undangan</p>
+      </div>
+
+      <p class="text-xs text-stone-400 mb-8 italic">
+        "Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir dan memberikan doa restu."
+      </p>
+
+      <button id="btn-open" onclick="openInvitation()" class="inline-flex items-center gap-3 px-8 py-3.5 bg-gradient-to-r from-amber-600 via-amber-500 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-stone-950 font-bold rounded-2xl shadow-xl shadow-amber-600/30 transition transform hover:scale-105 active:scale-95 duration-200 text-sm">
+        <i class="fa-solid fa-envelope-open text-base"></i>
+        <span>Buka Undangan</span>
+      </button>
+
+      <div class="mt-6 text-[11px] text-stone-500">
+        Mohon maaf bila ada kesalahan penulisan nama/gelar
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTAINER UTAMA UNDANGAN -->
+  <main class="max-w-xl mx-auto min-h-screen bg-white/95 shadow-2xl border-x border-stone-200 relative pb-24">
+    
+    <!-- TOP HEADER / ORNAMEN -->
+    <div class="pt-12 pb-8 px-6 text-center border-b border-amber-100 bg-gradient-to-b from-amber-50/60 to-white relative">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-amber-100 flex items-center justify-center text-amber-700 text-xl border border-amber-200 shadow-sm">
+        <i class="fa-solid fa-heart text-base"></i>
+      </div>
+      <p class="text-xs font-bold uppercase tracking-widest text-amber-700" id="main-keperluan-badge">
+        Tasyakuran & Acara
+      </p>
+      <h2 class="text-xs text-stone-500 tracking-wider mt-1 uppercase" id="main-keperluan-sub">
+        Walimatul 'Ursy
+      </h2>
+    </div>
+
+    <!-- HERO / TITLE & NAMA ACARA -->
+    <section class="py-12 px-6 text-center">
+      <div class="inline-flex items-center gap-2 text-stone-400 text-xs uppercase tracking-widest mb-3">
+        <span>—</span>
+        <span>The Joyful Celebration</span>
+        <span>—</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl font-serif-title font-bold text-stone-900 leading-tight mb-4" id="main-title">
+        Dimas & Anisa
+      </h1>
+
+      <p class="text-stone-600 text-sm leading-relaxed max-w-md mx-auto mb-6 font-serif-body text-lg italic">
+        "Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya."
+      </p>
+
+      <div class="inline-block bg-amber-50 border border-amber-200/80 rounded-2xl px-6 py-3 text-center shadow-sm">
+        <span class="text-xs text-stone-500 block">Spesial Mengundang:</span>
+        <span class="text-base font-bold text-amber-900" id="main-tamu">Tamu Undangan</span>
+      </div>
+    </section>
+
+    <!-- SECTION 1: DATA WAKTU ACARA & COUNTDOWN -->
+    <section class="py-10 px-6 bg-gradient-to-b from-amber-50/40 via-stone-50 to-amber-50/30 border-y border-amber-100">
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-amber-600 text-white mb-2 shadow-md">
+          <i class="fa-regular fa-calendar-check text-base"></i>
+        </div>
+        <h3 class="text-2xl font-serif-title font-bold text-stone-900">Waktu & Jadwal Acara</h3>
+        <p class="text-xs text-stone-500">Catat tanggalnya dan jangan sampai terlewat</p>
+      </div>
+
+      <!-- KARTU DETAIL WAKTU -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-amber-200/60 text-center mb-6 relative overflow-hidden">
+        <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-amber-100 rounded-full opacity-50 -z-0"></div>
+
+        <div class="relative z-10">
+          <div class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
+            Hari & Tanggal
+          </div>
+          
+          <div class="text-2xl sm:text-3xl font-serif-title font-bold text-stone-900 mb-2" id="main-waktu-tanggal">
+            Minggu, 20 Desember 2026
+          </div>
+
+          <div class="flex items-center justify-center gap-2 text-stone-600 text-sm font-semibold mb-6">
+            <i class="fa-regular fa-clock text-amber-600"></i>
+            <span id="main-waktu-jam">Pukul 09.00 - 13.00 WIB</span>
+          </div>
+
+          <!-- COUNTDOWN TIMER -->
+          <div class="pt-6 border-t border-stone-100">
+            <p class="text-xs font-semibold text-stone-400 uppercase tracking-widest mb-3">Menuju Hari Acara</p>
+            <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center max-w-xs mx-auto">
+              <div class="bg-stone-900 text-white p-2.5 rounded-2xl shadow-sm">
+                <span class="text-xl sm:text-2xl font-black block text-amber-300" id="cd-days">00</span>
+                <span class="text-[10px] text-stone-400 uppercase font-medium">Hari</span>
+              </div>
+              <div class="bg-stone-900 text-white p-2.5 rounded-2xl shadow-sm">
+                <span class="text-xl sm:text-2xl font-black block text-amber-300" id="cd-hours">00</span>
+                <span class="text-[10px] text-stone-400 uppercase font-medium">Jam</span>
+              </div>
+              <div class="bg-stone-900 text-white p-2.5 rounded-2xl shadow-sm">
+                <span class="text-xl sm:text-2xl font-black block text-amber-300" id="cd-minutes">00</span>
+                <span class="text-[10px] text-stone-400 uppercase font-medium">Menit</span>
+              </div>
+              <div class="bg-stone-900 text-white p-2.5 rounded-2xl shadow-sm">
+                <span class="text-xl sm:text-2xl font-black block text-amber-300" id="cd-seconds">00</span>
+                <span class="text-[10px] text-stone-400 uppercase font-medium">Detik</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADD TO GOOGLE CALENDAR -->
+          <div class="mt-6">
+            <a id="btn-calendar" href="#" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-xl text-xs font-semibold transition border border-stone-300/80">
+              <i class="fa-regular fa-calendar-plus text-amber-600"></i>
+              <span>Simpan ke Google Calendar</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: DATA TEMPAT & LOKASI -->
+    <section class="py-10 px-6">
+      <div class="text-center mb-6">
+        <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-amber-600 text-white mb-2 shadow-md">
+          <i class="fa-solid fa-location-dot text-base"></i>
+        </div>
+        <h3 class="text-2xl font-serif-title font-bold text-stone-900">Lokasi Acara</h3>
+        <p class="text-xs text-stone-500">Petunjuk tempat dan peta lokasi</p>
+      </div>
+
+      <div class="bg-stone-50 rounded-3xl p-6 sm:p-8 border border-stone-200 text-center">
+        <h4 class="text-xl font-bold text-stone-900 mb-2 font-serif-title" id="main-lokasi-nama">
+          Gedung Puri Graha Kencana
+        </h4>
+        <p class="text-sm text-stone-600 mb-6 leading-relaxed max-w-sm mx-auto" id="main-lokasi-alamat">
+          Jl. Gatot Subroto Kav. 52, RT.02 / RW.04, Jakarta Selatan, DKI Jakarta
+        </p>
+
+        <a id="btn-maps" href="https://maps.google.com" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-stone-900 hover:bg-stone-800 text-white rounded-xl text-xs font-bold shadow-md transition transform hover:scale-105 duration-150">
+          <i class="fa-solid fa-diamond-turn-right text-amber-400"></i>
+          <span>Buka Google Maps</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 3: KONFIRMASI KEHADIRAN (RSVP) VIA WHATSAPP -->
+    <section class="py-10 px-6 bg-stone-50 border-t border-stone-200">
+      <div class="text-center mb-6">
+        <h3 class="text-2xl font-serif-title font-bold text-stone-900">Konfirmasi Kehadiran</h3>
+        <p class="text-xs text-stone-500">Beritahu kami apakah Anda dapat hadir</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-stone-700 mb-1">Nama Lengkap</label>
+          <input type="text" id="rsvp-name" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Masukkan nama Anda">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-stone-700 mb-1">Status Kehadiran</label>
+          <select id="rsvp-status" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs focus:ring-2 focus:ring-amber-500 focus:outline-none bg-white">
+            <option value="Hadir">Saya akan Hadir</option>
+            <option value="Ragu-ragu">Masih Ragu-ragu</option>
+            <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-stone-700 mb-1">Ucapan / Doa untuk Yang Berhajat</label>
+          <textarea id="rsvp-pesan" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-xs focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Tuliskan ucapan selamat atau doa restu..."></textarea>
+        </div>
+
+        <button onclick="sendRSVP()" class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold shadow-md flex items-center justify-center gap-2 transition">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Kirim Konfirmasi via WhatsApp</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- FOOTER UNDANGAN -->
+    <footer class="pt-10 pb-6 px-6 text-center text-xs text-stone-500 border-t border-stone-200">
+      <p class="font-serif-title text-base font-bold text-stone-800 mb-1" id="footer-title">
+        Dimas & Anisa
+      </p>
+      <p class="mb-6 text-[11px] text-stone-400">Atas doa dan kehadiran Anda, kami ucapkan terima kasih yang tulus.</p>
+      
+      <div class="pt-6 border-t border-stone-100 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-stone-400">
+        <span>Template Undangan Gratis • UndangKita.id</span>
+        <a href="/" class="text-indigo-600 hover:underline font-semibold flex items-center gap-1">
+          <i class="fa-solid fa-arrow-left text-[10px]"></i>
+          <span>Kembali ke Halaman Utama</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- TOOLBAR EDIT DATA CEPAT (Floating Bar untuk kustomisasi instan) -->
+    <div class="fixed bottom-4 left-1/2 transform -translate-x-1/2 z-40 w-11/12 max-w-md bg-stone-900/90 backdrop-blur-md text-white px-4 py-2.5 rounded-2xl shadow-2xl border border-stone-700 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="text-xs font-semibold">Mode Template</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="toggleEditModal()" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold rounded-lg text-xs transition flex items-center gap-1">
+          <i class="fa-solid fa-pen-to-square"></i>
+          <span>Ubah Data</span>
+        </button>
+        <button onclick="copyShareLink()" class="px-3 py-1.5 bg-stone-800 hover:bg-stone-700 text-stone-200 font-semibold rounded-lg text-xs transition flex items-center gap-1 border border-stone-700">
+          <i class="fa-solid fa-link"></i>
+          <span id="btn-copy-text">Salin Link</span>
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- MODAL EDIT DATA UNDANGAN (Memudahkan pengguna mengubah data acara langsung di browser) -->
+  <div id="modal-edit" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-6 max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200">
+      <div class="flex items-center justify-between pb-3 border-b border-stone-200 mb-4">
+        <div>
+          <h3 class="text-lg font-bold text-stone-900">Kustomisasi Data Undangan</h3>
+          <p class="text-xs text-stone-500">Ubah teks dan lihat hasilnya langsung di template</p>
+        </div>
+        <button onclick="toggleEditModal()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center text-sm font-bold">
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-3.5 text-xs">
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Title / Nama Tokoh / Pasangan</label>
+          <input type="text" id="input-title" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Dimas & Anisa">
+        </div>
+
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Keperluan / Kategori Acara</label>
+          <input type="text" id="input-keperluan" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Tasyakuran Pernikahan (Walimatul 'Ursy)">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold text-stone-700 mb-1">Hari & Tanggal Acara</label>
+            <input type="text" id="input-tanggal" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Minggu, 20 Desember 2026">
+          </div>
+          <div>
+            <label class="block font-semibold text-stone-700 mb-1">Waktu / Jam Acara</label>
+            <input type="text" id="input-jam" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Pukul 09.00 - 13.00 WIB">
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Tanggal ISO untuk Countdown (YYYY-MM-DD)</label>
+          <input type="date" id="input-iso-date" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="2026-12-20">
+        </div>
+
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Nama Tempat / Gedung</label>
+          <input type="text" id="input-tempat" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Gedung Puri Graha Kencana">
+        </div>
+
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Alamat Lengkap</label>
+          <textarea id="input-alamat" rows="2" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none">Jl. Gatot Subroto Kav. 52, RT.02 / RW.04, Jakarta Selatan, DKI Jakarta</textarea>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-stone-700 mb-1">Nama Tamu Default</label>
+          <input type="text" id="input-tamu" class="w-full px-3 py-2 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:outline-none" value="Tamu Undangan">
+        </div>
+      </div>
+
+      <div class="mt-6 pt-3 border-t border-stone-200 flex items-center justify-end gap-2">
+        <button onclick="toggleEditModal()" class="px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 font-semibold text-xs">
+          Batal
+        </button>
+        <button onclick="applyDataUpdate()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold text-xs shadow-md">
+          Terapkan Perubahan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Konfigurasi Target Nomor WhatsApp Pemilik Web
+    const OWNER_WHATSAPP = '6287855234536';
+
+    // State Data Acara
+    let eventData = {
+      title: 'Dimas & Anisa',
+      keperluan: "Tasyakuran Pernikahan (Walimatul 'Ursy)",
+      tanggal: 'Minggu, 20 Desember 2026',
+      jam: 'Pukul 09.00 - 13.00 WIB',
+      isoDate: '2026-12-20T09:00:00',
+      tempat: 'Gedung Puri Graha Kencana',
+      alamat: 'Jl. Gatot Subroto Kav. 52, RT.02 / RW.04, Jakarta Selatan, DKI Jakarta',
+      tamu: 'Tamu Undangan'
+    };
+
+    // Ambil Data dari URL Query Parameters (jika ada)
+    function loadFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('title')) eventData.title = params.get('title');
+      if (params.get('keperluan')) eventData.keperluan = params.get('keperluan');
+      if (params.get('tanggal')) eventData.tanggal = params.get('tanggal');
+      if (params.get('jam')) eventData.jam = params.get('jam');
+      if (params.get('tempat')) eventData.tempat = params.get('tempat');
+      if (params.get('alamat')) eventData.alamat = params.get('alamat');
+      if (params.get('to')) eventData.tamu = params.get('to');
+      if (params.get('tamu')) eventData.tamu = params.get('tamu');
+      if (params.get('date')) eventData.isoDate = params.get('date') + 'T09:00:00';
+    }
+
+    // Render Data ke Tampilan
+    function renderView() {
+      document.getElementById('page-title').innerText = eventData.title + ' - Undangan Digital';
+      document.getElementById('cover-title').innerText = eventData.title;
+      document.getElementById('cover-keperluan').innerText = eventData.keperluan;
+      document.getElementById('cover-tamu').innerText = eventData.tamu;
+
+      document.getElementById('main-title').innerText = eventData.title;
+      document.getElementById('main-keperluan-badge').innerText = eventData.keperluan;
+      document.getElementById('main-tamu').innerText = eventData.tamu;
+
+      document.getElementById('main-waktu-tanggal').innerText = eventData.tanggal;
+      document.getElementById('main-waktu-jam').innerText = eventData.jam;
+      document.getElementById('main-lokasi-nama').innerText = eventData.tempat;
+      document.getElementById('main-lokasi-alamat').innerText = eventData.alamat;
+      document.getElementById('footer-title').innerText = eventData.title;
+
+      // Update link Maps
+      const mapsQuery = encodeURIComponent(eventData.tempat + ' ' + eventData.alamat);
+      document.getElementById('btn-maps').href = 'https://www.google.com/maps/search/?api=1&query=' + mapsQuery;
+
+      // Update Google Calendar Link
+      const calTitle = encodeURIComponent(eventData.title + ' - ' + eventData.keperluan);
+      const calDetails = encodeURIComponent('Menghadiri ' + eventData.keperluan + ' ' + eventData.title + ' di ' + eventData.tempat);
+      const calLocation = encodeURIComponent(eventData.tempat + ', ' + eventData.alamat);
+      document.getElementById('btn-calendar').href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${calTitle}&details=${calDetails}&location=${calLocation}`;
+
+      // Update input form modal
+      document.getElementById('input-title').value = eventData.title;
+      document.getElementById('input-keperluan').value = eventData.keperluan;
+      document.getElementById('input-tanggal').value = eventData.tanggal;
+      document.getElementById('input-jam').value = eventData.jam;
+      document.getElementById('input-tempat').value = eventData.tempat;
+      document.getElementById('input-alamat').value = eventData.alamat;
+      document.getElementById('input-tamu').value = eventData.tamu;
+    }
+
+    // Fungsi Buka Amplop Cover
+    function openInvitation() {
+      const cover = document.getElementById('cover-screen');
+      cover.classList.add('opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        cover.style.display = 'none';
+      }, 700);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Modal Edit Data
+    function toggleEditModal() {
+      const modal = document.getElementById('modal-edit');
+      modal.classList.toggle('hidden');
+    }
+
+    function applyDataUpdate() {
+      eventData.title = document.getElementById('input-title').value.trim() || eventData.title;
+      eventData.keperluan = document.getElementById('input-keperluan').value.trim() || eventData.keperluan;
+      eventData.tanggal = document.getElementById('input-tanggal').value.trim() || eventData.tanggal;
+      eventData.jam = document.getElementById('input-jam').value.trim() || eventData.jam;
+      eventData.tempat = document.getElementById('input-tempat').value.trim() || eventData.tempat;
+      eventData.alamat = document.getElementById('input-alamat').value.trim() || eventData.alamat;
+      eventData.tamu = document.getElementById('input-tamu').value.trim() || eventData.tamu;
+
+      const newDate = document.getElementById('input-iso-date').value;
+      if (newDate) {
+        eventData.isoDate = newDate + 'T09:00:00';
+      }
+
+      renderView();
+      toggleEditModal();
+      initCountdown();
+    }
+
+    // Copy Link Berbagi dengan Parameter URL
+    function copyShareLink() {
+      const url = new URL(window.location.origin + window.location.pathname);
+      url.searchParams.set('title', eventData.title);
+      url.searchParams.set('keperluan', eventData.keperluan);
+      url.searchParams.set('tanggal', eventData.tanggal);
+      url.searchParams.set('jam', eventData.jam);
+      url.searchParams.set('tempat', eventData.tempat);
+      url.searchParams.set('alamat', eventData.alamat);
+      url.searchParams.set('to', eventData.tamu);
+
+      navigator.clipboard.writeText(url.toString()).then(() => {
+        const btnText = document.getElementById('btn-copy-text');
+        btnText.innerText = 'Tersalin! ✓';
+        setTimeout(() => {
+          btnText.innerText = 'Salin Link';
+        }, 2000);
+      }).catch(() => {
+        alert('Tautan: ' + url.toString());
+      });
+    }
+
+    // Kirim RSVP ke WhatsApp
+    function sendRSVP() {
+      const name = document.getElementById('rsvp-name').value.trim() || eventData.tamu;
+      const status = document.getElementById('rsvp-status').value;
+      const pesan = document.getElementById('rsvp-pesan').value.trim();
+
+      const text = `Halo, saya *${name}* ingin konfirmasi kehadiran untuk acara *${eventData.title}* (${eventData.keperluan}):\n\n📌 *Status:* ${status}\n💬 *Ucapan/Pesan:* ${pesan ? pesan : '-'}`;
+      const waUrl = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(text)}`;
+      window.open(waUrl, '_blank');
+    }
+
+    // Countdown Timer
+    let countdownInterval;
+    function initCountdown() {
+      if (countdownInterval) clearInterval(countdownInterval);
+
+      const target = new Date(eventData.isoDate).getTime();
+      function update() {
+        const now = new Date().getTime();
+        const diff = target - now;
+
+        if (diff <= 0) {
+          document.getElementById('cd-days').innerText = '00';
+          document.getElementById('cd-hours').innerText = '00';
+          document.getElementById('cd-minutes').innerText = '00';
+          document.getElementById('cd-seconds').innerText = '00';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById('cd-days').innerText = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').innerText = String(hours).padStart(2, '0');
+        document.getElementById('cd-minutes').innerText = String(minutes).padStart(2, '0');
+        document.getElementById('cd-seconds').innerText = String(seconds).padStart(2, '0');
+      }
+
+      update();
+      countdownInterval = setInterval(update, 1000);
+    }
+
+    // Inisialisasi saat halaman dimuat
+    window.addEventListener('DOMContentLoaded', () => {
+      loadFromUrl();
+      renderView();
+      initCountdown();
+    });
+  </script>
+</body>
+</html>
