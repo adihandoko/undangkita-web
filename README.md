@@ -8,6 +8,16 @@ Website layanan pembuatan undangan online digital (**UndangKita.id**) yang diamb
 - `undangan.html` — Halaman demo template undangan digital interaktif (cover pembuka, countdown timer, Google Maps, Google Calendar, RSVP WhatsApp, dan mode kustomisasi via URL query parameter / modal edit).
 - `admin.html` — Halaman login admin & dashboard pengelolaan acara, daftar tamu, import tamu massal, generator link undangan personal, kirim WhatsApp, dan backup/restore JSON.
 - `firebase-config.js` — Konfigurasi opsional untuk mengaktifkan **Firebase Authentication (Gratis / Spark Plan)**.
+- `.github/workflows/deploy.yml` — GitHub Actions CI/CD otomatis: setiap `push` ke branch `main`, workflow akan otomatis memperbarui `firebase-config.js` dari GitHub Secrets/Variables lalu deploy ke GitHub Pages.
+- `.env.example` — Daftar environment variables / GitHub Secrets yang digunakan saat deploy.
+
+## Auto-Deploy (GitHub Actions + Config Update)
+
+Setiap kali ada `push` ke branch `main`, workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) akan berjalan otomatis:
+
+1. Membaca konfigurasi dari **GitHub Repository Settings → Secrets and variables → Actions** (lihat daftar nama variabel di `.env.example`).
+2. Men-generate ulang `firebase-config.js` secara otomatis saat build (jika secret belum diisi, otomatis memakai Mode Lokal gratis).
+3. Mendeploy hasil build ke **GitHub Pages** (`https://adihandoko.github.io/undangkita-web/`).
 
 ## Sistem Login Admin (100% Gratis)
 

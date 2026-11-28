@@ -1,0 +1,11 @@
+# Local environment files (jangan commit secret ke repository public)
+.env
+.env.local
+.env.*.local
+
+# Build output
+_site/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
