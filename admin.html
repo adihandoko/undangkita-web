@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — UndangKita.id</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Optional Firebase Auth Config -->
+  <script src="./firebase-config.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen">
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed top-5 right-5 z-[100] hidden items-center gap-2.5 bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-2xl border border-slate-700 transition-all">
+    <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toast-msg">Berhasil!</span>
+  </div>
+
+  <!-- ==================== LOGIN SCREEN ==================== -->
+  <section id="login-view" class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-xl border border-slate-200 p-7 sm:p-9">
+      <!-- Brand -->
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <div class="w-11 h-11 rounded-2xl bg-indigo-600 flex items-center justify-center text-white shadow-md shadow-indigo-200">
+          <i class="fa-solid fa-shield-halved text-lg"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-extrabold text-slate-900 leading-tight">UndangKita<span class="text-indigo-600">.id</span></h1>
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Admin Portal</p>
+        </div>
+      </div>
+
+      <!-- Auth Mode Badge -->
+      <div id="auth-mode-badge" class="mb-5 text-center">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
+          <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
+          Mode Lokal (Gratis)
+        </span>
+      </div>
+
+      <!-- Error Alert -->
+      <div id="login-error" class="hidden mb-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold flex items-start gap-2">
+        <i class="fa-solid fa-triangle-exclamation mt-0.5"></i>
+        <span id="login-error-text">Username atau password salah.</span>
+      </div>
+
+      <form id="login-form" class="space-y-4">
+        <div>
+          <label for="login-username" id="login-user-label" class="block text-xs font-bold text-slate-700 mb-1.5">Username Admin</label>
+          <div class="relative">
+            <i class="fa-solid fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input type="text" id="login-username" required autocomplete="username"
+                   class="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:outline-none"
+                   placeholder="admin">
+          </div>
+        </div>
+
+        <div>
+          <label for="login-password" class="block text-xs font-bold text-slate-700 mb-1.5">Password</label>
+          <div class="relative">
+            <i class="fa-solid fa-lock absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input type="password" id="login-password" required autocomplete="current-password"
+                   class="w-full pl-9 pr-10 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:outline-none"
+                   placeholder="••••••••">
+            <button type="button" id="toggle-pw-btn" onclick="togglePasswordVisibility()"
+                    class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs">
+              <i id="toggle-pw-icon" class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs">
+          <label class="inline-flex items-center gap-2 text-slate-600 cursor-pointer select-none">
+            <input type="checkbox" id="login-remember" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+            <span>Ingat sesi login</span>
+          </label>
+          <a href="./index.html" class="text-indigo-600 hover:underline font-semibold">← Kembali ke Web</a>
+        </div>
+
+        <button type="submit" id="login-submit-btn"
+                class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-lg shadow-indigo-200 transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span>Masuk Dashboard</span>
+        </button>
+      </form>
+
+      <div id="local-hint-box" class="mt-6 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-[11px] text-slate-500 leading-relaxed">
+        <p class="font-bold text-slate-700 mb-1"><i class="fa-solid fa-circle-info text-indigo-500 mr-1"></i> Info Login Awal (Mode Lokal)</p>
+        <p>Username: <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200 text-slate-800 font-bold">admin</code> &bull; Password: <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200 text-slate-800 font-bold">undangkita2026</code></p>
+        <p class="mt-1">Anda bisa mengganti password kapan saja di menu <strong>Pengaturan</strong>, atau aktifkan <strong>Firebase Auth (Gratis)</strong> lewat file <code>firebase-config.js</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ADMIN DASHBOARD ==================== -->
+  <div id="dashboard-view" class="hidden min-h-screen flex flex-col">
+
+    <!-- TOP NAVBAR -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm">
+            <i class="fa-solid fa-envelope-open-text text-sm"></i>
+          </div>
+          <div>
+            <span class="text-base font-extrabold text-slate-900 block leading-tight">UndangKita<span class="text-indigo-600">.id</span> <span class="text-xs font-semibold text-slate-400">Admin</span></span>
+            <span id="admin-user-display" class="text-[11px] text-slate-500 font-medium">Login sebagai admin</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <a href="./index.html" target="_blank"
+             class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+            <i class="fa-solid fa-globe"></i>
+            <span>Lihat Website</span>
+          </a>
+          <button onclick="openSettingsModal()"
+                  class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+            <i class="fa-solid fa-gear"></i>
+            <span class="hidden sm:inline">Pengaturan</span>
+          </button>
+          <button onclick="handleLogout()"
+                  class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Keluar</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6 flex-1">
+
+      <!-- DEFAULT PASSWORD WARNING (LOCAL MODE ONLY) -->
+      <div id="default-pw-banner" class="hidden p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+          <span>Anda masih menggunakan password bawaan (<code>undangkita2026</code>). Segera ganti password demi keamanan.</span>
+        </div>
+        <button onclick="openSettingsModal()" class="shrink-0 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs transition">
+          Ganti Password
+        </button>
+      </div>
+
+      <!-- STATS ROW -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500 mb-1">Total Acara</div>
+          <div id="stat-events" class="text-2xl font-extrabold text-slate-900">0</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500 mb-1">Tamu (Acara Aktif)</div>
+          <div id="stat-guests" class="text-2xl font-extrabold text-indigo-600">0</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500 mb-1">Sudah Dikirim</div>
+          <div id="stat-sent" class="text-2xl font-extrabold text-emerald-600">0</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500 mb-1">Belum Dikirim</div>
+          <div id="stat-pending" class="text-2xl font-extrabold text-amber-600">0</div>
+        </div>
+      </div>
+
+      <!-- MAIN GRID: LEFT EVENTS + RIGHT GUESTS & GENERATOR -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- LEFT COLUMN: DAFTAR ACARA -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+              <div>
+                <h2 class="text-sm font-extrabold text-slate-900">Daftar Acara</h2>
+                <p class="text-[11px] text-slate-500">Pilih acara untuk kelola tamunya</p>
+              </div>
+              <button onclick="openEventModal()"
+                      class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition flex items-center gap-1.5">
+                <i class="fa-solid fa-plus"></i>
+                <span>Acara Baru</span>
+              </button>
+            </div>
+            <div id="events-list" class="divide-y divide-slate-100 max-h-[420px] overflow-y-auto">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- BASE URL & WA TEMPLATE QUICK CARD -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-3">
+            <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wider">Konfigurasi Link & Pesan WA</h3>
+            <div>
+              <label for="base-url-input" class="block text-[11px] font-semibold text-slate-600 mb-1">Domain / Base URL Undangan</label>
+              <input type="url" id="base-url-input" onchange="saveGeneratorConfig()"
+                     class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                     placeholder="https://friendlychat-9ce0a.web.app">
+              <p class="text-[10px] text-slate-400 mt-1">Kosongkan untuk otomatis mengikuti domain saat ini.</p>
+            </div>
+            <div>
+              <label for="wa-template-input" class="block text-[11px] font-semibold text-slate-600 mb-1">
+                Template Pesan WhatsApp
+                <span class="text-slate-400 font-normal">({tamu}, {acara}, {link})</span>
+              </label>
+              <textarea id="wa-template-input" rows="5" onchange="saveGeneratorConfig()"
+                        class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none leading-relaxed"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: DETAIL ACARA + DAFTAR TAMU & GENERATOR LINK -->
+        <div class="lg:col-span-8 space-y-4">
+
+          <!-- ACTIVE EVENT HEADER -->
+          <div id="active-event-card" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div>
+                <span id="ae-keperluan" class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold mb-1.5">-</span>
+                <h2 id="ae-title" class="text-xl font-extrabold text-slate-900">Belum ada acara dipilih</h2>
+                <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
+                  <span><i class="fa-regular fa-calendar text-indigo-500 mr-1"></i><span id="ae-tanggal">-</span> (<span id="ae-jam">-</span>)</span>
+                  <span><i class="fa-solid fa-location-dot text-indigo-500 mr-1"></i><span id="ae-tempat">-</span></span>
+                </div>
+                <p id="ae-alamat" class="text-xs text-slate-500 mt-1">-</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button onclick="previewActiveEvent()"
+                        class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition flex items-center gap-1.5">
+                  <i class="fa-solid fa-eye"></i>
+                  <span>Preview</span>
+                </button>
+                <button onclick="editActiveEvent()"
+                        class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition flex items-center gap-1.5">
+                  <i class="fa-solid fa-pen"></i>
+                  <span>Edit</span>
+                </button>
+                <button onclick="deleteActiveEvent()"
+                        class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs font-bold transition" title="Hapus Acara">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAMBAH TAMU PANEL -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <h3 class="text-sm font-extrabold text-slate-900">Generator Link & Tambah Tamu</h3>
+              <button onclick="toggleBulkModal()"
+                      class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-bold transition">
+                <i class="fa-solid fa-users-line"></i>
+                <span>Import Massal (Banyak Tamu)</span>
+              </button>
+            </div>
+
+            <form id="add-guest-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+              <input type="text" id="guest-name-input" required
+                     class="sm:col-span-5 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                     placeholder="Nama Tamu (cth: Bpk. Hendra & Keluarga)">
+              <input type="tel" id="guest-phone-input"
+                     class="sm:col-span-4 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                     placeholder="No. WA opsional (cth: 08123456789)">
+              <button type="submit"
+                      class="sm:col-span-3 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs shadow-sm transition flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-plus"></i>
+                <span>Tambah Tamu</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- DAFTAR TAMU TABLE -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-4 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="relative flex-1 max-w-xs">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                <input type="text" id="guest-search" oninput="renderGuests()"
+                       class="w-full pl-8 pr-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       placeholder="Cari nama tamu...">
+              </div>
+              <div class="flex items-center gap-2">
+                <select id="guest-filter" onchange="renderGuests()"
+                        class="px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                  <option value="all">Semua Status</option>
+                  <option value="pending">Belum Dikirim</option>
+                  <option value="sent">Sudah Dikirim</option>
+                </select>
+                <button onclick="copyAllLinks()"
+                        class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition flex items-center gap-1.5"
+                        title="Salin semua link tamu">
+                  <i class="fa-regular fa-copy"></i>
+                  <span class="hidden sm:inline">Salin Semua</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500 font-bold">
+                    <th class="py-3 px-4">Nama Tamu</th>
+                    <th class="py-3 px-4">Status</th>
+                    <th class="py-3 px-4 text-right">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="guests-tbody" class="divide-y divide-slate-100 text-xs">
+                  <!-- Rendered by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==================== MODAL: TAMBAH / EDIT ACARA ==================== -->
+  <div id="event-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-6 max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200 mb-4">
+        <h3 id="event-modal-title" class="text-base font-extrabold text-slate-900">Tambah Acara Baru</h3>
+        <button onclick="closeEventModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold">✕</button>
+      </div>
+
+      <form id="event-form" class="space-y-3 text-xs">
+        <input type="hidden" id="ev-id">
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Judul / Nama Pasangan atau Acara</label>
+          <input type="text" id="ev-title" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="cth: Dimas & Anisa">
+        </div>
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Keperluan / Kategori Acara</label>
+          <input type="text" id="ev-keperluan" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="cth: Tasyakuran Pernikahan (Walimatul 'Ursy)">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Hari & Tanggal (Teks)</label>
+            <input type="text" id="ev-tanggal" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Minggu, 20 Desember 2026">
+          </div>
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Jam Acara</label>
+            <input type="text" id="ev-jam" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Pukul 09.00 - 13.00 WIB">
+          </div>
+        </div>
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Tanggal Countdown (YYYY-MM-DD)</label>
+          <input type="date" id="ev-date" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+        </div>
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Nama Tempat / Gedung</label>
+          <input type="text" id="ev-tempat" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Gedung Puri Graha Kencana">
+        </div>
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Alamat Lengkap</label>
+          <textarea id="ev-alamat" rows="2" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Jl. Gatot Subroto Kav. 52, Jakarta Selatan"></textarea>
+        </div>
+
+        <div class="pt-3 border-t border-slate-200 flex justify-end gap-2">
+          <button type="button" onclick="closeEventModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold">Batal</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold shadow-sm">Simpan Acara</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: IMPORT TAMU MASSAL ==================== -->
+  <div id="bulk-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-6 max-w-lg w-full shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200 mb-4">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Import Daftar Tamu Massal</h3>
+          <p class="text-xs text-slate-500">Satu baris = satu tamu. Format opsional nomor WA: <code>Nama | 08123456789</code></p>
+        </div>
+        <button onclick="toggleBulkModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold">✕</button>
+      </div>
+
+      <textarea id="bulk-textarea" rows="8"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none font-mono"
+                placeholder="Bpk. Hendra Pratama & Keluarga&#10;Ibu Siti Aminah | 081234567890&#10;Rizky Ramadhan&#10;Keluarga Besar PT Maju Jaya"></textarea>
+
+      <div class="mt-4 flex justify-end gap-2 text-xs">
+        <button onclick="toggleBulkModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold">Batal</button>
+        <button onclick="importBulkGuests()" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold shadow-sm">Tambahkan Semua</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PENGATURAN & BACKUP ==================== -->
+  <div id="settings-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl p-6 max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 space-y-5">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <h3 class="text-base font-extrabold text-slate-900">Pengaturan Admin & Backup Data</h3>
+        <button onclick="closeSettingsModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold">✕</button>
+      </div>
+
+      <!-- Ganti Password (Local Mode) -->
+      <div id="local-password-section" class="space-y-3 text-xs">
+        <h4 class="font-extrabold text-slate-800">Ubah Kredensial Admin (Mode Lokal)</h4>
+        <form id="change-pw-form" class="space-y-2.5">
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Username Baru</label>
+            <input type="text" id="set-username" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Password Saat Ini</label>
+            <input type="password" id="set-old-pw" required class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+          <div>
+            <label class="block font-semibold text-slate-600 mb-1">Password Baru (min. 6 karakter)</label>
+            <input type="password" id="set-new-pw" required minlength="6" class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold transition">
+            Simpan Kredensial Baru
+          </button>
+        </form>
+      </div>
+
+      <!-- Backup / Restore JSON -->
+      <div class="pt-4 border-t border-slate-200 space-y-3 text-xs">
+        <h4 class="font-extrabold text-slate-800">Backup & Restore Data (JSON)</h4>
+        <p class="text-slate-500">Data acara & tamu disimpan di browser (<code>localStorage</code>). Export ke JSON untuk backup atau pindah perangkat.</p>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="exportDataJSON()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold flex items-center gap-1.5">
+            <i class="fa-solid fa-download"></i>
+            <span>Export JSON</span>
+          </button>
+          <label class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-upload"></i>
+            <span>Import JSON</span>
+            <input type="file" id="import-json-input" accept="application/json" class="hidden" onchange="importDataJSON(event)">
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // ---------- STORAGE KEYS ----------
+    const KEYS = {
+      CRED: 'uk_admin_cred_v1',
+      SESSION: 'uk_admin_session_v1',
+      LOCKOUT: 'uk_admin_lockout_v1',
+      EVENTS: 'uk_admin_events_v1',
+      CONFIG: 'uk_admin_config_v1'
+    };
+
+    // Default local admin: username "admin", password "undangkita2026"
+    const DEFAULT_USERNAME = 'admin';
+    const DEFAULT_PW_SALT = 'uk_salt_2026_v1';
+    const DEFAULT_PW_PLAIN = 'undangkita2026';
+
+    const DEFAULT_WA_TEMPLATE = `Kepada Yth.\nBapak/Ibu/Saudara/i *{tamu}*\n\nTanpa mengurangi rasa hormat, kami mengundang Anda untuk menghadiri acara *{acara}*.\n\nInfo lengkap acara dapat dilihat pada tautan undangan digital berikut:\n{link}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih.`;
+
+    // ---------- STATE ----------
+    let useFirebaseAuth = false;
+    let firebaseAuth = null;
+    let firebaseModule = null;
+    let events = [];
+    let activeEventId = null;
+    let generatorConfig = {
+      baseUrl: '',
+      waTemplate: DEFAULT_WA_TEMPLATE
+    };
+
+    // ---------- PURE-JS SHA-256 FALLBACK (works even on file://) ----------
+    async function sha256Hex(message) {
+      if (window.crypto && window.crypto.subtle) {
+        const data = new TextEncoder().encode(message);
+        const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+        return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      // Lightweight fallback for non-secure contexts (file://)
+      function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+      const maxWord = Math.pow(2, 32);
+      let result = '';
+      const words = [];
+      const asciiBitLength = message.length * 8;
+      let hash = [];
+      const k = [];
+      let primeCounter = 0;
+      const isComposite = {};
+      for (let candidate = 2; primeCounter < 64; candidate++) {
+        if (!isComposite[candidate]) {
+          for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+          hash[primeCounter] = (Math.pow(candidate, 0.5) * maxWord) | 0;
+          k[primeCounter++] = (Math.pow(candidate, 1 / 3) * maxWord) | 0;
+        }
+      }
+      message += '\x80';
+      while ((message.length % 64) - 56) message += '\x00';
+      for (let i = 0; i < message.length; i++) {
+        const j = message.charCodeAt(i);
+        words[i >> 2] |= j << (((3 - i) % 4) * 8);
+      }
+      words[words.length] = (asciiBitLength / maxWord) | 0;
+      words[words.length] = asciiBitLength;
+      for (let j = 0; j < words.length;) {
+        const w = words.slice(j, (j += 16));
+        const oldHash = hash.slice(0);
+        for (let i = 0; i < 64; i++) {
+          const w15 = w[i - 15], w2 = w[i - 2];
+          const a = hash[0], e = hash[4];
+          const temp1 = hash[7]
+            + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25))
+            + ((e & hash[5]) ^ (~e & hash[6]))
+            + k[i]
+            + (w[i] = i < 16 ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+          const temp2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+          hash = [(temp1 + temp2) | 0].concat(hash);
+          hash[4] = (hash[4] + temp1) | 0;
+          hash.pop();
+        }
+        for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+      }
+      for (let i = 0; i < 8; i++) {
+        for (let j = 3; j + 1; j--) {
+          const b = (hash[i] >> (j * 8)) & 255;
+          result += (b < 16 ? '0' : '') + b.toString(16);
+        }
+      }
+      return result;
+    }
+
+    async function hashPassword(pw) {
+      return sha256Hex(DEFAULT_PW_SALT + ':' + pw);
+    }
+
+    async function getLocalCred() {
+      const saved = localStorage.getItem(KEYS.CRED);
+      if (saved) {
+        try { return JSON.parse(saved); } catch {}
+      }
+      const hash = await hashPassword(DEFAULT_PW_PLAIN);
+      return { username: DEFAULT_USERNAME, hash, isDefault: true };
+    }
+
+    // ---------- TOAST ----------
+    let toastTimer;
+    function showToast(msg, type = 'success') {
+      const el = document.getElementById('toast');
+      const icon = document.getElementById('toast-icon');
+      document.getElementById('toast-msg').textContent = msg;
+      icon.className = type === 'error'
+        ? 'fa-solid fa-circle-xmark text-rose-400'
+        : 'fa-solid fa-circle-check text-emerald-400';
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+      }, 2600);
+    }
+
+    function togglePasswordVisibility() {
+      const input = document.getElementById('login-password');
+      const icon = document.getElementById('toggle-pw-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.className = 'fa-regular fa-eye-slash';
+      } else {
+        input.type = 'password';
+        icon.className = 'fa-regular fa-eye';
+      }
+    }
+
+    function showLoginError(msg) {
+      const box = document.getElementById('login-error');
+      document.getElementById('login-error-text').textContent = msg;
+      box.classList.remove('hidden');
+    }
+
+    function hideLoginError() {
+      document.getElementById('login-error').classList.add('hidden');
+    }
+
+    // ---------- AUTH INIT ----------
+    async function initAuth() {
+      const fbCfg = window.UNDANGKITA_FIREBASE_CONFIG;
+      if (fbCfg && fbCfg.enabled && fbCfg.apiKey) {
+        try {
+          const [{ initializeApp }, authMod] = await Promise.all([
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js')
+          ]);
+          const app = initializeApp(fbCfg);
+          firebaseAuth = authMod.getAuth(app);
+          firebaseModule = authMod;
+          useFirebaseAuth = true;
+
+          document.getElementById('auth-mode-badge').innerHTML = `
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              Firebase Authentication Aktif
+            </span>`;
+          document.getElementById('login-user-label').textContent = 'Email Admin';
+          document.getElementById('login-username').type = 'email';
+          document.getElementById('login-username').placeholder = 'admin@domain.com';
+          document.getElementById('local-hint-box').classList.add('hidden');
+          document.getElementById('local-password-section').classList.add('hidden');
+
+          authMod.onAuthStateChanged(firebaseAuth, (user) => {
+            if (user) {
+              enterDashboard(user.email || 'Admin Firebase', false);
+            } else {
+              showLoginView();
+            }
+          });
+          return;
+        } catch (err) {
+          console.error('Firebase Auth init gagal, fallback ke Mode Lokal:', err);
+        }
+      }
+
+      // Local Mode session check
+      const sess = sessionStorage.getItem(KEYS.SESSION) || localStorage.getItem(KEYS.SESSION);
+      if (sess) {
+        try {
+          const parsed = JSON.parse(sess);
+          if (parsed && parsed.loggedIn) {
+            const cred = await getLocalCred();
+            enterDashboard(parsed.username || cred.username, cred.isDefault);
+            return;
+          }
+        } catch {}
+      }
+      showLoginView();
+    }
+
+    function showLoginView() {
+      document.getElementById('login-view').classList.remove('hidden');
+      document.getElementById('dashboard-view').classList.add('hidden');
+    }
+
+    function enterDashboard(displayName, isDefaultPw) {
+      document.getElementById('login-view').classList.add('hidden');
+      document.getElementById('dashboard-view').classList.remove('hidden');
+      document.getElementById('admin-user-display').textContent = 'Login sebagai ' + displayName;
+      document.getElementById('default-pw-banner').classList.toggle('hidden', !isDefaultPw);
+      loadAppData();
+      renderAll();
+    }
+
+    // ---------- LOGIN SUBMIT ----------
+    document.getElementById('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      hideLoginError();
+
+      const username = document.getElementById('login-username').value.trim();
+      const password = document.getElementById('login-password').value;
+      const remember = document.getElementById('login-remember').checked;
+
+      if (useFirebaseAuth) {
+        try {
+          const persistence = remember
+            ? firebaseModule.browserLocalPersistence
+            : firebaseModule.browserSessionPersistence;
+          await firebaseModule.setPersistence(firebaseAuth, persistence);
+          await firebaseModule.signInWithEmailAndPassword(firebaseAuth, username, password);
+          showToast('Berhasil login dengan Firebase Auth');
+        } catch (err) {
+          showLoginError('Login Firebase gagal: periksa email dan password admin.');
+        }
+        return;
+      }
+
+      // Local brute-force protection
+      const lockRaw = localStorage.getItem(KEYS.LOCKOUT);
+      const lock = lockRaw ? JSON.parse(lockRaw) : { fails: 0, until: 0 };
+      if (lock.until && Date.now() < lock.until) {
+        const secs = Math.ceil((lock.until - Date.now()) / 1000);
+        showLoginError(`Terlalu banyak percobaan gagal. Coba lagi dalam ${secs} detik.`);
+        return;
+      }
+
+      const cred = await getLocalCred();
+      const inputHash = await hashPassword(password);
+
+      if (username === cred.username && inputHash === cred.hash) {
+        localStorage.removeItem(KEYS.LOCKOUT);
+        const sessionPayload = JSON.stringify({ loggedIn: true, username: cred.username, at: Date.now() });
+        if (remember) {
+          localStorage.setItem(KEYS.SESSION, sessionPayload);
+        } else {
+          sessionStorage.setItem(KEYS.SESSION, sessionPayload);
+        }
+        document.getElementById('login-password').value = '';
+        showToast('Selamat datang kembali, ' + cred.username + '!');
+        enterDashboard(cred.username, cred.isDefault);
+      } else {
+        lock.fails = (lock.fails || 0) + 1;
+        if (lock.fails >= 5) {
+          lock.until = Date.now() + 60 * 1000;
+          lock.fails = 0;
+          showLoginError('5x gagal login. Akses dikunci sementara selama 60 detik.');
+        } else {
+          showLoginError(`Username atau password salah (${lock.fails}/5 percobaan).`);
+        }
+        localStorage.setItem(KEYS.LOCKOUT, JSON.stringify(lock));
+      }
+    });
+
+    async function handleLogout() {
+      if (useFirebaseAuth && firebaseAuth) {
+        await firebaseModule.signOut(firebaseAuth);
+      }
+      sessionStorage.removeItem(KEYS.SESSION);
+      localStorage.removeItem(KEYS.SESSION);
+      showToast('Anda telah keluar.');
+      showLoginView();
+    }
+
+    // ---------- DATA MANAGEMENT ----------
+    function loadAppData() {
+      const savedEvents = localStorage.getItem(KEYS.EVENTS);
+      if (savedEvents) {
+        try { events = JSON.parse(savedEvents) || []; } catch { events = []; }
+      }
+      if (!events.length) {
+        events = [{
+          id: 'ev_' + Date.now(),
+          title: 'Dimas & Anisa',
+          keperluan: "Tasyakuran Pernikahan (Walimatul 'Ursy)",
+          tanggal: 'Minggu, 20 Desember 2026',
+          jam: 'Pukul 09.00 - 13.00 WIB',
+          date: '2026-12-20',
+          tempat: 'Gedung Puri Graha Kencana',
+          alamat: 'Jl. Gatot Subroto Kav. 52, RT.02 / RW.04, Jakarta Selatan, DKI Jakarta',
+          guests: [
+            { id: 'g_1', name: 'Keluarga Bpk. Hendra Pratama', phone: '', sent: false },
+            { id: 'g_2', name: 'Ibu Siti Aminah', phone: '', sent: true }
+          ]
+        }];
+        saveEvents();
+      }
+      if (!activeEventId || !events.some(e => e.id === activeEventId)) {
+        activeEventId = events[0].id;
+      }
+
+      const savedCfg = localStorage.getItem(KEYS.CONFIG);
+      if (savedCfg) {
+        try {
+          generatorConfig = Object.assign({ baseUrl: '', waTemplate: DEFAULT_WA_TEMPLATE }, JSON.parse(savedCfg));
+        } catch {}
+      }
+      document.getElementById('base-url-input').value = generatorConfig.baseUrl || '';
+      document.getElementById('wa-template-input').value = generatorConfig.waTemplate || DEFAULT_WA_TEMPLATE;
+    }
+
+    function saveEvents() {
+      localStorage.setItem(KEYS.EVENTS, JSON.stringify(events));
+    }
+
+    function saveGeneratorConfig() {
+      generatorConfig.baseUrl = document.getElementById('base-url-input').value.trim().replace(/\/+$/, '');
+      generatorConfig.waTemplate = document.getElementById('wa-template-input').value || DEFAULT_WA_TEMPLATE;
+      localStorage.setItem(KEYS.CONFIG, JSON.stringify(generatorConfig));
+      showToast('Konfigurasi disimpan');
+    }
+
+    function getActiveEvent() {
+      return events.find(e => e.id === activeEventId) || null;
+    }
+
+    // ---------- LINK & WA BUILDER ----------
+    function buildInvitationLink(ev, guestName) {
+      let url;
+      if (generatorConfig.baseUrl) {
+        url = new URL(generatorConfig.baseUrl + '/undangan.html');
+      } else {
+        url = new URL('undangan.html', window.location.href);
+      }
+      url.searchParams.set('title', ev.title);
+      url.searchParams.set('keperluan', ev.keperluan);
+      url.searchParams.set('tanggal', ev.tanggal);
+      url.searchParams.set('jam', ev.jam);
+      url.searchParams.set('tempat', ev.tempat);
+      url.searchParams.set('alamat', ev.alamat);
+      if (ev.date) url.searchParams.set('date', ev.date);
+      if (guestName) url.searchParams.set('to', guestName);
+      return url.toString();
+    }
+
+    function normalizePhone(phone) {
+      const digits = (phone || '').replace(/\D/g, '');
+      if (!digits) return '';
+      if (digits.startsWith('0')) return '62' + digits.slice(1);
+      return digits;
+    }
+
+    function buildWhatsAppUrl(ev, guest) {
+      const link = buildInvitationLink(ev, guest.name);
+      const tpl = generatorConfig.waTemplate || DEFAULT_WA_TEMPLATE;
+      const text = tpl
+        .replace(/\{tamu\}/g, guest.name)
+        .replace(/\{acara\}/g, ev.title)
+        .replace(/\{link\}/g, link);
+      const phone = normalizePhone(guest.phone);
+      return phone
+        ? `https://wa.me/${phone}?text=${encodeURIComponent(text)}`
+        : `https://wa.me/?text=${encodeURIComponent(text)}`;
+    }
+
+    // ---------- RENDERING ----------
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderAll() {
+      renderEvents();
+      renderActiveEvent();
+      renderGuests();
+      renderStats();
+    }
+
+    function renderStats() {
+      const ev = getActiveEvent();
+      const guests = ev ? (ev.guests || []) : [];
+      const sentCount = guests.filter(g => g.sent).length;
+      document.getElementById('stat-events').textContent = events.length;
+      document.getElementById('stat-guests').textContent = guests.length;
+      document.getElementById('stat-sent').textContent = sentCount;
+      document.getElementById('stat-pending').textContent = guests.length - sentCount;
+    }
+
+    function renderEvents() {
+      const container = document.getElementById('events-list');
+      if (!events.length) {
+        container.innerHTML = `<div class="p-6 text-center text-xs text-slate-400">Belum ada acara. Klik "+ Acara Baru".</div>`;
+        return;
+      }
+      container.innerHTML = events.map(ev => {
+        const active = ev.id === activeEventId;
+        const count = (ev.guests || []).length;
+        return `
+          <button onclick="selectEvent('${ev.id}')"
+                  class="w-full text-left p-4 transition flex items-start justify-between gap-2 ${active ? 'bg-indigo-50/80 border-l-4 border-indigo-600' : 'hover:bg-slate-50'}">
+            <div class="min-w-0">
+              <div class="text-xs font-extrabold ${active ? 'text-indigo-700' : 'text-slate-900'} truncate">${escapeHtml(ev.title)}</div>
+              <div class="text-[11px] text-slate-500 truncate">${escapeHtml(ev.tanggal)}</div>
+            </div>
+            <span class="shrink-0 px-2 py-0.5 rounded-full text-[10px] font-bold ${active ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'}">
+              ${count} tamu
+            </span>
+          </button>`;
+      }).join('');
+    }
+
+    function renderActiveEvent() {
+      const ev = getActiveEvent();
+      if (!ev) {
+        document.getElementById('ae-keperluan').textContent = '-';
+        document.getElementById('ae-title').textContent = 'Belum ada acara dipilih';
+        document.getElementById('ae-tanggal').textContent = '-';
+        document.getElementById('ae-jam').textContent = '-';
+        document.getElementById('ae-tempat').textContent = '-';
+        document.getElementById('ae-alamat').textContent = '-';
+        return;
+      }
+      document.getElementById('ae-keperluan').textContent = ev.keperluan;
+      document.getElementById('ae-title').textContent = ev.title;
+      document.getElementById('ae-tanggal').textContent = ev.tanggal;
+      document.getElementById('ae-jam').textContent = ev.jam;
+      document.getElementById('ae-tempat').textContent = ev.tempat;
+      document.getElementById('ae-alamat').textContent = ev.alamat;
+    }
+
+    function renderGuests() {
+      const tbody = document.getElementById('guests-tbody');
+      const ev = getActiveEvent();
+      if (!ev) {
+        tbody.innerHTML = `<tr><td colspan="3" class="py-8 text-center text-slate-400">Pilih atau buat acara terlebih dahulu.</td></tr>`;
+        return;
+      }
+
+      const q = (document.getElementById('guest-search').value || '').toLowerCase();
+      const filter = document.getElementById('guest-filter').value;
+      const filtered = (ev.guests || []).filter(g => {
+        const matchQ = g.name.toLowerCase().includes(q) || (g.phone || '').includes(q);
+        const matchF = filter === 'all' || (filter === 'sent' && g.sent) || (filter === 'pending' && !g.sent);
+        return matchQ && matchF;
+      });
+
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="3" class="py-8 text-center text-slate-400">Tidak ada tamu yang cocok.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(g => `
+        <tr class="hover:bg-slate-50/80 transition">
+          <td class="py-3 px-4">
+            <div class="font-bold text-slate-900">${escapeHtml(g.name)}</div>
+            ${g.phone ? `<div class="text-[11px] text-slate-400">${escapeHtml(g.phone)}</div>` : ''}
+          </td>
+          <td class="py-3 px-4">
+            <button onclick="toggleGuestSent('${g.id}')"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold transition ${g.sent ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-amber-50 text-amber-700 border border-amber-200'}">
+              <i class="fa-solid ${g.sent ? 'fa-check' : 'fa-clock'} text-[10px]"></i>
+              <span>${g.sent ? 'Terkirim' : 'Belum'}</span>
+            </button>
+          </td>
+          <td class="py-3 px-4">
+            <div class="flex items-center justify-end gap-1.5">
+              <button onclick="copyGuestLink('${g.id}')" title="Salin Link Undangan"
+                      class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold transition">
+                <i class="fa-solid fa-link"></i>
+              </button>
+              <button onclick="openGuestPreview('${g.id}')" title="Buka Preview"
+                      class="px-2.5 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold transition">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+              <button onclick="sendGuestWhatsApp('${g.id}')" title="Kirim via WhatsApp"
+                      class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition inline-flex items-center gap-1">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span class="hidden sm:inline">WA</span>
+              </button>
+              <button onclick="deleteGuest('${g.id}')" title="Hapus Tamu"
+                      class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 transition">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </td>
+        </tr>`).join('');
+    }
+
+    // ---------- EVENT ACTIONS ----------
+    function selectEvent(id) {
+      activeEventId = id;
+      renderAll();
+    }
+
+    function openEventModal(ev = null) {
+      document.getElementById('event-modal-title').textContent = ev ? 'Edit Data Acara' : 'Tambah Acara Baru';
+      document.getElementById('ev-id').value = ev ? ev.id : '';
+      document.getElementById('ev-title').value = ev ? ev.title : '';
+      document.getElementById('ev-keperluan').value = ev ? ev.keperluan : "Tasyakuran Pernikahan (Walimatul 'Ursy)";
+      document.getElementById('ev-tanggal').value = ev ? ev.tanggal : '';
+      document.getElementById('ev-jam').value = ev ? ev.jam : 'Pukul 09.00 - 13.00 WIB';
+      document.getElementById('ev-date').value = ev ? (ev.date || '') : '2026-12-20';
+      document.getElementById('ev-tempat').value = ev ? ev.tempat : '';
+      document.getElementById('ev-alamat').value = ev ? ev.alamat : '';
+
+      const m = document.getElementById('event-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeEventModal() {
+      const m = document.getElementById('event-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function editActiveEvent() {
+      const ev = getActiveEvent();
+      if (ev) openEventModal(ev);
+    }
+
+    function previewActiveEvent() {
+      const ev = getActiveEvent();
+      if (!ev) return;
+      window.open(buildInvitationLink(ev, 'Tamu Undangan'), '_blank');
+    }
+
+    function deleteActiveEvent() {
+      const ev = getActiveEvent();
+      if (!ev) return;
+      if (!confirm(`Hapus acara "${ev.title}" beserta seluruh daftar tamunya?`)) return;
+      events = events.filter(e => e.id !== ev.id);
+      activeEventId = events.length ? events[0].id : null;
+      saveEvents();
+      renderAll();
+      showToast('Acara dihapus');
+    }
+
+    document.getElementById('event-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const id = document.getElementById('ev-id').value;
+      const payload = {
+        title: document.getElementById('ev-title').value.trim(),
+        keperluan: document.getElementById('ev-keperluan').value.trim(),
+        tanggal: document.getElementById('ev-tanggal').value.trim(),
+        jam: document.getElementById('ev-jam').value.trim(),
+        date: document.getElementById('ev-date').value,
+        tempat: document.getElementById('ev-tempat').value.trim(),
+        alamat: document.getElementById('ev-alamat').value.trim()
+      };
+
+      if (id) {
+        const idx = events.findIndex(x => x.id === id);
+        if (idx !== -1) events[idx] = { ...events[idx], ...payload };
+        showToast('Acara diperbarui');
+      } else {
+        const newEv = { id: 'ev_' + Date.now(), ...payload, guests: [] };
+        events.unshift(newEv);
+        activeEventId = newEv.id;
+        showToast('Acara baru ditambahkan');
+      }
+      saveEvents();
+      closeEventModal();
+      renderAll();
+    });
+
+    // ---------- GUEST ACTIONS ----------
+    document.getElementById('add-guest-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ev = getActiveEvent();
+      if (!ev) {
+        showToast('Buat acara terlebih dahulu', 'error');
+        return;
+      }
+      const name = document.getElementById('guest-name-input').value.trim();
+      const phone = document.getElementById('guest-phone-input').value.trim();
+      if (!name) return;
+
+      ev.guests = ev.guests || [];
+      ev.guests.unshift({ id: 'g_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6), name, phone, sent: false });
+      saveEvents();
+      document.getElementById('guest-name-input').value = '';
+      document.getElementById('guest-phone-input').value = '';
+      renderAll();
+      showToast('Tamu ditambahkan');
+    });
+
+    function toggleBulkModal() {
+      const m = document.getElementById('bulk-modal');
+      if (m.classList.contains('hidden')) {
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+      } else {
+        m.classList.add('hidden');
+        m.classList.remove('flex');
+      }
+    }
+
+    function importBulkGuests() {
+      const ev = getActiveEvent();
+      if (!ev) return;
+      const lines = document.getElementById('bulk-textarea').value.split('\n').map(l => l.trim()).filter(Boolean);
+      if (!lines.length) {
+        showToast('Daftar tamu masih kosong', 'error');
+        return;
+      }
+      ev.guests = ev.guests || [];
+      lines.forEach((line, idx) => {
+        const parts = line.split('|').map(p => p.trim());
+        ev.guests.push({
+          id: 'g_' + Date.now() + '_' + idx,
+          name: parts[0],
+          phone: parts[1] || '',
+          sent: false
+        });
+      });
+      saveEvents();
+      document.getElementById('bulk-textarea').value = '';
+      toggleBulkModal();
+      renderAll();
+      showToast(`${lines.length} tamu berhasil ditambahkan`);
+    }
+
+    function toggleGuestSent(guestId) {
+      const ev = getActiveEvent();
+      if (!ev) return;
+      const g = ev.guests.find(x => x.id === guestId);
+      if (!g) return;
+      g.sent = !g.sent;
+      saveEvents();
+      renderAll();
+    }
+
+    function copyGuestLink(guestId) {
+      const ev = getActiveEvent();
+      const g = ev && ev.guests.find(x => x.id === guestId);
+      if (!g) return;
+      const link = buildInvitationLink(ev, g.name);
+      navigator.clipboard.writeText(link).then(() => {
+        showToast('Link undangan disalin!');
+      }).catch(() => {
+        prompt('Salin link undangan:', link);
+      });
+    }
+
+    function openGuestPreview(guestId) {
+      const ev = getActiveEvent();
+      const g = ev && ev.guests.find(x => x.id === guestId);
+      if (!g) return;
+      window.open(buildInvitationLink(ev, g.name), '_blank');
+    }
+
+    function sendGuestWhatsApp(guestId) {
+      const ev = getActiveEvent();
+      const g = ev && ev.guests.find(x => x.id === guestId);
+      if (!g) return;
+      g.sent = true;
+      saveEvents();
+      renderAll();
+      window.open(buildWhatsAppUrl(ev, g), '_blank');
+    }
+
+    function deleteGuest(guestId) {
+      const ev = getActiveEvent();
+      if (!ev) return;
+      ev.guests = ev.guests.filter(x => x.id !== guestId);
+      saveEvents();
+      renderAll();
+      showToast('Tamu dihapus');
+    }
+
+    function copyAllLinks() {
+      const ev = getActiveEvent();
+      if (!ev || !ev.guests.length) {
+        showToast('Belum ada tamu', 'error');
+        return;
+      }
+      const text = ev.guests.map((g, i) => `${i + 1}. ${g.name}\n${buildInvitationLink(ev, g.name)}`).join('\n\n');
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(`${ev.guests.length} link tamu disalin!`);
+      }).catch(() => {
+        showToast('Gagal menyalin ke clipboard', 'error');
+      });
+    }
+
+    // ---------- SETTINGS & BACKUP ----------
+    async function openSettingsModal() {
+      if (!useFirebaseAuth) {
+        const cred = await getLocalCred();
+        document.getElementById('set-username').value = cred.username;
+        document.getElementById('set-old-pw').value = '';
+        document.getElementById('set-new-pw').value = '';
+      }
+      const m = document.getElementById('settings-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeSettingsModal() {
+      const m = document.getElementById('settings-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    document.getElementById('change-pw-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const newUser = document.getElementById('set-username').value.trim();
+      const oldPw = document.getElementById('set-old-pw').value;
+      const newPw = document.getElementById('set-new-pw').value;
+
+      const cred = await getLocalCred();
+      const oldHash = await hashPassword(oldPw);
+      if (oldHash !== cred.hash) {
+        showToast('Password saat ini salah', 'error');
+        return;
+      }
+
+      const newHash = await hashPassword(newPw);
+      localStorage.setItem(KEYS.CRED, JSON.stringify({ username: newUser, hash: newHash, isDefault: false }));
+      document.getElementById('admin-user-display').textContent = 'Login sebagai ' + newUser;
+      document.getElementById('default-pw-banner').classList.add('hidden');
+      closeSettingsModal();
+      showToast('Username & password berhasil diubah!');
+    });
+
+    function exportDataJSON() {
+      const payload = { exportedAt: new Date().toISOString(), events, generatorConfig };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `undangkita-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup JSON berhasil diunduh');
+    }
+
+    function importDataJSON(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (Array.isArray(parsed.events)) {
+            events = parsed.events;
+            activeEventId = events.length ? events[0].id : null;
+            saveEvents();
+          }
+          if (parsed.generatorConfig) {
+            generatorConfig = Object.assign(generatorConfig, parsed.generatorConfig);
+            localStorage.setItem(KEYS.CONFIG, JSON.stringify(generatorConfig));
+            document.getElementById('base-url-input').value = generatorConfig.baseUrl || '';
+            document.getElementById('wa-template-input').value = generatorConfig.waTemplate || DEFAULT_WA_TEMPLATE;
+          }
+          renderAll();
+          closeSettingsModal();
+          showToast('Data backup berhasil dipulihkan!');
+        } catch {
+          showToast('File JSON tidak valid', 'error');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    }
+
+    // Boot
+    window.addEventListener('DOMContentLoaded', initAuth);
+  </script>
+</body>
+</html>
