@@ -46,10 +46,9 @@
 
   <!-- ==================== COVER SCREEN ==================== -->
   <div id="cover-screen" class="fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-md flex items-center justify-center p-5 transition-all duration-700">
-    <div class="relative w-full max-w-md rounded-3xl bg-slate-900/90 border border-white/15 p-8 sm:p-10 text-center text-white shadow-2xl overflow-hidden">
-      <!-- Ambient Glow -->
-      <div id="cover-glow-1" class="absolute -top-16 -left-16 w-48 h-48 rounded-full bg-indigo-500/30 blur-3xl pointer-events-none"></div>
-      <div id="cover-glow-2" class="absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-purple-500/30 blur-3xl pointer-events-none"></div>
+    <div id="cover-card" class="relative w-full max-w-md rounded-3xl bg-slate-900 bg-cover bg-center border border-white/20 p-8 sm:p-10 text-center text-white shadow-2xl overflow-hidden">
+      <!-- Dark Scrim for Readability -->
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/65 via-slate-950/55 to-slate-950/80 pointer-events-none"></div>
 
       <div class="relative z-10">
         <div id="cover-icon-wrap" class="w-14 h-14 mx-auto mb-5 rounded-2xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-2xl text-indigo-300 animate-float">
@@ -86,8 +85,8 @@
   <main class="max-w-xl mx-auto min-h-screen bg-white shadow-2xl border-x border-slate-200 pb-28">
 
     <!-- HERO BANNER -->
-    <section id="hero-banner" class="relative px-6 pt-14 pb-12 text-center text-white bg-gradient-to-br from-indigo-700 via-indigo-600 to-purple-700 overflow-hidden">
-      <div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+    <section id="hero-banner" class="relative px-6 pt-16 pb-14 text-center text-white bg-slate-900 bg-cover bg-center overflow-hidden">
+      <div id="hero-scrim" class="absolute inset-0 bg-gradient-to-b from-slate-950/55 via-slate-950/45 to-slate-950/75 pointer-events-none"></div>
       <div class="relative z-10">
         <span id="main-kategori-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[11px] font-bold uppercase tracking-widest mb-4">
           <i class="fa-solid fa-sparkles text-[10px]"></i>
@@ -312,27 +311,27 @@
   <script>
     const THEMES = {
       indigo: {
-        hero: 'from-indigo-700 via-indigo-600 to-purple-700',
+        bg: './assets/themes/gathering.jpg',
         btn: 'from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 shadow-indigo-500/30',
         icon: 'fa-solid fa-envelope-open-text'
       },
       emerald: {
-        hero: 'from-emerald-700 via-emerald-600 to-teal-700',
+        bg: './assets/themes/syukuran.jpg',
         btn: 'from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 shadow-emerald-500/30',
         icon: 'fa-solid fa-hands-praying'
       },
       amber: {
-        hero: 'from-amber-600 via-orange-500 to-amber-600',
+        bg: './assets/themes/ulang-tahun.jpg',
         btn: 'from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 shadow-amber-500/30',
         icon: 'fa-solid fa-cake-candles'
       },
       rose: {
-        hero: 'from-rose-600 via-pink-600 to-fuchsia-700',
+        bg: './assets/themes/perayaan.jpg',
         btn: 'from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 shadow-rose-500/30',
         icon: 'fa-solid fa-champagne-glasses'
       },
       slate: {
-        hero: 'from-slate-900 via-slate-800 to-indigo-950',
+        bg: './assets/themes/corporate.jpg',
         btn: 'from-slate-700 to-indigo-700 hover:from-slate-800 hover:to-indigo-800 shadow-slate-500/30',
         icon: 'fa-solid fa-building'
       }
@@ -370,8 +369,9 @@
 
     function applyTheme() {
       const t = THEMES[eventData.tema] || THEMES.indigo;
-      const hero = document.getElementById('hero-banner');
-      hero.className = `relative px-6 pt-14 pb-12 text-center text-white bg-gradient-to-br ${t.hero} overflow-hidden`;
+      const bgStyle = `url('${t.bg}')`;
+      document.getElementById('hero-banner').style.backgroundImage = bgStyle;
+      document.getElementById('cover-card').style.backgroundImage = bgStyle;
       const btn = document.getElementById('btn-open-cover');
       btn.className = `w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-2xl bg-gradient-to-r ${t.btn} text-white font-bold text-sm shadow-xl transition transform hover:scale-105 active:scale-95`;
       document.getElementById('cover-icon').className = t.icon;

@@ -37,6 +37,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html _site/
+          if [ -d assets ]; then cp -r assets _site/; fi
 
           ENABLED_BOOL="false"
           if [ "$FIREBASE_ENABLED" = "true" ] && [ -n "$FIREBASE_API_KEY" ]; then
