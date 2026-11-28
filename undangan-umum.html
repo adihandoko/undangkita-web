@@ -198,47 +198,9 @@
         <div>
           <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-700 mb-1">Catatan Acara</h4>
           <p id="main-catatan" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-            Mohon hadir tepat waktu dan konfirmasikan kehadiran Anda melalui formulir RSVP di bawah ini.
+            Mohon hadir tepat waktu sesuai jadwal yang tertera. Kami sangat menantikan kehadiran Anda.
           </p>
         </div>
-      </div>
-    </section>
-
-    <!-- KONFIRMASI KEHADIRAN (RSVP) -->
-    <section class="px-6 py-10 bg-slate-50 border-b border-slate-200">
-      <div class="text-center mb-6">
-        <span class="text-[11px] font-extrabold uppercase tracking-widest text-indigo-600">RSVP</span>
-        <h2 class="text-2xl font-display font-bold text-slate-900 mt-1">Konfirmasi Kehadiran</h2>
-        <p class="text-xs text-slate-500 mt-1">Bantu kami mempersiapkan acara dengan lebih baik</p>
-      </div>
-
-      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-4">
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Nama Anda</label>
-          <input type="text" id="rsvp-name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Masukkan nama lengkap">
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Kehadiran</label>
-            <select id="rsvp-status" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs bg-white focus:ring-2 focus:ring-indigo-500 focus:outline-none">
-              <option value="Hadir">Ya, Saya Hadir</option>
-              <option value="Ragu-ragu">Masih Ragu-ragu</option>
-              <option value="Tidak Hadir">Maaf, Berhalangan Hadir</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Jumlah Orang</label>
-            <input type="number" id="rsvp-pax" min="1" max="20" value="1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none">
-          </div>
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Pesan / Ucapan (Opsional)</label>
-          <textarea id="rsvp-pesan" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Tulis pesan, harapan, atau pertanyaan..."></textarea>
-        </div>
-        <button onclick="sendRSVP()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-md transition flex items-center justify-center gap-2">
-          <i class="fa-brands fa-whatsapp text-base"></i>
-          <span>Kirim Konfirmasi via WhatsApp</span>
-        </button>
       </div>
     </section>
 
@@ -348,8 +310,6 @@
 
   <!-- ==================== JAVASCRIPT ==================== -->
   <script>
-    const OWNER_WHATSAPP = '6287855234536';
-
     const THEMES = {
       indigo: {
         hero: 'from-indigo-700 via-indigo-600 to-purple-700',
@@ -388,7 +348,7 @@
       date: '2026-12-20',
       tempat: 'Jakarta Convention Hall',
       alamat: 'Jl. Jend. Sudirman Kav. 52, Jakarta Selatan, DKI Jakarta',
-      catatan: 'Mohon hadir tepat waktu dan konfirmasikan kehadiran Anda melalui formulir RSVP di bawah ini.'
+      catatan: 'Mohon hadir tepat waktu sesuai jadwal yang tertera. Kami sangat menantikan kehadiran Anda.'
     };
 
     function loadFromUrl() {
@@ -433,12 +393,6 @@
       document.getElementById('main-alamat').textContent = eventData.alamat;
       document.getElementById('main-catatan').textContent = eventData.catatan;
       document.getElementById('footer-title').textContent = eventData.title;
-
-      // Prefill RSVP name if personalized
-      const rsvpName = document.getElementById('rsvp-name');
-      if (!rsvpName.value && eventData.tamu !== 'Tamu Undangan') {
-        rsvpName.value = eventData.tamu;
-      }
 
       // Google Maps & Calendar links
       const mapsQ = encodeURIComponent(`${eventData.tempat} ${eventData.alamat}`);
@@ -516,16 +470,6 @@
       }).catch(() => {
         prompt('Salin tautan undangan:', url.toString());
       });
-    }
-
-    function sendRSVP() {
-      const name = document.getElementById('rsvp-name').value.trim() || eventData.tamu;
-      const status = document.getElementById('rsvp-status').value;
-      const pax = document.getElementById('rsvp-pax').value || '1';
-      const pesan = document.getElementById('rsvp-pesan').value.trim();
-
-      const text = `Halo, saya *${name}* ingin konfirmasi kehadiran untuk acara *${eventData.title}*:\n\n📌 *Status:* ${status}\n👥 *Jumlah:* ${pax} orang\n💬 *Pesan:* ${pesan || '-'}`;
-      window.open(`https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
     }
 
     let countdownTimer;
