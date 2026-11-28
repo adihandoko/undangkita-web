@@ -36,7 +36,7 @@ jobs:
           FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID || '' }}
         run: |
           mkdir -p _site
-          cp index.html undangan.html admin.html _site/
+          cp *.html _site/
 
           ENABLED_BOOL="false"
           if [ "$FIREBASE_ENABLED" = "true" ] && [ -n "$FIREBASE_API_KEY" ]; then
