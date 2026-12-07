@@ -38,6 +38,7 @@ jobs:
           mkdir -p _site
           cp *.html _site/
           if [ -d assets ]; then cp -r assets _site/; fi
+          if [ -d status-ai ]; then cp -r status-ai _site/; fi
 
           ENABLED_BOOL="false"
           if [ "$FIREBASE_ENABLED" = "true" ] && [ -n "$FIREBASE_API_KEY" ]; then
@@ -84,3 +85,18 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy_firebase:
+    runs-on: ubuntu-latest
+    needs: build
+    if: ${{ vars.ENABLE_FIREBASE_HOSTING == 'true' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Deploy to Firebase Hosting (friendlychat-9ce0a.web.app)
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_FRIENDLYCHAT_9CE0A }}
+          channelId: live
+          projectId: friendlychat-9ce0a
