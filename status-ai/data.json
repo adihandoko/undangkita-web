@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-08 08:41:44 WIB",
-  "updated_at_iso": "2026-12-08T08:41:44+07:00",
-  "state": "SHUTTING_DOWN",
-  "status_message": "Batch selesai (4 video) — komputer mati otomatis.",
+  "updated_at": "2026-12-09 05:13:58 WIB",
+  "updated_at_iso": "2026-12-09T05:13:58+07:00",
+  "state": "RUNNING",
+  "status_message": "Membuat Short 1/6 (jadwal 08:00 WIB)",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,13 +17,13 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 138.3,
+  "disk_free_gb": 137.6,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Running",
+        "state": "Ready",
         "next": "2026-12-09 07:00"
       }
     ]
@@ -320,5 +320,5 @@
       "error": ""
     }
   ],
-  "log_tail": "  [Upload] 42%\n  [Upload] 63%\n  [Upload] 85%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/8Y-ui8wTUuo\n================================================================\n----------------------------------------------------------------\n[2026-12-08 08:09:22] SELESAI SUKSES! https://www.youtube.com/shorts/8Y-ui8wTUuo [Jadwal tayang: 2026-12-08T20:30:00+07:00]\n\n[2026-12-08 08:09:27] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-08 08:14:31] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-08 08:19:31] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-08 08:24:31] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-08 08:29:31] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-08 08:34:32] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-08 08:39:32] >>> BATCH VIDEO #4/4 <<<\n[2026-12-08 08:39:32] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-08 08:39:36] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-09T07:00:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n  [Token] Input: 820 | Output: 585 | Total: 1405 token\n\n  Judul : Untukmu Ibu yang Lelah Tanpa Mengeluh\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Mengunduh media HD -> pixabay_86867_tired_woman_resting_head_dark_room.mp4 ...\n  [Footage] Scene 1/5 ('tired woman resting head dark room') -> pixabay_86867_tired_woman_resting_head_dark_room.mp4\n  [Footage] Mengunduh media HD -> pixabay_165063_soft_candlelight_night_bedroom_warmt.mp4 ...\n  [Footage] Scene 2/5 ('soft candlelight night bedroom warmth') -> pixabay_165063_soft_candlelight_night_bedroom_warmt.mp4\n  [Footage] Mengunduh media HD -> pixabay_62249_peaceful_night_sky_stars_calming.mp4 ...\n  [Footage] Scene 3/5 ('peaceful night sky stars calming') -> pixabay_62249_peaceful_night_sky_stars_calming.mp4\n  [Footage] Mengunduh media HD -> pixabay_49981_warm_morning_sunlight_window_peacefu.mp4 ...\n  [Footage] Scene 4/5 ('warm morning sunlight window peaceful') -> pixabay_49981_warm_morning_sunlight_window_peacefu.mp4\n  [Footage] Mengunduh media HD -> pixabay_389660_gentle_hands_praying_duaa_warm_light.mp4 ...\n  [Footage] Scene 5/5 ('gentle hands praying duaa warm light') -> pixabay_389660_gentle_hands_praying_duaa_warm_light.mp4\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Narasi Gemini TTS (Orus) selesai (60.09 dtk, 1 request!)\n  Total durasi video: 60.09 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: 07_debussy_arabesque1.oga\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1803 frames (8%)\n  [Composite] 300/1803 frames (16%)\n  [Composite] 450/1803 frames (24%)\n  [Composite] 600/1803 frames (33%)\n  [Composite] 750/1803 frames (41%)\n  [Composite] 900/1803 frames (49%)\n  [Composite] 1050/1803 frames (58%)\n  [Composite] 1200/1803 frames (66%)\n  [Composite] 1350/1803 frames (74%)\n  [Composite] 1500/1803 frames (83%)\n  [Composite] 1650/1803 frames (91%)\n  [Composite] 1800/1803 frames (99%)\n  [Composite] 1803/1803 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261208_083959_pro_untuknabi_untukmu_ibu_yang_lelah_tanpa_mengeluh\\untuknabi_pro.mp4 (22.98 MB)\n  Thumbnail : output\\20261208_083959_pro_untuknabi_untukmu_ibu_yang_lelah_tanpa_mengeluh\\thumbnail.png\n  Info/Teks : output\\20261208_083959_pro_untuknabi_untukmu_ibu_yang_lelah_tanpa_mengeluh\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Untukmu Ibu yang Lelah Tanpa Mengeluh #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 17%\n  [Upload] 34%\n  [Upload] 52%\n  [Upload] 69%\n  [Upload] 87%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/FhheUIlkYlU\n================================================================\n----------------------------------------------------------------\n[2026-12-08 08:41:40] SELESAI SUKSES! https://www.youtube.com/shorts/FhheUIlkYlU [Jadwal tayang: 2026-12-09T07:00:00+07:00]\n\n================================================================\n[2026-12-08 08:41:44] BATCH SELESAI! Total diproses: 4 video.\n[2026-12-08 08:41:44] 🔌 AUTO-SHUTDOWN: Komputer akan dimatikan dalam 60 detik! (Klik 'Batalkan Shutdown' di Dashboard atau ketik `shutdown /a` untuk membatalkan.)"
+  "log_tail": "[2026-12-09 05:13:58] === MULAI BATCH 6 SHORTS (PER 1 JAM) + 1 VIDEO PANJANG 8 MENIT ===\n\n[2026-12-09 05:13:58] ========== SHORT 1/6 -> JADWAL 2026-12-09T08:00:00+07:00 =========="
 }
