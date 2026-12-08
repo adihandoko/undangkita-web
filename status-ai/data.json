@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-09 05:19:30 WIB",
-  "updated_at_iso": "2026-12-09T05:19:30+07:00",
+  "updated_at": "2026-12-09 05:21:35 WIB",
+  "updated_at_iso": "2026-12-09T05:21:35+07:00",
   "state": "RUNNING",
-  "status_message": "Membuat Short 3/6 (jadwal 10:00 WIB)",
+  "status_message": "Membuat Short 4/6 (jadwal 11:00 WIB)",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -79,6 +79,18 @@
     }
   ],
   "history": [
+    {
+      "id": "a64799e7",
+      "mode": "pro",
+      "title": "Ketika Rumah Tangga Terasa Berat",
+      "youtube_url": "https://www.youtube.com/shorts/HVavrxB2zw0",
+      "youtube_id": "HVavrxB2zw0",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-09T10:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-09 05:21:35",
+      "error": ""
+    },
     {
       "id": "17725b1c",
       "mode": "pro",
@@ -306,19 +318,7 @@
       "status": "success",
       "created_at": "2026-12-07 04:48:02",
       "error": ""
-    },
-    {
-      "id": "0b74ffed",
-      "mode": "tokoh",
-      "title": "ketika pemain bola dunia jujur dengan keterbatasannya...",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-07 04:43:24",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-09 05:13:58] === MULAI BATCH 6 SHORTS (PER 1 JAM) + 1 VIDEO PANJANG 8 MENIT ===\n\n[2026-12-09 05:13:58] ========== SHORT 1/6 -> JADWAL 2026-12-09T08:00:00+07:00 ==========\n  [AI Scout] Kandidat: Ustadz Hanan Attaki — LA TAHZAN (🎙USTADZ HANNAN ATTAKI) (https://www.youtube.com/watch?v=npwVfN7OL8c)\n  [Fallback] Tokoh #1 ditolak/gagal (exit 1), beralih ke PRO Sinematik...\n  [OK] Short 1/6 (PRO): Untuk Istri dan Ibu yang Lelah Tapi Tak Bisa Mengeluh -> https://www.youtube.com/shorts/kDQMVvwdef0 @ 2026-12-09T08:00:00+07:00\n\n[2026-12-09 05:17:13] ========== SHORT 2/6 -> JADWAL 2026-12-09T09:00:00+07:00 ==========\n  [Fallback] AI Scout error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman), beralih ke PRO Sinematik...\n  [OK] Short 2/6 (PRO): Tenangkan Hati Saat Menunggu Jodoh -> https://www.youtube.com/shorts/ySg6V4OikkE @ 2026-12-09T09:00:00+07:00\n\n[2026-12-09 05:19:30] ========== SHORT 3/6 -> JADWAL 2026-12-09T10:00:00+07:00 =========="
+  "log_tail": "[2026-12-09 05:13:58] === MULAI BATCH 6 SHORTS (PER 1 JAM) + 1 VIDEO PANJANG 8 MENIT ===\n\n[2026-12-09 05:13:58] ========== SHORT 1/6 -> JADWAL 2026-12-09T08:00:00+07:00 ==========\n  [AI Scout] Kandidat: Ustadz Hanan Attaki — LA TAHZAN (🎙USTADZ HANNAN ATTAKI) (https://www.youtube.com/watch?v=npwVfN7OL8c)\n  [Fallback] Tokoh #1 ditolak/gagal (exit 1), beralih ke PRO Sinematik...\n  [OK] Short 1/6 (PRO): Untuk Istri dan Ibu yang Lelah Tapi Tak Bisa Mengeluh -> https://www.youtube.com/shorts/kDQMVvwdef0 @ 2026-12-09T08:00:00+07:00\n\n[2026-12-09 05:17:13] ========== SHORT 2/6 -> JADWAL 2026-12-09T09:00:00+07:00 ==========\n  [Fallback] AI Scout error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman), beralih ke PRO Sinematik...\n  [OK] Short 2/6 (PRO): Tenangkan Hati Saat Menunggu Jodoh -> https://www.youtube.com/shorts/ySg6V4OikkE @ 2026-12-09T09:00:00+07:00\n\n[2026-12-09 05:19:30] ========== SHORT 3/6 -> JADWAL 2026-12-09T10:00:00+07:00 ==========\n  [Fallback] AI Scout error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman), beralih ke PRO Sinematik...\n  [OK] Short 3/6 (PRO): Ketika Rumah Tangga Terasa Berat -> https://www.youtube.com/shorts/HVavrxB2zw0 @ 2026-12-09T10:00:00+07:00\n\n[2026-12-09 05:21:35] ========== SHORT 4/6 -> JADWAL 2026-12-09T11:00:00+07:00 =========="
 }
