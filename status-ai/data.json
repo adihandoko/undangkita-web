@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-08 07:33:55 WIB",
-  "updated_at_iso": "2026-12-08T07:33:55+07:00",
-  "state": "RUNNING",
-  "status_message": "Memproduksi: PRO Sinematik: Topik Sirah Otomatis",
+  "updated_at": "2026-12-08 07:36:55 WIB",
+  "updated_at_iso": "2026-12-08T07:36:55+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: Saat Beban Hidup Terasa Terlalu Berat di Pundakmu",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,7 +17,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 138.7,
+  "disk_free_gb": 138.4,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -67,6 +67,30 @@
     }
   ],
   "history": [
+    {
+      "id": "3a66a163",
+      "mode": "pro",
+      "title": "Saat Beban Hidup Terasa Terlalu Berat di Pundakmu",
+      "youtube_url": "https://www.youtube.com/shorts/JTIskziJBow",
+      "youtube_id": "JTIskziJBow",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-08T17:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-08 07:36:55",
+      "error": ""
+    },
+    {
+      "id": "6bf8b581",
+      "mode": "pro",
+      "title": "Saat Beban Hidup Terasa Terlalu Berat di Pundakmu",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-08 07:35:58",
+      "error": ""
+    },
     {
       "id": "b1855e44",
       "mode": "pro",
@@ -282,31 +306,7 @@
       "status": "success",
       "created_at": "2026-12-07 04:43:24",
       "error": ""
-    },
-    {
-      "id": "70ad5b59",
-      "mode": "classic",
-      "title": "Saat Dihujat & Disakiti: Pelajaran dari Kisah Nabi di Thaif",
-      "youtube_url": "https://www.youtube.com/shorts/GY133kSAcbU",
-      "youtube_id": "GY133kSAcbU",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-07 04:43:24",
-      "error": ""
-    },
-    {
-      "id": "664fa074",
-      "mode": "classic",
-      "title": "Cara Bicara di Depan Banyak Orang",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-07 04:43:24",
-      "error": ""
     }
   ],
-  "log_tail": "Istirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (07:00, 12:00, 17:30, 20:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-08 07:00:01] >>> BATCH VIDEO #1/4 <<<\n[2026-12-08 07:00:01] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), beralih ke PRO Sinematik Sirah...\n[2026-12-08 07:00:14] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-08T12:00:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n[AI] Gemini skrip gagal (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), fallback ke Ollama lokal...\n[AI] Menyalakan server lokal Ollama...\n[AI] Meminta Ollama (gemma3:4b) menulis skrip @untuknabi (percobaan 1)...\n[AI] Meminta Ollama (gemma3:4b) menulis skrip @untuknabi (percobaan 2)...\n\n  Judul : Ingin Menikah Tapi Merasa Belum Siap Finansial? Begini Cara Nabi Muhammad Memandang Rezeki\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Mengunduh media HD -> pixabay_140111_person_window_sunset_thoughtful.mp4 ...\n  [Footage] Scene 1/5 ('person window sunset thoughtful') -> pixabay_140111_person_window_sunset_thoughtful.mp4\n  [Footage] Mengunduh media HD -> pixabay_214766_mosque_golden_hour_silhouette.mp4 ...\n  [Footage] Scene 2/5 ('mosque golden hour silhouette') -> pixabay_214766_mosque_golden_hour_silhouette.mp4\n  [Footage] Mengunduh media HD -> pixabay_62399_sunlight_forest_nature_peaceful.mp4 ...\n  [Footage] Scene 3/5 ('sunlight forest nature peaceful') -> pixabay_62399_sunlight_forest_nature_peaceful.mp4\n  [Footage] Mengunduh media HD -> pixabay_149958_sunrise_mountain_sky_clouds.mp4 ...\n  [Footage] Scene 4/5 ('sunrise mountain sky clouds') -> pixabay_149958_sunrise_mountain_sky_clouds.mp4\n  [Footage] Mengunduh media HD -> pixabay_283431_starry_night_sky_peaceful.mp4 ...\n  [Footage] Scene 5/5 ('starry night sky peaceful') -> pixabay_283431_starry_night_sky_peaceful.mp4\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Narasi Gemini TTS (Orus) selesai (44.34 dtk, 1 request!)\n  Total durasi video: 44.34 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: 04_bach_air_on_g.ogg\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1331 frames (11%)\n  [Composite] 300/1331 frames (22%)\n  [Composite] 450/1331 frames (33%)\n  [Composite] 600/1331 frames (45%)\n  [Composite] 750/1331 frames (56%)\n  [Composite] 900/1331 frames (67%)\n  [Composite] 1050/1331 frames (78%)\n  [Composite] 1200/1331 frames (90%)\n  [Composite] 1331/1331 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261208_070209_pro_untuknabi_ingin_menikah_tapi_merasa_belum_siap_fin\\untuknabi_pro.mp4 (32.75 MB)\n  Thumbnail : output\\20261208_070209_pro_untuknabi_ingin_menikah_tapi_merasa_belum_siap_fin\\thumbnail.png\n  Info/Teks : output\\20261208_070209_pro_untuknabi_ingin_menikah_tapi_merasa_belum_siap_fin\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Ingin Menikah Tapi Merasa Belum Siap Finansial? Begini Cara Nabi Muhammad Memandang Rezeki #shorts' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #rezeki #nikahmuda #teladannabi #hikmah #islami\n  [Upload] 12%\n  [Upload] 24%\n  [Upload] 36%\n  [Upload] 48%\n  [Upload] 61%\n  [Upload] 73%\n  [Upload] 85%\n  [Upload] 97%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/MkAM04ZNLAM\n================================================================\n----------------------------------------------------------------\n[2026-12-08 07:03:40] SELESAI SUKSES! https://www.youtube.com/shorts/MkAM04ZNLAM [Jadwal tayang: 2026-12-08T12:00:00+07:00]\n\n[2026-12-08 07:03:45] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-08 07:08:50] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-08 07:13:50] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-08 07:18:50] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-08 07:23:50] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-08 07:28:50] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-08 07:33:50] >>> BATCH VIDEO #2/4 <<<\n[2026-12-08 07:33:50] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-08 07:33:55] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis"
+  "log_tail": "\n[2026-12-08 07:33:50] >>> BATCH VIDEO #2/4 <<<\n[2026-12-08 07:33:50] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-08 07:33:55] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-08T17:30:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n  [Token] Input: 794 | Output: 595 | Total: 1389 token\n\n  Judul : Saat Beban Hidup Terasa Terlalu Berat di Pundakmu\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Mengunduh media HD -> pixabay_149927_sad_man_looking_out_window_night_rai.mp4 ...\n  [Footage] Scene 1/5 ('sad man looking out window night rain') -> pixabay_149927_sad_man_looking_out_window_night_rai.mp4\n  [Footage] Mengunduh media HD -> pixabay_62249_mosque_silhouette_sunset_calm_warm.mp4 ...\n  [Footage] Scene 2/5 ('mosque silhouette sunset calm warm') -> pixabay_62249_mosque_silhouette_sunset_calm_warm.mp4\n  [Footage] Mengunduh media HD -> pixabay_283431_peaceful_starry_night_sky_cinematic.mp4 ...\n  [Footage] Scene 3/5 ('peaceful starry night sky cinematic') -> pixabay_283431_peaceful_starry_night_sky_cinematic.mp4\n  [Footage] Mengunduh media HD -> pixabay_227567_sunrise_ocean_calm_warm_light.mp4 ...\n  [Footage] Scene 4/5 ('sunrise ocean calm warm light') -> pixabay_227567_sunrise_ocean_calm_warm_light.mp4\n  [Footage] Mengunduh media HD -> pixabay_73847_soft_morning_light_hands_praying_sil.mp4 ...\n  [Footage] Scene 5/5 ('soft morning light hands praying silhouette') -> pixabay_73847_soft_morning_light_hands_praying_sil.mp4\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Narasi Gemini TTS (Orus) selesai (50.74 dtk, 1 request!)\n  Total durasi video: 50.74 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: chopin_nocturne_pd.ogg\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1523 frames (9%)\n  [Composite] 300/1523 frames (19%)\n  [Composite] 450/1523 frames (29%)\n  [Composite] 600/1523 frames (39%)\n  [Composite] 750/1523 frames (49%)\n  [Composite] 900/1523 frames (59%)\n  [Composite] 1050/1523 frames (68%)\n  [Composite] 1200/1523 frames (78%)\n  [Composite] 1350/1523 frames (88%)\n  [Composite] 1500/1523 frames (98%)\n  [Composite] 1523/1523 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261208_073449_pro_untuknabi_saat_beban_hidup_terasa_terlalu_berat_di\\untuknabi_pro.mp4 (101.93 MB)\n  Thumbnail : output\\20261208_073449_pro_untuknabi_saat_beban_hidup_terasa_terlalu_berat_di\\thumbnail.png\n  Info/Teks : output\\20261208_073449_pro_untuknabi_saat_beban_hidup_terasa_terlalu_berat_di\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Saat Beban Hidup Terasa Terlalu Berat di Pundakmu #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 3%\n  [Upload] 7%\n  [Upload] 11%\n  [Upload] 15%\n  [Upload] 19%\n  [Upload] 23%\n  [Upload] 27%\n  [Upload] 31%\n  [Upload] 35%\n  [Upload] 39%\n  [Upload] 43%\n  [Upload] 47%\n  [Upload] 51%\n  [Upload] 54%\n  [Upload] 58%\n  [Upload] 62%\n  [Upload] 66%\n  [Upload] 70%\n  [Upload] 74%\n  [Upload] 78%\n  [Upload] 82%\n  [Upload] 86%\n  [Upload] 90%\n  [Upload] 94%\n  [Upload] 98%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/JTIskziJBow\n================================================================\n----------------------------------------------------------------\n[2026-12-08 07:36:55] SELESAI SUKSES! https://www.youtube.com/shorts/JTIskziJBow [Jadwal tayang: 2026-12-08T17:30:00+07:00]"
 }
