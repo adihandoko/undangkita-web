@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-09 08:03:10 WIB",
-  "updated_at_iso": "2026-12-09T08:03:10+07:00",
-  "state": "RUNNING",
-  "status_message": "Memproduksi: Tokoh Asli: Jusuf Hamka",
+  "updated_at": "2026-12-09 08:05:38 WIB",
+  "updated_at_iso": "2026-12-09T08:05:38+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,7 +17,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 129.5,
+  "disk_free_gb": 129.4,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -93,16 +93,40 @@
       "id": "a46b7f78",
       "mode": "tokoh",
       "tokoh_name": "Jusuf Hamka",
-      "result_title": "",
+      "result_title": "Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka",
       "context": "Pengusaha dermawan Jusuf Hamka membagikan pesan mendalam tentang pentingnya hidup sederhana dan gemar berbagi kepada anak-anaknya. Pandangan",
-      "status": "running",
-      "youtube_url": "",
-      "publish_at": "",
+      "status": "done",
+      "youtube_url": "https://www.youtube.com/shorts/T8FBNxbCHaA",
+      "publish_at": "2026-12-09T20:30:00+07:00",
       "created_at": "2026-12-09 08:03:10",
       "error": ""
     }
   ],
   "history": [
+    {
+      "id": "d56d8d05",
+      "mode": "tokoh",
+      "title": "Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka",
+      "youtube_url": "https://www.youtube.com/shorts/T8FBNxbCHaA",
+      "youtube_id": "T8FBNxbCHaA",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-09T20:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-09 08:05:38",
+      "error": ""
+    },
+    {
+      "id": "f5b889f4",
+      "mode": "tokoh",
+      "title": "Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-09 08:05:16",
+      "error": ""
+    },
     {
       "id": "3020b43a",
       "mode": "pro",
@@ -318,31 +342,7 @@
       "status": "success",
       "created_at": "2026-12-08 07:35:58",
       "error": ""
-    },
-    {
-      "id": "b1855e44",
-      "mode": "pro",
-      "title": "Ingin Menikah Tapi Merasa Belum Siap Finansial? Begini Cara Nabi Muhammad Memandang Rezeki",
-      "youtube_url": "https://www.youtube.com/shorts/MkAM04ZNLAM",
-      "youtube_id": "MkAM04ZNLAM",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-08T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-08 07:03:40",
-      "error": ""
-    },
-    {
-      "id": "118bce3f",
-      "mode": "pro",
-      "title": "Ingin Menikah Tapi Merasa Belum Siap Finansial? Begini Cara Nabi Muhammad Memandang Rezeki",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-08 07:02:58",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-09 07:00:42] GAGAL (exit 1)\n\n[2026-12-09 07:00:47] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-09 07:05:52] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-09 07:10:52] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-09 07:15:52] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-09 07:20:53] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-09 07:25:53] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-09 07:30:53] >>> BATCH VIDEO #2/4 <<<\n[2026-12-09 07:30:53] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), beralih ke PRO Sinematik Sirah...\n[2026-12-09 07:30:57] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-09T17:30:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n  [Token] Input: 801 | Output: 580 | Total: 1381 token\n\n  Judul : Lelah Kejar Rezeki? Ingat Masa Sulit Nabi Muhammad\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Mengunduh media HD -> pixabay_159306_young_man_worried_window_night.mp4 ...\n  [Footage] Scene 1/5 ('young man worried window night') -> pixabay_159306_young_man_worried_window_night.mp4\n  [Footage] Mengunduh media HD -> pixabay_8451_dramatic_sunset_warm_light.mp4 ...\n  [Footage] Scene 2/5 ('dramatic sunset warm light') -> pixabay_8451_dramatic_sunset_warm_light.mp4\n  [Footage] Mengunduh media HD -> pixabay_57647_peaceful_nature_golden_hour.mp4 ...\n  [Footage] Scene 3/5 ('peaceful nature golden hour') -> pixabay_57647_peaceful_nature_golden_hour.mp4\n  [Footage] Mengunduh media HD -> pixabay_44894_birds_flying_sunrise_sky.mp4 ...\n  [Footage] Scene 4/5 ('birds flying sunrise sky') -> pixabay_44894_birds_flying_sunrise_sky.mp4\n  [Footage] Mengunduh media HD -> pixabay_11721_calm_mosque_night_silhouette.mp4 ...\n  [Footage] Scene 5/5 ('calm mosque night silhouette') -> pixabay_11721_calm_mosque_night_silhouette.mp4\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Narasi Gemini TTS (Orus) selesai (52.41 dtk, 1 request!)\n  Total durasi video: 52.41 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: 03_beethoven_moonlight.ogg\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1573 frames (9%)\n  [Composite] 300/1573 frames (19%)\n  [Composite] 450/1573 frames (28%)\n  [Composite] 600/1573 frames (38%)\n  [Composite] 750/1573 frames (47%)\n  [Composite] 900/1573 frames (57%)\n  [Composite] 1050/1573 frames (66%)\n  [Composite] 1200/1573 frames (76%)\n  [Composite] 1350/1573 frames (85%)\n  [Composite] 1500/1573 frames (95%)\n  [Composite] 1573/1573 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261209_073125_pro_untuknabi_lelah_kejar_rezeki_ingat_masa_sulit_nabi\\untuknabi_pro.mp4 (20.36 MB)\n  Thumbnail : output\\20261209_073125_pro_untuknabi_lelah_kejar_rezeki_ingat_masa_sulit_nabi\\thumbnail.png\n  Info/Teks : output\\20261209_073125_pro_untuknabi_lelah_kejar_rezeki_ingat_masa_sulit_nabi\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Lelah Kejar Rezeki? Ingat Masa Sulit Nabi Muhammad #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 19%\n  [Upload] 39%\n  [Upload] 58%\n  [Upload] 78%\n  [Upload] 98%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/KTI5CW8KNA0\n================================================================\n----------------------------------------------------------------\n[2026-12-09 07:32:54] SELESAI SUKSES! https://www.youtube.com/shorts/KTI5CW8KNA0 [Jadwal tayang: 2026-12-09T17:30:00+07:00]\n\n[2026-12-09 07:33:00] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-09 07:38:04] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-09 07:43:04] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-09 07:48:04] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-09 07:53:05] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-09 07:58:05] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-09 08:03:05] >>> BATCH VIDEO #3/4 <<<\n[2026-12-09 08:03:05] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Ditemukan: Jusuf Hamka — SEDERHANA DAN BERMANFAAT; PESAN JUSUF HAMKA PADA ANAK-ANAKNYA. (https://www.youtube.com/watch?v=RMz3R60lz4U)\n[2026-12-09 08:03:10] MEMULAI PRODUKSI — Tokoh Asli: Jusuf Hamka"
+  "log_tail": "frame=  553 fps= 35 q=29.0 size=    4352KiB time=00:00:18.62 bitrate=1914.5kbits/s speed=1.19x elapsed=0:00:15.68    \nframe=  565 fps= 35 q=29.0 size=    4352KiB time=00:00:18.94 bitrate=1881.6kbits/s speed=1.17x elapsed=0:00:16.18    \nframe=  575 fps= 34 q=29.0 size=    4608KiB time=00:00:19.31 bitrate=1954.0kbits/s speed=1.16x elapsed=0:00:16.69    \nframe=  603 fps= 35 q=29.0 size=    4608KiB time=00:00:20.17 bitrate=1870.8kbits/s speed=1.17x elapsed=0:00:17.19    \nframe=  623 fps= 35 q=29.0 size=    4864KiB time=00:00:20.85 bitrate=1911.0kbits/s speed=1.18x elapsed=0:00:17.70    \nframe=  646 fps= 35 q=29.0 size=    5120KiB time=00:00:21.59 bitrate=1942.3kbits/s speed=1.19x elapsed=0:00:18.21    \nframe=  668 fps= 36 q=29.0 size=    5120KiB time=00:00:22.33 bitrate=1877.7kbits/s speed=1.19x elapsed=0:00:18.72    \nframe=  684 fps= 36 q=29.0 size=    5376KiB time=00:00:22.98 bitrate=1915.8kbits/s speed= 1.2x elapsed=0:00:19.22    \nframe=  720 fps= 36 q=29.0 size=    5632KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:19.72    \n[out#0/mp4 @ 00000199c6f0e540] video:5787KiB audio:396KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.459654%\nframe=  765 fps= 38 q=-1.0 Lsize=    6211KiB time=00:00:25.50 bitrate=1995.3kbits/s speed=1.26x elapsed=0:00:20.18    \n[libx264 @ 00000199c6ef9c40] frame I:6     Avg QP:15.87  size: 56335\n[libx264 @ 00000199c6ef9c40] frame P:203   Avg QP:22.03  size: 17958\n[libx264 @ 00000199c6ef9c40] frame B:556   Avg QP:26.08  size:  3492\n[libx264 @ 00000199c6ef9c40] consecutive B-frames:  0.8%  5.2%  5.1% 88.9%\n[libx264 @ 00000199c6ef9c40] mb I  I16..4: 33.0% 60.0%  7.0%\n[libx264 @ 00000199c6ef9c40] mb P  I16..4:  4.1%  7.1%  0.2%  P16..4: 39.7%  7.1%  2.9%  0.0%  0.0%    skip:38.9%\n[libx264 @ 00000199c6ef9c40] mb B  I16..4:  0.3%  0.4%  0.0%  B16..8: 27.0%  0.6%  0.1%  direct: 0.5%  skip:71.1%  L0:45.4% L1:53.2% BI: 1.4%\n[libx264 @ 00000199c6ef9c40] 8x8 transform intra:61.6% inter:91.5%\n[libx264 @ 00000199c6ef9c40] coded y,uvDC,uvAC intra: 27.7% 53.7% 14.0% inter: 3.9% 8.7% 0.1%\n[libx264 @ 00000199c6ef9c40] i16 v,h,dc,p: 64% 14%  6% 16%\n[libx264 @ 00000199c6ef9c40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 45% 15% 21%  3%  3%  5%  3%  4%  3%\n[libx264 @ 00000199c6ef9c40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 40% 21% 12%  3%  5%  7%  4%  4%  2%\n[libx264 @ 00000199c6ef9c40] i8c dc,h,v,p: 37% 16% 38% 10%\n[libx264 @ 00000199c6ef9c40] Weighted P-Frames: Y:4.4% UV:4.4%\n[libx264 @ 00000199c6ef9c40] ref P L0: 65.3%  9.7% 18.7%  6.2%  0.0%\n[libx264 @ 00000199c6ef9c40] ref B L0: 91.5%  7.6%  0.9%\n[libx264 @ 00000199c6ef9c40] ref B L1: 95.5%  4.5%\n[libx264 @ 00000199c6ef9c40] kb/s:1858.84\n[aac @ 00000199c7a27ac0] Qavg: 1.429  Tr: 1.5%  TNS(L): 5.8%  TNS(S): 0.0%  M/S: 69.3%  I/S: 25.2%  PNS: 0.0%\n\n[download] 100% of    6.07MiB in 00:00:22 at 274.88KiB/s\n[VISUAL CHECK] Resolusi klip pembuka: 1920x1080 | Durasi file: 25.5 dtk\n  [Visual] Awal klip gelap (luma=21), geser mulai +1.4s ke frame terang!\n  [Vision Audit] Menggeser awal klip +2.8s ke Frame 2 agar wajah tokoh langsung tampil jelas!\n  [Vision Audit] Tokoh terlihat: YA | Kualitas: 8/10 | Posisi wajah X=0.42 | Tokoh Jusuf Hamka terlihat dengan jelas dan terang pada frame 2.\n[STT LOKAL] Mentranskrip ucapan tokoh (22.7 dtk) dengan faster-whisper lokal...\n  [Local STT] Memuat model lokal faster-whisper (small, int8, 4 threads)...\n  [STT LOKAL] faster-whisper -> Kalimat lengkap: YA | Potong presisi: 8.36s -> 19.16s (10.80 dtk)\n  [STT LOKAL] Teks Hook Tokoh: \"kalau yang kita tahu ya mungkin generasi ket pertama Pak Yusuf sukses biasanya di generasi ket 2, harta itu hilang 70 % dan di generasi ket 3, bisa udah habis total\"\n[GEMINI] Menulis 4 kartu hikmah @untuknabi (gemini-3.5-flash-lite)...\n  [Token] Input: 1249 | Output: 419 | Total: 1668 token\n\n  Judul : Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka\n  Klip  : clip_20261209_080316.mp4 (8.36s -> 19.16s = 10.80 dtk)\n  Beats : 4 kartu hikmah\n\n[B-ROLL] Mengambil klip B-roll HD bergerak dari Pixabay...\n  [Footage] Mengunduh media HD -> pixabay_19627_wealthy_minimalist_city_calm.mp4 ...\n  [Footage] Scene 1/4 ('wealthy minimalist city calm') -> pixabay_19627_wealthy_minimalist_city_calm.mp4\n  [Footage] Mengunduh media HD -> pixabay_1630_warm_indoor_room_soft_light.mp4 ...\n  [Footage] Scene 2/4 ('warm indoor room soft light') -> pixabay_1630_warm_indoor_room_soft_light.mp4\n  [Footage] Scene 3/4 ('mosque sunset silhouette') -> pixabay_367929_mosque_sunset_silhouette.mp4 (cache)\n  [Footage] Scene 4/4 ('sunrise ocean calm') -> pixabay_62249_sunrise_ocean_calm.mp4 (cache)\n[NARATOR] Membacakan 4 kartu hikmah via Gemini TTS (Orus) [1 request]...\n  [Narator] Selesai via Gemini TTS (26.52 dtk)\n\n[RENDER] Merender video High-Retention nv9EfjNKVrQ + Hook 0.0d + Narator (1080x1920 @ 30 FPS)...\n  [Video] Menyiapkan klip tokoh asli (10.8 dtk, fokus wajah X=0.42)...\n  [Musik] Menggunakan musik emosional: 05_chopin_prelude_em.wav\n  [Audio] Memadukan suara narator + auto-ducking musik piano...\n  [Composite] 150/1227 frames (12%)\n  [Composite] 300/1227 frames (24%)\n  [Composite] 450/1227 frames (36%)\n  [Composite] 600/1227 frames (48%)\n  [Composite] 750/1227 frames (61%)\n  [Composite] 900/1227 frames (73%)\n  [Composite] 1050/1227 frames (85%)\n  [Composite] 1200/1227 frames (97%)\n  [Composite] 1227/1227 frames (100%)\n\n================================================================\n  SELESAI! VIDEO FORMAT TOKOH -> HIKMAH NABI SIAP TAYANG!\n================================================================\n  Video     : output\\20261209_080411_tokoh_kekayaan_sejati_teladan_rasulullah_jusuf\\untuknabi_tokoh.mp4 (20.10 MB)\n  Thumbnail : output\\20261209_080411_tokoh_kekayaan_sejati_teladan_rasulullah_jusuf\\thumbnail.png\n  Info/Teks : output\\20261209_080411_tokoh_kekayaan_sejati_teladan_rasulullah_jusuf\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Kekayaan Sejati Teladan Rasulullah & Jusuf Hamka #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 19%\n  [Upload] 39%\n  [Upload] 59%\n  [Upload] 79%\n  [Upload] 99%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/T8FBNxbCHaA\n================================================================\n----------------------------------------------------------------\n[2026-12-09 08:05:38] SELESAI SUKSES! https://www.youtube.com/shorts/T8FBNxbCHaA [Jadwal tayang: 2026-12-09T20:30:00+07:00]"
 }
