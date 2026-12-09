@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-09 08:38:21 WIB",
-  "updated_at_iso": "2026-12-09T08:38:21+07:00",
-  "state": "SHUTTING_DOWN",
-  "status_message": "Batch selesai (4 video) — komputer mati otomatis.",
+  "updated_at": "2026-12-10 05:43:16 WIB",
+  "updated_at_iso": "2026-12-10T05:43:16+07:00",
+  "state": "IDLE",
+  "status_message": "Video Dokumenter Dinamis Kiamat 11.36 Menit (Gemini TTS Orus) selesai!",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,13 +17,13 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 129.3,
+  "disk_free_gb": 126.5,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Running",
+        "state": "Ready",
         "next": "2026-12-10 07:00"
       }
     ]
@@ -115,6 +115,18 @@
     }
   ],
   "history": [
+    {
+      "id": "52e451ef",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] Serius, Kenapa Tanda Kiamat Ini Persis Banget Sama Kondisi Dunia Hari Ini?!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-10 05:42:57",
+      "error": ""
+    },
     {
       "id": "68716fca",
       "mode": "tokoh",
@@ -341,18 +353,6 @@
       "publish_at": "",
       "status": "success",
       "created_at": "2026-12-08 08:08:58",
-      "error": ""
-    },
-    {
-      "id": "3a66a163",
-      "mode": "pro",
-      "title": "Saat Beban Hidup Terasa Terlalu Berat di Pundakmu",
-      "youtube_url": "https://www.youtube.com/shorts/JTIskziJBow",
-      "youtube_id": "JTIskziJBow",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-08T17:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-08 07:36:55",
       "error": ""
     }
   ],
