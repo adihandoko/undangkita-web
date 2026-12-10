@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-11 05:07:15 WIB",
-  "updated_at_iso": "2026-12-11T05:07:15+07:00",
+  "updated_at": "2026-12-11 06:35:42 WIB",
+  "updated_at_iso": "2026-12-11T06:35:42+07:00",
   "state": "IDLE",
-  "status_message": "Mode Growth Aktif: 2 Shorts Tokoh Asli/hari (12:00 & 19:30 WIB, anti-spam!)",
+  "status_message": "Film Dokumenter Sirah Hijrah (~19 Menit, 1080p) selesai dirender & siap upload!",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 122.1,
+  "disk_free_gb": 123.1,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -125,6 +125,18 @@
     }
   ],
   "history": [
+    {
+      "id": "8235a28c",
+      "mode": "sirah20m",
+      "title": "[20M SIRAH] DETIK-DETIK HIJRAH NABI MUHAMMAD: Malam Pengepungan Mekkah, Keajaiban Gua Tsur, Hingga Tiba di Madinah",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-11 06:35:04",
+      "error": ""
+    },
     {
       "id": "ae1e4901",
       "mode": "pro",
@@ -351,18 +363,6 @@
       "publish_at": "",
       "status": "success",
       "created_at": "2026-12-10 05:42:57",
-      "error": ""
-    },
-    {
-      "id": "68716fca",
-      "mode": "tokoh",
-      "title": "Beratnya Menjaga Rumah Tangga | Untuk Nabi",
-      "youtube_url": "https://www.youtube.com/shorts/EARGWBYHaec",
-      "youtube_id": "EARGWBYHaec",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-10T07:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-09 08:38:15",
       "error": ""
     }
   ],
