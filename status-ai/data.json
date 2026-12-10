@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-11 04:33:13 WIB",
-  "updated_at_iso": "2026-12-11T04:33:13+07:00",
+  "updated_at": "2026-12-11 04:48:36 WIB",
+  "updated_at_iso": "2026-12-11T04:48:36+07:00",
   "state": "RUNNING",
-  "status_message": "Merender Video Panjang Dinamis v2 (Gemini TTS Orus)",
+  "status_message": "Membuat Short 1/6 (jadwal 08:00 WIB)",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,7 +17,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 124.3,
+  "disk_free_gb": 123.2,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -127,6 +127,30 @@
     }
   ],
   "history": [
+    {
+      "id": "eac94753",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] Kenapa Hidup Makin Cemas Padahal Rezeki Sudah Dijamin?! Bedah Cara Nabi Menaklukkan Overthinking",
+      "youtube_url": "https://www.youtube.com/watch?v=tH84wZdbue4",
+      "youtube_id": "tH84wZdbue4",
+      "privacy": "private",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-11 04:48:30",
+      "error": ""
+    },
+    {
+      "id": "072245f5",
+      "mode": "classic",
+      "title": "20261211_043322_long8m_v2_kenapa_hidup_makin_cemas_padahal_rezeki_",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-11 04:44:27",
+      "error": ""
+    },
     {
       "id": "e2d93708",
       "mode": "pro",
@@ -342,31 +366,7 @@
       "status": "success",
       "created_at": "2026-12-09 05:21:35",
       "error": ""
-    },
-    {
-      "id": "17725b1c",
-      "mode": "pro",
-      "title": "Tenangkan Hati Saat Menunggu Jodoh",
-      "youtube_url": "https://www.youtube.com/shorts/ySg6V4OikkE",
-      "youtube_id": "ySg6V4OikkE",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-09T09:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-09 05:19:30",
-      "error": ""
-    },
-    {
-      "id": "6c95bfc7",
-      "mode": "pro",
-      "title": "Untuk Istri dan Ibu yang Lelah Tapi Tak Bisa Mengeluh",
-      "youtube_url": "https://www.youtube.com/shorts/kDQMVvwdef0",
-      "youtube_id": "kDQMVvwdef0",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-09T08:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-09 05:17:13",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-11 04:33:13] === MULAI PRODUKSI: 1 VIDEO PANJANG DINAMIS v2 + 6 SHORTS (08:00-13:00 WIB) ===\n\n[2026-12-11 04:33:13] ========== PHASE 1: VIDEO PANJANG DINAMIS v2 (REZEKI & OVERTHINKING) =========="
+  "log_tail": "[2026-12-11 04:33:13] === MULAI PRODUKSI: 1 VIDEO PANJANG DINAMIS v2 + 6 SHORTS (08:00-13:00 WIB) ===\n\n[2026-12-11 04:33:13] ========== PHASE 1: VIDEO PANJANG DINAMIS v2 (REZEKI & OVERTHINKING) ==========\n  [YOUTUBE] Custom Thumbnail 16:9 video panjang berhasil dipasang!\n[2026-12-11 04:48:36] Video Panjang selesai (exit 0) -> https://www.youtube.com/watch?v=tH84wZdbue4\n\n[2026-12-11 04:48:36] ========== SHORT 1/6 -> JADWAL 2026-12-11T08:00:00+07:00 =========="
 }
