@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-10 07:00:11 WIB",
-  "updated_at_iso": "2026-12-10T07:00:11+07:00",
-  "state": "RUNNING",
-  "status_message": "Memproduksi: PRO Sinematik: Topik Sirah Otomatis",
+  "updated_at": "2026-12-10 07:02:35 WIB",
+  "updated_at_iso": "2026-12-10T07:02:35+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: Saat Kamu Ingin Marah, Ingat Ini",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,7 +17,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 126.4,
+  "disk_free_gb": 126.3,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -115,6 +115,18 @@
     }
   ],
   "history": [
+    {
+      "id": "a81b1e20",
+      "mode": "pro",
+      "title": "Saat Kamu Ingin Marah, Ingat Ini",
+      "youtube_url": "https://www.youtube.com/shorts/768cqGgVcHk",
+      "youtube_id": "768cqGgVcHk",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-10T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-10 07:02:35",
+      "error": ""
+    },
     {
       "id": "52e451ef",
       "mode": "long8m_v2",
@@ -342,19 +354,7 @@
       "status": "success",
       "created_at": "2026-12-08 08:09:22",
       "error": ""
-    },
-    {
-      "id": "a74b2246",
-      "mode": "tokoh",
-      "title": "Pesan untuk Perempuan Hebat yang Sedang Lelah | Untuk Nabi",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-08 08:08:58",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-10 07:00:01] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 4 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (07:00, 12:00, 17:30, 20:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-10 07:00:01] >>> BATCH VIDEO #1/4 <<<\n[2026-12-10 07:00:01] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-10 07:00:11] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis"
+  "log_tail": "[2026-12-10 07:00:01] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 4 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (07:00, 12:00, 17:30, 20:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-10 07:00:01] >>> BATCH VIDEO #1/4 <<<\n[2026-12-10 07:00:01] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-10 07:00:11] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-10T12:00:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n  [Token] Input: 765 | Output: 583 | Total: 1348 token\n\n  Judul : Saat Kamu Ingin Marah, Ingat Ini\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Scene 1/5 ('rain window night calm') -> pixabay_149927_rain_window_night_calm.mp4 (cache)\n  [Footage] Scene 2/5 ('mosque sunset silhouette') -> pixabay_367929_mosque_sunset_silhouette.mp4 (cache)\n  [Footage] Scene 3/5 ('peaceful starry night sky') -> pixabay_283431_peaceful_starry_night_sky.mp4 (cache)\n  [Footage] Scene 4/5 ('sunrise ocean calm') -> pixabay_62249_sunrise_ocean_calm.mp4 (cache)\n  [Footage] Scene 5/5 ('soft morning light window') -> pixabay_227567_soft_morning_light_window.mp4 (cache)\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Narasi Gemini TTS (Orus) selesai (49.65 dtk, 1 request!)\n  Total durasi video: 49.65 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: 11_liszt_consolation3.ogg\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1490 frames (10%)\n  [Composite] 300/1490 frames (20%)\n  [Composite] 450/1490 frames (30%)\n  [Composite] 600/1490 frames (40%)\n  [Composite] 750/1490 frames (50%)\n  [Composite] 900/1490 frames (60%)\n  [Composite] 1050/1490 frames (70%)\n  [Composite] 1200/1490 frames (80%)\n  [Composite] 1350/1490 frames (90%)\n  [Composite] 1490/1490 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261210_070021_pro_untuknabi_saat_kamu_ingin_marah_ingat_ini\\untuknabi_pro.mp4 (103.82 MB)\n  Thumbnail : output\\20261210_070021_pro_untuknabi_saat_kamu_ingin_marah_ingat_ini\\thumbnail.png\n  Info/Teks : output\\20261210_070021_pro_untuknabi_saat_kamu_ingin_marah_ingat_ini\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Saat Kamu Ingin Marah, Ingat Ini #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 3%\n  [Upload] 7%\n  [Upload] 11%\n  [Upload] 15%\n  [Upload] 19%\n  [Upload] 23%\n  [Upload] 26%\n  [Upload] 30%\n  [Upload] 34%\n  [Upload] 38%\n  [Upload] 42%\n  [Upload] 46%\n  [Upload] 50%\n  [Upload] 53%\n  [Upload] 57%\n  [Upload] 61%\n  [Upload] 65%\n  [Upload] 69%\n  [Upload] 73%\n  [Upload] 77%\n  [Upload] 80%\n  [Upload] 84%\n  [Upload] 88%\n  [Upload] 92%\n  [Upload] 96%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/768cqGgVcHk\n================================================================\n----------------------------------------------------------------\n[2026-12-10 07:02:35] SELESAI SUKSES! https://www.youtube.com/shorts/768cqGgVcHk [Jadwal tayang: 2026-12-10T12:00:00+07:00]"
 }
