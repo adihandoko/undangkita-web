@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-10 08:42:59 WIB",
-  "updated_at_iso": "2026-12-10T08:42:59+07:00",
-  "state": "SHUTTING_DOWN",
-  "status_message": "Batch selesai (4 video) — komputer mati otomatis.",
+  "updated_at": "2026-12-11 04:33:13 WIB",
+  "updated_at_iso": "2026-12-11T04:33:13+07:00",
+  "state": "RUNNING",
+  "status_message": "Merender Video Panjang Dinamis v2 (Gemini TTS Orus)",
   "batch_count": 4,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -17,13 +17,13 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 12,
-  "disk_free_gb": 125.4,
+  "disk_free_gb": 124.3,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Running",
+        "state": "Ready",
         "next": "2026-12-11 07:00"
       }
     ]
@@ -368,5 +368,5 @@
       "error": ""
     }
   ],
-  "log_tail": "[2026-12-10 08:39:12] >>> BATCH VIDEO #4/4 <<<\n[2026-12-10 08:39:12] AI FULL CONTROL (scheduler): Antrean kosong -> mencari klip tokoh Indonesia otomatis di internet...\n  [AI Scout] Gagal cari klip tokoh (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.), beralih ke PRO Sinematik Sirah...\n[2026-12-10 08:39:16] MEMULAI PRODUKSI — PRO Sinematik: Topik Sirah Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-11T07:00:00+07:00)\n----------------------------------------------------------------\n================================================================\n  UNTUK NABI PRO CINEMATIC STUDIO � HD Video + Gemini TTS\n================================================================\n[GEMINI] Menulis skrip & arahan klip video HD (gemini-3.5-flash-lite)...\n  [Token] Input: 794 | Output: 596 | Total: 1390 token\n\n  Judul : Saat Beban Hidup Terasa Sangat Berat di Pundakmu\n  Scene : 5 klip sinematik\n\n[FOOTAGE] Mengambil klip video nyata HD 9:16 (Pexels/Pixabay)...\n  [Footage] Mengunduh media HD -> pixabay_149927_sad_person_looking_window_night_rain.mp4 ...\n  [Footage] Scene 1/5 ('sad person looking window night rain') -> pixabay_149927_sad_person_looking_window_night_rain.mp4\n  [Footage] Mengunduh media HD -> pixabay_191441_lantern_warm_glow_night_darkness.mp4 ...\n  [Footage] Scene 2/5 ('lantern warm glow night darkness') -> pixabay_191441_lantern_warm_glow_night_darkness.mp4\n  [Footage] Mengunduh media HD -> pixabay_283431_peaceful_starry_night_sky_calm.mp4 ...\n  [Footage] Scene 3/5 ('peaceful starry night sky calm') -> pixabay_283431_peaceful_starry_night_sky_calm.mp4\n  [Footage] Mengunduh media HD -> pixabay_227567_soft_morning_light_window_calm.mp4 ...\n  [Footage] Scene 4/5 ('soft morning light window calm') -> pixabay_227567_soft_morning_light_window_calm.mp4\n  [Footage] Mengunduh media HD -> pixabay_1630_dua_hands_praying_soft_warm_light.mp4 ...\n  [Footage] Scene 5/5 ('dua hands praying soft warm light') -> pixabay_1630_dua_hands_praying_soft_warm_light.mp4\n\n[AUDIO] Membuat voiceover ekspresif...\n  [TTS] Membuat narasi penuh dalam 1x panggil Gemini TTS (Orus) [hemat 5x kuota]...\n  [TTS] Gemini TTS tidak tersedia (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and ), beralih ke Tuned Edge-TTS hangat...\n  [TTS] Scene 1/5 selesai via Tuned Edge-TTS (id-ID-ArdiNeural) (5.45 dtk)\n  [TTS] Scene 2/5 selesai via Tuned Edge-TTS (id-ID-ArdiNeural) (7.90 dtk)\n  [TTS] Scene 3/5 selesai via Tuned Edge-TTS (id-ID-ArdiNeural) (7.58 dtk)\n  [TTS] Scene 4/5 selesai via Tuned Edge-TTS (id-ID-ArdiNeural) (7.73 dtk)\n  [TTS] Scene 5/5 selesai via Tuned Edge-TTS (id-ID-ArdiNeural) (12.82 dtk)\n  Total durasi video: 43.74 detik\n\n[MUSIK] Mixing audio & auto-ducking...\n  [Musik] Menggunakan musik latar MP3/WAV: 07_debussy_arabesque1.oga\n\n[VIDEO] Merender video Pro Sinematik 1080x1920 @ 30 FPS...\n  [Video] Menyiapkan & menggabungkan klip video HD 9:16...\n  [Composite] 150/1313 frames (11%)\n  [Composite] 300/1313 frames (22%)\n  [Composite] 450/1313 frames (34%)\n  [Composite] 600/1313 frames (45%)\n  [Composite] 750/1313 frames (57%)\n  [Composite] 900/1313 frames (68%)\n  [Composite] 1050/1313 frames (79%)\n  [Composite] 1200/1313 frames (91%)\n  [Composite] 1313/1313 frames (100%)\n\n================================================================\n  SELESAI! VIDEO PRO SINEMATIK @untuknabi SIAP TAYANG!\n================================================================\n  Video     : output\\20261210_084029_pro_untuknabi_saat_beban_hidup_terasa_sangat_berat_di_\\untuknabi_pro.mp4 (78.93 MB)\n  Thumbnail : output\\20261210_084029_pro_untuknabi_saat_beban_hidup_terasa_sangat_berat_di_\\thumbnail.png\n  Info/Teks : output\\20261210_084029_pro_untuknabi_saat_beban_hidup_terasa_sangat_berat_di_\\upload_info.txt\n\n[AUTO-UPLOAD] Mengunggah ke YouTube @untuknabi...\n[YOUTUBE] Mengunggah 'Saat Beban Hidup Terasa Sangat Berat di Pundakmu #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hikmah #teladannabi #doa #islami\n  [Upload] 5%\n  [Upload] 10%\n  [Upload] 15%\n  [Upload] 20%\n  [Upload] 25%\n  [Upload] 30%\n  [Upload] 35%\n  [Upload] 40%\n  [Upload] 45%\n  [Upload] 50%\n  [Upload] 55%\n  [Upload] 60%\n  [Upload] 65%\n  [Upload] 70%\n  [Upload] 76%\n  [Upload] 81%\n  [Upload] 86%\n  [Upload] 91%\n  [Upload] 96%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/qjALUL7gw2s\n================================================================\n----------------------------------------------------------------\n[2026-12-10 08:42:54] SELESAI SUKSES! https://www.youtube.com/shorts/qjALUL7gw2s [Jadwal tayang: 2026-12-11T07:00:00+07:00]\n\n================================================================\n[2026-12-10 08:42:59] BATCH SELESAI! Total diproses: 4 video.\n[2026-12-10 08:42:59] 🔌 AUTO-SHUTDOWN: Komputer akan dimatikan dalam 60 detik! (Klik 'Batalkan Shutdown' di Dashboard atau ketik `shutdown /a` untuk membatalkan.)"
+  "log_tail": "[2026-12-11 04:33:13] === MULAI PRODUKSI: 1 VIDEO PANJANG DINAMIS v2 + 6 SHORTS (08:00-13:00 WIB) ===\n\n[2026-12-11 04:33:13] ========== PHASE 1: VIDEO PANJANG DINAMIS v2 (REZEKI & OVERTHINKING) =========="
 }
