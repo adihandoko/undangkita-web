@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-15 04:50:35 WIB",
-  "updated_at_iso": "2026-12-15T04:50:35+07:00",
+  "updated_at": "2026-12-15 04:59:20 WIB",
+  "updated_at_iso": "2026-12-15T04:59:20+07:00",
   "state": "IDLE",
-  "status_message": "Shorts v3 Trending (Doa Pelunas Utang + Backsound String Penuh) selesai dirender!",
+  "status_message": "Shorts v3 Pejuang CPNS (Format Baru + Musik Modern) tayang Public: hSsomI60MHE!",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -14,8 +14,8 @@
   "auto_shutdown_after_batch": true,
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
-  "music_count": 12,
-  "disk_free_gb": 238.4,
+  "music_count": 14,
+  "disk_free_gb": 238.2,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,42 @@
   ],
   "history": [
     {
+      "id": "acb78a3c",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Pejuang CPNS Lagi Deg-Degan? Pegang 1 Prinsip Nabi Ini Biar Tenang!",
+      "youtube_url": "https://www.youtube.com/shorts/hSsomI60MHE",
+      "youtube_id": "hSsomI60MHE",
+      "privacy": "public",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-15 04:57:40",
+      "error": ""
+    },
+    {
+      "id": "f9e780e9",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Pejuang CPNS Lagi Deg-Degan? Pegang 1 Prinsip Nabi Ini Biar Tenang!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-15 04:55:13",
+      "error": ""
+    },
+    {
+      "id": "70205456",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Lilitan Utang & Rezeki Seret? Ini Doa Pagi-Petang yang Diajarkan Nabi",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-15 04:52:18",
+      "error": ""
+    },
+    {
       "id": "d550e334",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Lilitan Utang & Rezeki Seret? Ini Doa Pagi-Petang yang Diajarkan Nabi",
@@ -532,43 +568,7 @@
       "status": "success",
       "created_at": "2026-12-12 07:34:46",
       "error": ""
-    },
-    {
-      "id": "4cc4b800",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Saat Dunia Menolakmu: Kisah Tahun Kesedihan, Luka Thaif, Hingga Keajaiban Isra Mi'raj Nabi Muhammad",
-      "youtube_url": "https://www.youtube.com/watch?v=vaM_ppNf9RI",
-      "youtube_id": "vaM_ppNf9RI",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-12 06:51:17",
-      "error": ""
-    },
-    {
-      "id": "1fa2cfb5",
-      "mode": "tokoh",
-      "title": "Ketika Istri Tidak Didengar Suami | Teladan Nabi",
-      "youtube_url": "https://www.youtube.com/shorts/btQUZs-6NRY",
-      "youtube_id": "btQUZs-6NRY",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-12T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-12 05:53:52",
-      "error": ""
-    },
-    {
-      "id": "b31a6731",
-      "mode": "tokoh",
-      "title": "Lelah Batin Bertahan di Hubungan Ini? Dengarkan Ini",
-      "youtube_url": "https://www.youtube.com/shorts/SVzfRAH3BK0",
-      "youtube_id": "SVzfRAH3BK0",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-12T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-12 05:50:25",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-15 04:42:54] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-15 04:42:54] >>> BATCH VIDEO #1/2 <<<\n[2026-12-15 04:42:54] AI FULL CONTROL (scheduler) [Percobaan 1/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 1 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:08] AI FULL CONTROL (scheduler) [Percobaan 2/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 2 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:13] AI FULL CONTROL (scheduler) [Percobaan 3/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 3 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:17] AI FULL CONTROL (scheduler) [Percobaan 4/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 4 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:22] AI FULL CONTROL (scheduler) [Percobaan 5/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 5 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n  [AI Scout] Gagal 3x mencari tokoh, melewati slot ini (tidak fallback ke stock footage generik).\n\n[2026-12-15 04:43:26] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-15 04:48:37] ❄️ Masih istirahat laptop... sisa 25 menit lagi."
+  "log_tail": "[2026-12-15 04:42:54] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-15 04:42:54] >>> BATCH VIDEO #1/2 <<<\n[2026-12-15 04:42:54] AI FULL CONTROL (scheduler) [Percobaan 1/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 1 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:08] AI FULL CONTROL (scheduler) [Percobaan 2/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 2 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:13] AI FULL CONTROL (scheduler) [Percobaan 3/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 3 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:17] AI FULL CONTROL (scheduler) [Percobaan 4/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 4 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n[2026-12-15 04:43:22] AI FULL CONTROL (scheduler) [Percobaan 5/5]: Mencari klip tokoh Indonesia asli...\n  [AI Scout] Percobaan 5 gagal (Tidak menemukan video Indonesia yang cocok saat ini. Coba klik tombol sekali lagi.).\n  [AI Scout] Gagal 3x mencari tokoh, melewati slot ini (tidak fallback ke stock footage generik).\n\n[2026-12-15 04:43:26] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-15 04:48:37] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-15 04:53:37] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-15 04:58:37] ❄️ Masih istirahat laptop... sisa 15 menit lagi."
 }
