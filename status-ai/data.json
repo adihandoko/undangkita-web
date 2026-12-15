@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-16 05:33:27 WIB",
-  "updated_at_iso": "2026-12-16T05:33:27+07:00",
-  "state": "RUNNING",
-  "status_message": "Memproduksi: Shorts v3 Modern: Topik Trending Otomatis",
+  "updated_at": "2026-12-16 05:33:37 WIB",
+  "updated_at_iso": "2026-12-16T05:33:37+07:00",
+  "state": "IDLE",
+  "status_message": "Gagal produksi: Shorts v3 Modern: Topik Trending Otomatis",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -330,6 +330,18 @@
   ],
   "history": [
     {
+      "id": "60577e50",
+      "mode": "short_v3",
+      "title": "Shorts v3 Modern: Topik Trending Otomatis",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "",
+      "publish_at": "",
+      "status": "failed",
+      "created_at": "2026-12-16 05:33:37",
+      "error": "    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"ge"
+    },
+    {
       "id": "a4e6c4de",
       "mode": "long8m_v2",
       "title": "[8M DINAMIS] Kiat Belajar Pejuang CPNS Biar Cepat Paham & Gak Mudah Lupa + Kumpulan Doa Mustajab (100% Sahih)",
@@ -556,19 +568,7 @@
       "status": "success",
       "created_at": "2026-12-13 09:36:50",
       "error": ""
-    },
-    {
-      "id": "4a1ef30f",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Ketika Rumah Tangga Terasa Berat: Kisah Cinta Nabi Muhammad & Khadijah yang Bikin Air Mata Jatuh",
-      "youtube_url": "https://www.youtube.com/watch?v=LqDULwpcvKU",
-      "youtube_id": "LqDULwpcvKU",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-13 09:33:45",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis"
+  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-18T12:00:00+07:00)\n----------------------------------------------------------------\nTraceback (most recent call last):\n  File \"generate_short_v3.py\", line 35, in <module>\n    from generate_longform_v2 import (\n  File \"generate_longform_v2.py\", line 44, in <module>\n    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"generate_short.py\", line 30, in <module>\n    from video_gen import SceneRenderData, WordTiming, render_short_video\nModuleNotFoundError: No module named 'video_gen'\n----------------------------------------------------------------\n[2026-12-16 05:33:37] GAGAL (exit 1)"
 }
