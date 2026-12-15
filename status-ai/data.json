@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-16 05:54:09 WIB",
-  "updated_at_iso": "2026-12-16T05:54:09+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai: 4 Shorts Photo-Hook Artis Indonesia terjadwal + 1 Long Video Fathu Makkah (8.58 mnt) terupload Private!",
+  "updated_at": "2026-12-16 05:54:53 WIB",
+  "updated_at_iso": "2026-12-16T05:54:53+07:00",
+  "state": "SHUTDOWN",
+  "status_message": "Semua 5 video (4 Shorts Photo-Hook Artis + 1 Long Fathu Makkah) selesai & terupload. Laptop dimatikan (shutdown)!",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
