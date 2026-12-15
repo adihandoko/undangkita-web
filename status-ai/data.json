@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-16 05:33:43 WIB",
-  "updated_at_iso": "2026-12-16T05:33:43+07:00",
-  "state": "COOLDOWN",
-  "status_message": "Istirahat laptop 30 menit (selesai 1 video)",
+  "updated_at": "2026-12-16 05:54:09 WIB",
+  "updated_at_iso": "2026-12-16T05:54:09+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: 4 Shorts Photo-Hook Artis Indonesia terjadwal + 1 Long Video Fathu Makkah (8.58 mnt) terupload Private!",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 241.3,
+  "disk_free_gb": 239.4,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,66 @@
   ],
   "history": [
     {
+      "id": "cdd58a95",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] Fathu Makkah: 10.000 Pasukan Masuk Tanpa Darah & Kalimat Pemaafan Nabi yang Bikin Musuh Menangis!",
+      "youtube_url": "https://www.youtube.com/watch?v=6QFavhjwm54",
+      "youtube_id": "6QFavhjwm54",
+      "privacy": "private",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-16 05:53:47",
+      "error": ""
+    },
+    {
+      "id": "4437d1d0",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Berani Bicara Benar di Depan Penguasa? Ingat Hadis Nabi Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/6qQuojJ8NBE",
+      "youtube_id": "6qQuojJ8NBE",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-19T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-16 05:40:14",
+      "error": ""
+    },
+    {
+      "id": "d67fe0e7",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Rahasia Rezeki Raffi Ahmad Terus Mengalir? Cek 2 Hadis Nabi Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/43mWuYKjoZM",
+      "youtube_id": "43mWuYKjoZM",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-19T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-16 05:38:46",
+      "error": ""
+    },
+    {
+      "id": "6061f7a5",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sudah Sukses Tapi Tetap Kejar Ilmu? Ini Janji Nabi untuk Maudy Ayunda!",
+      "youtube_url": "https://www.youtube.com/shorts/mCnSpiosVHA",
+      "youtube_id": "mCnSpiosVHA",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-18T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-16 05:37:25",
+      "error": ""
+    },
+    {
+      "id": "5b1093f8",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Artis Kaya Tapi Tolak Tas Mewah? Ternyata Persis Ajaran Nabi Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/OL2OdjXYdMI",
+      "youtube_id": "OL2OdjXYdMI",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-18T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-16 05:36:02",
+      "error": ""
+    },
+    {
       "id": "60577e50",
       "mode": "short_v3",
       "title": "Shorts v3 Modern: Topik Trending Otomatis",
@@ -508,67 +568,7 @@
       "status": "success",
       "created_at": "2026-12-14 05:35:08",
       "error": ""
-    },
-    {
-      "id": "f17c4e6e",
-      "mode": "tokoh",
-      "title": "Tokoh Asli: Ustadz",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "",
-      "publish_at": "",
-      "status": "failed",
-      "created_at": "2026-12-14 05:29:28",
-      "error": "Traceback (most recent call last):\n  File \"generate_tokoh.py\", line 1071, in <module>\n    main()\n  File \"generate_tokoh.py\", line 912, in main\n    raise RuntimeError(f\"[STRICT VISU"
-    },
-    {
-      "id": "25c4e14c",
-      "mode": "tokoh",
-      "title": "Jaga Lisan, Tenangkan Hati Bersama Nabi",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-13 14:20:03",
-      "error": ""
-    },
-    {
-      "id": "90238baa",
-      "mode": "tokoh",
-      "title": "Ketika Suami Lelah, Bagaimana Teladan Nabi? #UntukNabi",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-13 14:20:03",
-      "error": ""
-    },
-    {
-      "id": "fe7b64f6",
-      "mode": "tokoh",
-      "title": "Rahasia Mulianya Peran Wanita dalam Islam | Untuk Nabi",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-13 14:20:03",
-      "error": ""
-    },
-    {
-      "id": "df7d20f5",
-      "mode": "tokoh",
-      "title": "Teladan Mulia Nabi Menghargai Istri | Untuk Nabi",
-      "youtube_url": "https://www.youtube.com/shorts/LzraSbm9n0s",
-      "youtube_id": "LzraSbm9n0s",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-14T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-13 09:36:50",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-18T12:00:00+07:00)\n----------------------------------------------------------------\nTraceback (most recent call last):\n  File \"generate_short_v3.py\", line 35, in <module>\n    from generate_longform_v2 import (\n  File \"generate_longform_v2.py\", line 44, in <module>\n    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"generate_short.py\", line 30, in <module>\n    from video_gen import SceneRenderData, WordTiming, render_short_video\nModuleNotFoundError: No module named 'video_gen'\n----------------------------------------------------------------\n[2026-12-16 05:33:37] GAGAL (exit 1)\n\n[2026-12-16 05:33:43] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya..."
+  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-18T12:00:00+07:00)\n----------------------------------------------------------------\nTraceback (most recent call last):\n  File \"generate_short_v3.py\", line 35, in <module>\n    from generate_longform_v2 import (\n  File \"generate_longform_v2.py\", line 44, in <module>\n    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"generate_short.py\", line 30, in <module>\n    from video_gen import SceneRenderData, WordTiming, render_short_video\nModuleNotFoundError: No module named 'video_gen'\n----------------------------------------------------------------\n[2026-12-16 05:33:37] GAGAL (exit 1)\n\n[2026-12-16 05:33:43] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-16 05:38:48] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-16 05:43:48] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-16 05:48:48] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-16 05:53:48] ❄️ Masih istirahat laptop... sisa 10 menit lagi."
 }
