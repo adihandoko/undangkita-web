@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-16 05:33:37 WIB",
-  "updated_at_iso": "2026-12-16T05:33:37+07:00",
-  "state": "IDLE",
-  "status_message": "Gagal produksi: Shorts v3 Modern: Topik Trending Otomatis",
+  "updated_at": "2026-12-16 05:33:43 WIB",
+  "updated_at_iso": "2026-12-16T05:33:43+07:00",
+  "state": "COOLDOWN",
+  "status_message": "Istirahat laptop 30 menit (selesai 1 video)",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -570,5 +570,5 @@
       "error": ""
     }
   ],
-  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-18T12:00:00+07:00)\n----------------------------------------------------------------\nTraceback (most recent call last):\n  File \"generate_short_v3.py\", line 35, in <module>\n    from generate_longform_v2 import (\n  File \"generate_longform_v2.py\", line 44, in <module>\n    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"generate_short.py\", line 30, in <module>\n    from video_gen import SceneRenderData, WordTiming, render_short_video\nModuleNotFoundError: No module named 'video_gen'\n----------------------------------------------------------------\n[2026-12-16 05:33:37] GAGAL (exit 1)"
+  "log_tail": "[2026-12-16 05:33:27] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (12:00, 19:30 WIB)\nAuto-Shutdown   : AKTIF (mati otomatis setelah selesai!)\n================================================================\n\n[2026-12-16 05:33:27] >>> BATCH VIDEO #1/2 <<<\n[2026-12-16 05:33:27] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-16 05:33:27] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-18T12:00:00+07:00)\n----------------------------------------------------------------\nTraceback (most recent call last):\n  File \"generate_short_v3.py\", line 35, in <module>\n    from generate_longform_v2 import (\n  File \"generate_longform_v2.py\", line 44, in <module>\n    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"generate_short.py\", line 30, in <module>\n    from video_gen import SceneRenderData, WordTiming, render_short_video\nModuleNotFoundError: No module named 'video_gen'\n----------------------------------------------------------------\n[2026-12-16 05:33:37] GAGAL (exit 1)\n\n[2026-12-16 05:33:43] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya..."
 }
