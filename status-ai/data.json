@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-17 05:13:07 WIB",
-  "updated_at_iso": "2026-12-17T05:13:07+07:00",
-  "state": "BUSY",
-  "status_message": "Video 1/2 (Perang Khandaq 10.43 mnt) terupload! Sedang merender Video 2/2: Zikir Fatimah & Lelah Batin...",
+  "updated_at": "2026-12-17 05:27:35 WIB",
+  "updated_at_iso": "2026-12-17T05:27:35+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: 2 Video Panjang baru terupload Private (Perang Khandaq 10.43 mnt + Zikir Fatimah 8.98 mnt) lengkap dengan thumbnail 16:9!",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 234.5,
+  "disk_free_gb": 234.0,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,18 @@
   ],
   "history": [
     {
+      "id": "078b0ed5",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] Untuk Kamu yang Lelah Memikul Beban Sendiri — Cara Lembut Nabi Mengobati Lelah Batin Fatimah Az-Zahra",
+      "youtube_url": "https://www.youtube.com/watch?v=eAkx6gUz6h0",
+      "youtube_id": "eAkx6gUz6h0",
+      "privacy": "private",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-17 05:26:46",
+      "error": ""
+    },
+    {
       "id": "99d74385",
       "mode": "long8m_v2",
       "title": "[8M DINAMIS] Perang Khandaq: 10.000 Pasukan Mengepung Madinah, Batu di Perut Nabi & Strategi Parit Jenius!",
@@ -555,18 +567,6 @@
       "publish_at": "",
       "status": "success",
       "created_at": "2026-12-15 04:55:13",
-      "error": ""
-    },
-    {
-      "id": "70205456",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Lilitan Utang & Rezeki Seret? Ini Doa Pagi-Petang yang Diajarkan Nabi",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-15 04:52:18",
       "error": ""
     }
   ],
