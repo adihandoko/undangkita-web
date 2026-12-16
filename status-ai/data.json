@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-17 04:10:08 WIB",
-  "updated_at_iso": "2026-12-17T04:10:08+07:00",
-  "state": "SHUTTING_DOWN",
-  "status_message": "Batch selesai (2 video) — komputer mati otomatis.",
+  "updated_at": "2026-12-17 04:55:28 WIB",
+  "updated_at_iso": "2026-12-17T04:55:28+07:00",
+  "state": "BUSY",
+  "status_message": "Merender Video Panjang 1/2: Perang Khandaq (8 babak, Gemini Orus)...",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,13 +15,13 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 239.0,
+  "disk_free_gb": 235.6,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Running",
+        "state": "Ready",
         "next": "2026-12-17 07:00"
       }
     ]
