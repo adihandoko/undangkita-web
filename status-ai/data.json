@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-17 05:42:29 WIB",
-  "updated_at_iso": "2026-12-17T05:42:29+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai: 6 Shorts Emosional Kisah Nabi & Sahabat (20-22 Des 2026) + 2 Long Video semuanya terupload! Laptop tetap menyala.",
+  "updated_at": "2026-12-17 05:42:59 WIB",
+  "updated_at_iso": "2026-12-17T05:42:59+07:00",
+  "state": "SHUTDOWN",
+  "status_message": "Semua selesai (2 Video Panjang Private + 6 Shorts Emosional terjadwal 20-22 Des 2026)! Laptop dimatikan (shutdown).",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
