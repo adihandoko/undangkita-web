@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-17 05:37:11 WIB",
-  "updated_at_iso": "2026-12-17T05:37:11+07:00",
-  "state": "BUSY",
-  "status_message": "Shorts 1-3 terupload! Sedang merender Batch 2/2 (Short 4-6: Tsauban, Uwais Al-Qarni, Umar)...",
+  "updated_at": "2026-12-17 05:42:29 WIB",
+  "updated_at_iso": "2026-12-17T05:42:29+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: 6 Shorts Emosional Kisah Nabi & Sahabat (20-22 Des 2026) + 2 Long Video semuanya terupload! Laptop tetap menyala.",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 233.6,
+  "disk_free_gb": 233.4,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,42 @@
   ],
   "history": [
     {
+      "id": "8cfaa4f7",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Air Mata Umar bin Khattab Saat Melihat Bekas Tikar Kasar di Pipi Rasulullah!",
+      "youtube_url": "https://www.youtube.com/shorts/8gLwtVvFXiY",
+      "youtube_id": "8gLwtVvFXiY",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-22T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-17 05:42:17",
+      "error": ""
+    },
+    {
+      "id": "2d984b3b",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Uwais Al-Qarni: Tak Pernah Bertemu Nabi, Tapi Doanya Paling Mustajab di Langit!",
+      "youtube_url": "https://www.youtube.com/shorts/YB7cBaKTJto",
+      "youtube_id": "YB7cBaKTJto",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-22T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-17 05:40:47",
+      "error": ""
+    },
+    {
+      "id": "c2238de0",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Kisah Sahabat Tsauban yang Wajahnya Pucat Karena Takut Berpisah dengan Nabi di Surga!",
+      "youtube_url": "https://www.youtube.com/shorts/pSWxOV7CXtc",
+      "youtube_id": "pSWxOV7CXtc",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-21T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-17 05:38:44",
+      "error": ""
+    },
+    {
       "id": "e394f0db",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Musuh Sudah di Depan Mulut Gua Tsur — Tangisan Abu Bakar & Kalimat Penenang Nabi!",
@@ -532,42 +568,6 @@
       "status": "failed",
       "created_at": "2026-12-15 05:15:16",
       "error": "Traceback (most recent call last):\n  File \"generate_tokoh.py\", line 1071, in <module>\n    main()\n  File \"generate_tokoh.py\", line 912, in main\n    raise RuntimeError(f\"[STRICT VISU"
-    },
-    {
-      "id": "5a1ed9c0",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Butuh Healing Tapi Dompet Tipis? Ini Obat Lelah Hati ala Nabi!",
-      "youtube_url": "https://www.youtube.com/shorts/j7LAzhcjg80",
-      "youtube_id": "j7LAzhcjg80",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-17T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-15 05:09:48",
-      "error": ""
-    },
-    {
-      "id": "10b70825",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Gaji Habis Tak Bersisa di Akhir Tahun? Cek 1 Kunci Rezeki Nabi!",
-      "youtube_url": "https://www.youtube.com/shorts/SJfPh_74piM",
-      "youtube_id": "SJfPh_74piM",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-17T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-15 05:07:49",
-      "error": ""
-    },
-    {
-      "id": "a49e97cf",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Susah Tidur & Overthinking Malam? Coba Rutinitas Tidur Nabi Ini!",
-      "youtube_url": "https://www.youtube.com/shorts/yyt8Jii2bEw",
-      "youtube_id": "yyt8Jii2bEw",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-16T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-15 05:06:29",
-      "error": ""
     }
   ],
   "log_tail": "  [Whisper] 64 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 13 rapid cut 1080x1920 @ 30fps (~2.25s/cut, Mode Adem 4-thread)...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (29.3 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Sakit Hati Nabi Saat Dihina\n  Video     : output\\20261217_033535_shortv3_sakit_hati_nabi_saat_dihina\\untuknabi_short_v3.mp4 (31.01 MB)\n  Thumbnail : output\\20261217_033535_shortv3_sakit_hati_nabi_saat_dihina\\thumbnail.png\n[YOUTUBE] Mengunggah 'Sakit Hati Nabi Saat Dihina #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 12%\n  [Upload] 25%\n  [Upload] 38%\n  [Upload] 51%\n  [Upload] 64%\n  [Upload] 77%\n  [Upload] 90%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/lfEBAXFxf_4\n  YouTube   : https://www.youtube.com/shorts/lfEBAXFxf_4\n========================================================================\n----------------------------------------------------------------\n[2026-12-17 03:37:18] SELESAI SUKSES! https://www.youtube.com/shorts/lfEBAXFxf_4 [Jadwal tayang: 2026-12-20T12:00:00+07:00]\n\n[2026-12-17 03:37:24] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-17 03:42:30] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-17 03:47:30] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-17 03:52:30] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-17 03:57:30] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-17 04:02:30] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-17 04:07:30] >>> BATCH VIDEO #2/2 <<<\n[2026-12-17 04:07:30] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-17 04:07:30] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-20T19:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Burnout? Allah Punya Solusinya!\n  Hook  : LEBIH FROMAL DARI HIDAYA?\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD sinematik untuk rapid cut 2,2 detik...\n  [Footage] Scene 1/12 ('palm trees sunset warm sky') -> pixabay_197529_palm_trees_sunset_warm_sky.mp4 (cache)\n  [Footage] Scene 2/12 ('sunrise ocean peaceful calm') -> pixabay_237555_sunrise_ocean_peaceful_calm.mp4 (cache)\n  [Footage] Scene 3/12 ('arabic desert horizon twilight') -> pixabay_22183_arabic_desert_horizon_twilight.mp4 (cache)\n  [Footage] Scene 4/12 ('mosque dawn light serene') -> pixabay_227567_mosque_dawn_light_serene.mp4 (cache)\n  [Footage] Scene 5/12 ('quran pages warm light') -> pixabay_185096_quran_pages_warm_light.mp4 (cache)\n  [Footage] Scene 6/12 ('islamic architecture arches light') -> pixabay_131292_islamic_architecture_arches_light.mp4 (cache)\n  [Footage] Scene 7/12 ('mosque courtyard sunlight') -> pixabay_273969_mosque_courtyard_sunlight.mp4 (cache)\n  [Footage] Scene 8/12 ('golden hour clouds heaven') -> pixabay_153821_golden_hour_clouds_heaven.mp4 (cache)\n  [Footage] Scene 9/12 ('lantern warm dark arabic') -> pixabay_191441_lantern_warm_dark_arabic.mp4 (cache)\n  [Footage] Scene 10/12 ('starry sky tranquil dawn') -> pixabay_258799_starry_sky_tranquil_dawn.mp4 (cache)\n  [Footage] Scene 11/12 ('forest sunbeams morning peace') -> pixabay_149455_forest_sunbeams_morning_peace.mp4 (cache)\n  [Footage] Scene 12/12 ('mosque dome golden sunset') -> pixabay_158690_mosque_dome_golden_sunset.mp4 (cache)\n  [Narator] gemini:Fenrir -> durasi padat 22.36 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 60 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 10 rapid cut 1080x1920 @ 30fps (~2.24s/cut, Mode Adem 4-thread)...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (22.4 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Burnout? Allah Punya Solusinya!\n  Video     : output\\20261217_040828_shortv3_burnout_allah_punya_solusinya\\untuknabi_short_v3.mp4 (34.54 MB)\n  Thumbnail : output\\20261217_040828_shortv3_burnout_allah_punya_solusinya\\thumbnail.png\n[YOUTUBE] Mengunggah 'Burnout? Allah Punya Solusinya! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 11%\n  [Upload] 23%\n  [Upload] 34%\n  [Upload] 46%\n  [Upload] 57%\n  [Upload] 69%\n  [Upload] 81%\n  [Upload] 92%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/mbyb4R29dHI\n  YouTube   : https://www.youtube.com/shorts/mbyb4R29dHI\n========================================================================\n----------------------------------------------------------------\n[2026-12-17 04:10:01] SELESAI SUKSES! https://www.youtube.com/shorts/mbyb4R29dHI [Jadwal tayang: 2026-12-20T19:30:00+07:00]\n\n================================================================\n[2026-12-17 04:10:08] BATCH SELESAI! Total diproses: 2 video.\n[2026-12-17 04:10:08] 🔌 AUTO-SHUTDOWN: Komputer akan dimatikan dalam 60 detik! (Klik 'Batalkan Shutdown' di Dashboard atau ketik `shutdown /a` untuk membatalkan.)"
