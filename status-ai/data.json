@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-18 04:19:21 WIB",
-  "updated_at_iso": "2026-12-18T04:19:21+07:00",
+  "updated_at": "2026-12-18 04:27:25 WIB",
+  "updated_at_iso": "2026-12-18T04:27:25+07:00",
   "state": "BUSY",
-  "status_message": "Memproduksi 4 Shorts Photo-Hook (2 Raditya Dika + 2 Reza Arap)... Auto-shutdown pabrik NONAKTIF.",
+  "status_message": "4 Shorts Raditya Dika & Reza Arap selesai terjadwal! Sedang merender Video Panjang 10 menit: Cara Lembut Nabi Merawat Anak...",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 235.7,
+  "disk_free_gb": 234.9,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,54 @@
   ],
   "history": [
     {
+      "id": "7b1225d4",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Pernah Jaga Warnet & Dihujat Bertubi-tubi — Cara Reza Arap Bangkit & Pesan Kuat Nabi Muhammad!",
+      "youtube_url": "https://www.youtube.com/shorts/Sco3YXDj3iA",
+      "youtube_id": "Sco3YXDj3iA",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-24T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-18 04:27:02",
+      "error": ""
+    },
+    {
+      "id": "49879ba7",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Di Balik Gaya Nyentriknya, Reza Arap Dikenal Royal Bantu Teman & Berbagi! Ingat Hadis Nabi Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/EMq1HmlMRJM",
+      "youtube_id": "EMq1HmlMRJM",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-24T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-18 04:25:07",
+      "error": ""
+    },
+    {
+      "id": "a125ada8",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sibuk Berkarya Tapi Selalu Hadir Main Bareng Anak — Cara Raditya Dika & Teladan Lembut Nabi!",
+      "youtube_url": "https://www.youtube.com/shorts/1EI0XGu6-Ig",
+      "youtube_id": "1EI0XGu6-Ig",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-23T19:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-18 04:23:46",
+      "error": ""
+    },
+    {
+      "id": "c58d45f8",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sudah Sukses Besar Tapi Pilih Hidup Sederhana? Ini Rahasia Qana'ah dari Raditya Dika & Nabi!",
+      "youtube_url": "https://www.youtube.com/shorts/oBRauERyoRQ",
+      "youtube_id": "oBRauERyoRQ",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-23T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-18 04:21:08",
+      "error": ""
+    },
+    {
       "id": "8cfaa4f7",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Air Mata Umar bin Khattab Saat Melihat Bekas Tikar Kasar di Pipi Rasulullah!",
@@ -520,54 +568,6 @@
       "status": "success",
       "created_at": "2026-12-16 05:37:25",
       "error": ""
-    },
-    {
-      "id": "5b1093f8",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Artis Kaya Tapi Tolak Tas Mewah? Ternyata Persis Ajaran Nabi Ini!",
-      "youtube_url": "https://www.youtube.com/shorts/OL2OdjXYdMI",
-      "youtube_id": "OL2OdjXYdMI",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-18T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-16 05:36:02",
-      "error": ""
-    },
-    {
-      "id": "60577e50",
-      "mode": "short_v3",
-      "title": "Shorts v3 Modern: Topik Trending Otomatis",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "",
-      "publish_at": "",
-      "status": "failed",
-      "created_at": "2026-12-16 05:33:37",
-      "error": "    from gemini_engine import (\n  File \"gemini_engine.py\", line 19, in <module>\n    from generate_short import _edge_tts_scene, _fallback_word_timings, _get_wav_duration\n  File \"ge"
-    },
-    {
-      "id": "a4e6c4de",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Kiat Belajar Pejuang CPNS Biar Cepat Paham & Gak Mudah Lupa + Kumpulan Doa Mustajab (100% Sahih)",
-      "youtube_url": "https://www.youtube.com/watch?v=hgS7SSxJBgo",
-      "youtube_id": "hgS7SSxJBgo",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-15 05:30:56",
-      "error": ""
-    },
-    {
-      "id": "a550ce8e",
-      "mode": "tokoh",
-      "title": "Tokoh Asli: Ustadz Hanan Attaki",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "",
-      "publish_at": "",
-      "status": "failed",
-      "created_at": "2026-12-15 05:15:16",
-      "error": "Traceback (most recent call last):\n  File \"generate_tokoh.py\", line 1071, in <module>\n    main()\n  File \"generate_tokoh.py\", line 912, in main\n    raise RuntimeError(f\"[STRICT VISU"
     }
   ],
   "log_tail": "  [Whisper] 64 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 13 rapid cut 1080x1920 @ 30fps (~2.25s/cut, Mode Adem 4-thread)...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (29.3 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Sakit Hati Nabi Saat Dihina\n  Video     : output\\20261217_033535_shortv3_sakit_hati_nabi_saat_dihina\\untuknabi_short_v3.mp4 (31.01 MB)\n  Thumbnail : output\\20261217_033535_shortv3_sakit_hati_nabi_saat_dihina\\thumbnail.png\n[YOUTUBE] Mengunggah 'Sakit Hati Nabi Saat Dihina #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 12%\n  [Upload] 25%\n  [Upload] 38%\n  [Upload] 51%\n  [Upload] 64%\n  [Upload] 77%\n  [Upload] 90%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/lfEBAXFxf_4\n  YouTube   : https://www.youtube.com/shorts/lfEBAXFxf_4\n========================================================================\n----------------------------------------------------------------\n[2026-12-17 03:37:18] SELESAI SUKSES! https://www.youtube.com/shorts/lfEBAXFxf_4 [Jadwal tayang: 2026-12-20T12:00:00+07:00]\n\n[2026-12-17 03:37:24] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-17 03:42:30] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-17 03:47:30] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-17 03:52:30] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-17 03:57:30] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-17 04:02:30] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-17 04:07:30] >>> BATCH VIDEO #2/2 <<<\n[2026-12-17 04:07:30] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-17 04:07:30] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-20T19:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Burnout? Allah Punya Solusinya!\n  Hook  : LEBIH FROMAL DARI HIDAYA?\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD sinematik untuk rapid cut 2,2 detik...\n  [Footage] Scene 1/12 ('palm trees sunset warm sky') -> pixabay_197529_palm_trees_sunset_warm_sky.mp4 (cache)\n  [Footage] Scene 2/12 ('sunrise ocean peaceful calm') -> pixabay_237555_sunrise_ocean_peaceful_calm.mp4 (cache)\n  [Footage] Scene 3/12 ('arabic desert horizon twilight') -> pixabay_22183_arabic_desert_horizon_twilight.mp4 (cache)\n  [Footage] Scene 4/12 ('mosque dawn light serene') -> pixabay_227567_mosque_dawn_light_serene.mp4 (cache)\n  [Footage] Scene 5/12 ('quran pages warm light') -> pixabay_185096_quran_pages_warm_light.mp4 (cache)\n  [Footage] Scene 6/12 ('islamic architecture arches light') -> pixabay_131292_islamic_architecture_arches_light.mp4 (cache)\n  [Footage] Scene 7/12 ('mosque courtyard sunlight') -> pixabay_273969_mosque_courtyard_sunlight.mp4 (cache)\n  [Footage] Scene 8/12 ('golden hour clouds heaven') -> pixabay_153821_golden_hour_clouds_heaven.mp4 (cache)\n  [Footage] Scene 9/12 ('lantern warm dark arabic') -> pixabay_191441_lantern_warm_dark_arabic.mp4 (cache)\n  [Footage] Scene 10/12 ('starry sky tranquil dawn') -> pixabay_258799_starry_sky_tranquil_dawn.mp4 (cache)\n  [Footage] Scene 11/12 ('forest sunbeams morning peace') -> pixabay_149455_forest_sunbeams_morning_peace.mp4 (cache)\n  [Footage] Scene 12/12 ('mosque dome golden sunset') -> pixabay_158690_mosque_dome_golden_sunset.mp4 (cache)\n  [Narator] gemini:Fenrir -> durasi padat 22.36 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 60 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 10 rapid cut 1080x1920 @ 30fps (~2.24s/cut, Mode Adem 4-thread)...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (22.4 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Burnout? Allah Punya Solusinya!\n  Video     : output\\20261217_040828_shortv3_burnout_allah_punya_solusinya\\untuknabi_short_v3.mp4 (34.54 MB)\n  Thumbnail : output\\20261217_040828_shortv3_burnout_allah_punya_solusinya\\thumbnail.png\n[YOUTUBE] Mengunggah 'Burnout? Allah Punya Solusinya! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 11%\n  [Upload] 23%\n  [Upload] 34%\n  [Upload] 46%\n  [Upload] 57%\n  [Upload] 69%\n  [Upload] 81%\n  [Upload] 92%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/mbyb4R29dHI\n  YouTube   : https://www.youtube.com/shorts/mbyb4R29dHI\n========================================================================\n----------------------------------------------------------------\n[2026-12-17 04:10:01] SELESAI SUKSES! https://www.youtube.com/shorts/mbyb4R29dHI [Jadwal tayang: 2026-12-20T19:30:00+07:00]\n\n================================================================\n[2026-12-17 04:10:08] BATCH SELESAI! Total diproses: 2 video.\n[2026-12-17 04:10:08] 🔌 AUTO-SHUTDOWN: Komputer akan dimatikan dalam 60 detik! (Klik 'Batalkan Shutdown' di Dashboard atau ketik `shutdown /a` untuk membatalkan.)"
