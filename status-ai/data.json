@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-18 04:27:25 WIB",
-  "updated_at_iso": "2026-12-18T04:27:25+07:00",
-  "state": "BUSY",
-  "status_message": "4 Shorts Raditya Dika & Reza Arap selesai terjadwal! Sedang merender Video Panjang 10 menit: Cara Lembut Nabi Merawat Anak...",
+  "updated_at": "2026-12-18 04:43:21 WIB",
+  "updated_at_iso": "2026-12-18T04:43:21+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: 4 Shorts (2 Raditya Dika + 2 Reza Arap) terjadwal 23-24 Des + 1 Long Video Cara Nabi Merawat Anak (10.03 mnt) Private! Auto-shutdown pabrik NONAKTIF.",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 234.9,
+  "disk_free_gb": 234.0,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,18 @@
   ],
   "history": [
     {
+      "id": "34d85cc0",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] Cara Lembut Nabi Muhammad Merawat & Mendidik Anak — Pelajaran Parenting Paling Menyentuh Sepanjang Sejarah!",
+      "youtube_url": "https://www.youtube.com/watch?v=cmJaPp_Y-q4",
+      "youtube_id": "cmJaPp_Y-q4",
+      "privacy": "private",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-18 04:42:54",
+      "error": ""
+    },
+    {
       "id": "7b1225d4",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Pernah Jaga Warnet & Dihujat Bertubi-tubi — Cara Reza Arap Bangkit & Pesan Kuat Nabi Muhammad!",
@@ -555,18 +567,6 @@
       "publish_at": "2026-12-19T12:00:00+07:00",
       "status": "success",
       "created_at": "2026-12-16 05:38:46",
-      "error": ""
-    },
-    {
-      "id": "6061f7a5",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sudah Sukses Tapi Tetap Kejar Ilmu? Ini Janji Nabi untuk Maudy Ayunda!",
-      "youtube_url": "https://www.youtube.com/shorts/mCnSpiosVHA",
-      "youtube_id": "mCnSpiosVHA",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-18T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-16 05:37:25",
       "error": ""
     }
   ],
