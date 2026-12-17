@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-17 05:42:59 WIB",
-  "updated_at_iso": "2026-12-17T05:42:59+07:00",
-  "state": "SHUTDOWN",
-  "status_message": "Semua selesai (2 Video Panjang Private + 6 Shorts Emosional terjadwal 20-22 Des 2026)! Laptop dimatikan (shutdown).",
+  "updated_at": "2026-12-18 04:19:21 WIB",
+  "updated_at_iso": "2026-12-18T04:19:21+07:00",
+  "state": "BUSY",
+  "status_message": "Memproduksi 4 Shorts Photo-Hook (2 Raditya Dika + 2 Reza Arap)... Auto-shutdown pabrik NONAKTIF.",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -11,18 +11,18 @@
     "19:30"
   ],
   "use_publish_schedule": true,
-  "auto_shutdown_after_batch": true,
+  "auto_shutdown_after_batch": false,
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 233.4,
+  "disk_free_gb": 235.7,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
         "state": "Ready",
-        "next": "2026-12-17 07:00"
+        "next": "2026-12-18 07:00"
       }
     ]
   },
