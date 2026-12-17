@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-18 04:57:07 WIB",
-  "updated_at_iso": "2026-12-18T04:57:07+07:00",
-  "state": "BUSY",
-  "status_message": "Merender ulang 4 Shorts Raditya Dika & Reza Arap dengan 16 footage HD baru (lokal, tanpa shutdown)...",
+  "updated_at": "2026-12-18 05:02:46 WIB",
+  "updated_at_iso": "2026-12-18T05:02:46+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai render ulang 4 Shorts (Raditya Dika & Reza Arap) dengan 16 footage HD baru yang berbeda! Laptop tetap menyala.",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 234.0,
+  "disk_free_gb": 233.9,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,54 @@
   ],
   "history": [
     {
+      "id": "88dbc498",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Pernah Jaga Warnet & Dihujat Bertubi-tubi — Cara Reza Arap Bangkit & Pesan Kuat Nabi Muhammad!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-18 05:02:22",
+      "error": ""
+    },
+    {
+      "id": "41ef59f0",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Di Balik Gaya Nyentriknya, Reza Arap Dikenal Royal Bantu Teman & Berbagi! Ingat Hadis Nabi Ini!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-18 05:01:07",
+      "error": ""
+    },
+    {
+      "id": "0c950c58",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sibuk Berkarya Tapi Selalu Hadir Main Bareng Anak — Cara Raditya Dika & Teladan Lembut Nabi!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-18 05:00:02",
+      "error": ""
+    },
+    {
+      "id": "e4f1b6b0",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sudah Sukses Besar Tapi Pilih Hidup Sederhana? Ini Rahasia Qana'ah dari Raditya Dika & Nabi!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-18 04:58:34",
+      "error": ""
+    },
+    {
       "id": "34d85cc0",
       "mode": "long8m_v2",
       "title": "[8M DINAMIS] Cara Lembut Nabi Muhammad Merawat & Mendidik Anak — Pelajaran Parenting Paling Menyentuh Sepanjang Sejarah!",
@@ -519,54 +567,6 @@
       "publish_at": "2026-12-20T12:00:00+07:00",
       "status": "success",
       "created_at": "2026-12-17 03:37:18",
-      "error": ""
-    },
-    {
-      "id": "5d93831f",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sakit Hati Nabi Saat Dihina",
-      "youtube_url": "https://www.youtube.com/shorts/lfEBAXFxf_4",
-      "youtube_id": "lfEBAXFxf_4",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-20T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-17 03:37:18",
-      "error": ""
-    },
-    {
-      "id": "cdd58a95",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Fathu Makkah: 10.000 Pasukan Masuk Tanpa Darah & Kalimat Pemaafan Nabi yang Bikin Musuh Menangis!",
-      "youtube_url": "https://www.youtube.com/watch?v=6QFavhjwm54",
-      "youtube_id": "6QFavhjwm54",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-16 05:53:47",
-      "error": ""
-    },
-    {
-      "id": "4437d1d0",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Berani Bicara Benar di Depan Penguasa? Ingat Hadis Nabi Ini!",
-      "youtube_url": "https://www.youtube.com/shorts/6qQuojJ8NBE",
-      "youtube_id": "6qQuojJ8NBE",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-19T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-16 05:40:14",
-      "error": ""
-    },
-    {
-      "id": "d67fe0e7",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Rahasia Rezeki Raffi Ahmad Terus Mengalir? Cek 2 Hadis Nabi Ini!",
-      "youtube_url": "https://www.youtube.com/shorts/43mWuYKjoZM",
-      "youtube_id": "43mWuYKjoZM",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-19T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-16 05:38:46",
       "error": ""
     }
   ],
