@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-18 04:43:21 WIB",
-  "updated_at_iso": "2026-12-18T04:43:21+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai: 4 Shorts (2 Raditya Dika + 2 Reza Arap) terjadwal 23-24 Des + 1 Long Video Cara Nabi Merawat Anak (10.03 mnt) Private! Auto-shutdown pabrik NONAKTIF.",
+  "updated_at": "2026-12-18 04:57:07 WIB",
+  "updated_at_iso": "2026-12-18T04:57:07+07:00",
+  "state": "BUSY",
+  "status_message": "Merender ulang 4 Shorts Raditya Dika & Reza Arap dengan 16 footage HD baru (lokal, tanpa shutdown)...",
   "batch_count": 2,
   "cooldown_minutes": 30,
   "publish_slots": [
