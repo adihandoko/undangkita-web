@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-19 07:13:28 WIB",
-  "updated_at_iso": "2026-12-19T07:13:28+07:00",
+  "updated_at": "2026-12-19 07:15:22 WIB",
+  "updated_at_iso": "2026-12-19T07:15:22+07:00",
   "state": "BUSY",
-  "status_message": "Template Harian 4/6 (short_artis): Merender & menjadwalkan short_daily3_artis_prilly...",
+  "status_message": "Template Harian 5/6 (short_nabi): Merender & menjadwalkan short_daily4_nabi_thaif_doa...",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -330,6 +330,18 @@
   ],
   "history": [
     {
+      "id": "293cc621",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sudah Sukses Muda Tapi Tetap Mengajar Jadi Dosen! Ini Prinsip Prilly Latuconsina & Hadis Nabi!",
+      "youtube_url": "https://www.youtube.com/shorts/sc1fZUrZR1E",
+      "youtube_id": "sc1fZUrZR1E",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-19T16:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-19 07:15:07",
+      "error": ""
+    },
+    {
       "id": "cd4506e8",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Dipenjara Tanpa Salah, Buya Hamka Justru Menshalatkan Orang yang Memenjarakannya!",
@@ -555,18 +567,6 @@
       "publish_at": "2026-12-21T12:00:00+07:00",
       "status": "success",
       "created_at": "2026-12-17 05:36:36",
-      "error": ""
-    },
-    {
-      "id": "2dd02abe",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Nabi Muhammad Menangis Tersedu Memikirkan Kita yang Belum Pernah Beliau Temui!",
-      "youtube_url": "https://www.youtube.com/shorts/HlE6GOx4HTE",
-      "youtube_id": "HlE6GOx4HTE",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-20T19:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-17 05:34:54",
       "error": ""
     }
   ],
