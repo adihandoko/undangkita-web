@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-19 07:20:21 WIB",
-  "updated_at_iso": "2026-12-19T07:20:21+07:00",
+  "updated_at": "2026-12-19 07:21:02 WIB",
+  "updated_at_iso": "2026-12-19T07:21:02+07:00",
   "state": "IDLE",
-  "status_message": "Template Harian 6-Pack selesai! 1 Long PUBLIC (OK) + 5/5 Shorts terjadwal. Laptop tetap menyala.",
+  "status_message": "Selesai Template Harian 6-Pack (1 Long PUBLIC + 5 Shorts GPU NVENC terjadwal hari ini) + hemat 3124.1 MB SSD! Laptop tetap menyala.",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 240.1,
+  "disk_free_gb": 243.1,
   "scheduler": {
     "active": true,
     "tasks": [
