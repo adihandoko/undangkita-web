@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menghubungkan TikTok ke Studio v3 @untuknabi...</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0b1020;
+      color: #eef2ff;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #131b33;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+    h1 { font-size: 20px; color: #f5c451; margin: 0 0 10px; }
+    p { font-size: 14px; color: #b7c4e6; line-height: 1.6; margin: 8px 0; }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 11px 20px;
+      background: #f5c451;
+      color: #111827;
+      font-weight: 700;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎵 TikTok OAuth Callback — @untuknabi</h1>
+    <p id="msg">Meneruskan kode otorisasi TikTok ke Studio v3 lokal di laptop kamu...</p>
+    <a id="btnGo" class="btn" href="http://127.0.0.1:8787/">Lanjutkan ke Studio v3</a>
+  </div>
+  <script>
+    (function () {
+      var qs = window.location.search || "";
+      var target = "http://127.0.0.1:8787/api/tiktok/callback" + qs;
+      var btn = document.getElementById("btnGo");
+      var msg = document.getElementById("msg");
+      if (qs && (qs.indexOf("code=") !== -1 || qs.indexOf("error=") !== -1)) {
+        btn.href = target;
+        msg.innerHTML = "Kode otorisasi diterima! Mengarahkan otomatis ke <code>127.0.0.1:8787</code>...";
+        window.location.replace(target);
+      } else {
+        msg.innerHTML = "Halaman jembatan OAuth TikTok untuk <strong>Studio v3 @untuknabi</strong> aktif. Mulai proses login dari dashboard lokal kamu.";
+      }
+    })();
+  </script>
+</body>
+</html>
