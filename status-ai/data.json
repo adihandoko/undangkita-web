@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-19 07:08:45 WIB",
-  "updated_at_iso": "2026-12-19T07:08:45+07:00",
+  "updated_at": "2026-12-19 07:10:51 WIB",
+  "updated_at_iso": "2026-12-19T07:10:51+07:00",
   "state": "BUSY",
-  "status_message": "Template Harian 2/6 (short_teaser_long): Merender & menjadwalkan short_daily1_teaser_uhud...",
+  "status_message": "Template Harian 3/6 (short_tokoh_agama): Merender & menjadwalkan short_daily2_tokoh_agama_buya_hamka...",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -330,6 +330,18 @@
   ],
   "history": [
     {
+      "id": "59b8c212",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] 1 Detik Melanggar Pesan Nabi di Bukit Uhud, Kemenangan Berubah Jadi Tragedi!",
+      "youtube_url": "https://www.youtube.com/shorts/hPD3NHr6mCk",
+      "youtube_id": "hPD3NHr6mCk",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-19T10:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-19 07:10:36",
+      "error": ""
+    },
+    {
       "id": "dc08ba23",
       "mode": "long8m_v2",
       "title": "[8M DINAMIS] Perang Uhud (3 H): 1 Detik Melanggar Perintah Nabi, Kemenangan Hampir Mutlak Berubah Jadi Ujian Terberat!",
@@ -555,18 +567,6 @@
       "publish_at": "2026-12-20T12:00:00+07:00",
       "status": "success",
       "created_at": "2026-12-17 05:32:31",
-      "error": ""
-    },
-    {
-      "id": "078b0ed5",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Untuk Kamu yang Lelah Memikul Beban Sendiri — Cara Lembut Nabi Mengobati Lelah Batin Fatimah Az-Zahra",
-      "youtube_url": "https://www.youtube.com/watch?v=eAkx6gUz6h0",
-      "youtube_id": "eAkx6gUz6h0",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-17 05:26:46",
       "error": ""
     }
   ],
