@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-21 04:30:34 WIB",
-  "updated_at_iso": "2026-12-21T04:30:34+07:00",
+  "updated_at": "2026-12-21 04:42:39 WIB",
+  "updated_at_iso": "2026-12-21T04:42:39+07:00",
   "state": "IDLE",
-  "status_message": "Template Harian 6-Pack selesai! 1 Long PUBLIC (OK) + 0/4 Shorts terjadwal. Laptop tetap menyala.",
+  "status_message": "Siap menerima antrean / menunggu jadwal harian",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -18,7 +18,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 226.6,
+  "disk_free_gb": 223.4,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -333,6 +333,54 @@
   ],
   "history": [
     {
+      "id": "26d26dae",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Tak Ada yang Mencari Sahabat Miskin Ini — Kecuali Nabi Muhammad Sendiri yang Menggendongnya...",
+      "youtube_url": "https://www.youtube.com/shorts/dSMRm08JHFc",
+      "youtube_id": "dSMRm08JHFc",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-21T18:45:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-21 04:38:49",
+      "error": ""
+    },
+    {
+      "id": "dec48f2f",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Sudah di Puncak Karier Film, Kenapa Dian Sastro Tetap Kejar Ilmu & Bikin Beasiswa? Cek Hadis Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/w0wbShphD0s",
+      "youtube_id": "w0wbShphD0s",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-21T13:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-21 04:37:30",
+      "error": ""
+    },
+    {
+      "id": "dafdee25",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Di Tengah 100.000 Sahabat yang Bahagia di Arafah, Hanya Abu Bakar yang Menangis Tersedu!",
+      "youtube_url": "https://www.youtube.com/shorts/zs9KQGjuNJI",
+      "youtube_id": "zs9KQGjuNJI",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-21T17:45:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-21 04:35:43",
+      "error": ""
+    },
+    {
+      "id": "f1ed7d83",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] KH. Ahmad Dahlan Mengulang 1 Surat Berkali-kali Sampai Muridnya Turun Membantu Orang Miskin!",
+      "youtube_url": "https://www.youtube.com/shorts/NT2G1NLx5ts",
+      "youtube_id": "NT2G1NLx5ts",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-21T11:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-21 04:34:48",
+      "error": ""
+    },
+    {
       "id": "a1179a20",
       "mode": "long8m_v2",
       "title": "[8M DINAMIS] Haji Wada' (10 H): Khutbah Terakhir Nabi Muhammad, Tangisan Abu Bakar & Pesan Perpisahan yang Menggetarkan Bumi!",
@@ -522,54 +570,6 @@
       "publish_at": "",
       "status": "success",
       "created_at": "2026-12-18 05:02:22",
-      "error": ""
-    },
-    {
-      "id": "41ef59f0",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Di Balik Gaya Nyentriknya, Reza Arap Dikenal Royal Bantu Teman & Berbagi! Ingat Hadis Nabi Ini!",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-18 05:01:07",
-      "error": ""
-    },
-    {
-      "id": "0c950c58",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sibuk Berkarya Tapi Selalu Hadir Main Bareng Anak — Cara Raditya Dika & Teladan Lembut Nabi!",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-18 05:00:02",
-      "error": ""
-    },
-    {
-      "id": "e4f1b6b0",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sudah Sukses Besar Tapi Pilih Hidup Sederhana? Ini Rahasia Qana'ah dari Raditya Dika & Nabi!",
-      "youtube_url": "",
-      "youtube_id": "",
-      "privacy": "local",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-18 04:58:34",
-      "error": ""
-    },
-    {
-      "id": "34d85cc0",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Cara Lembut Nabi Muhammad Merawat & Mendidik Anak — Pelajaran Parenting Paling Menyentuh Sepanjang Sejarah!",
-      "youtube_url": "https://www.youtube.com/watch?v=cmJaPp_Y-q4",
-      "youtube_id": "cmJaPp_Y-q4",
-      "privacy": "private",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-18 04:42:54",
       "error": ""
     }
   ],
