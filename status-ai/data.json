@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-21 04:27:44 WIB",
-  "updated_at_iso": "2026-12-21T04:27:44+07:00",
-  "state": "BUSY",
-  "status_message": "Template Harian 5/6 (short_sahabat): Merender & menjadwalkan short_20261221_4_sahabat_julaybib...",
+  "updated_at": "2026-12-21 04:30:34 WIB",
+  "updated_at_iso": "2026-12-21T04:30:34+07:00",
+  "state": "IDLE",
+  "status_message": "Template Harian 6-Pack selesai! 1 Long PUBLIC (OK) + 0/4 Shorts terjadwal. Laptop tetap menyala.",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -18,7 +18,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 227.8,
+  "disk_free_gb": 226.6,
   "scheduler": {
     "active": true,
     "tasks": [
