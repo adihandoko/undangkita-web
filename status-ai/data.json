@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-19 10:07:48 WIB",
-  "updated_at_iso": "2026-12-19T10:07:48+07:00",
-  "state": "BUSY",
-  "status_message": "Menginstall F5-TTS (CUDA GTX 1650) & mengunduh model F5-TTS-INDO-FINETUNE-V2...",
+  "updated_at": "2026-12-20 07:00:02 WIB",
+  "updated_at_iso": "2026-12-20T07:00:02+07:00",
+  "state": "RUNNING",
+  "status_message": "Memproduksi: Shorts v3 Modern: Topik Trending Otomatis",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -18,14 +18,14 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 240.8,
+  "disk_free_gb": 230.5,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Ready",
-        "next": "2026-12-20 07:00"
+        "state": "Running",
+        "next": "2026-12-21 07:00"
       }
     ]
   },
@@ -333,6 +333,18 @@
   ],
   "history": [
     {
+      "id": "4e969b52",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Dahulu Pemuda Paling Wangi di Makkah — Tapi Kain Kafannya Tak Cukup Menutup Kakinya...",
+      "youtube_url": "https://www.youtube.com/shorts/wFuzNtKL75E",
+      "youtube_id": "wFuzNtKL75E",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-19T17:45:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-19 14:40:53",
+      "error": ""
+    },
+    {
       "id": "620f3347",
       "mode": "short_v3",
       "title": "Sakit Kepala Akibat Nadi Terburu-buru?",
@@ -559,19 +571,7 @@
       "status": "success",
       "created_at": "2026-12-18 04:23:46",
       "error": ""
-    },
-    {
-      "id": "c58d45f8",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sudah Sukses Besar Tapi Pilih Hidup Sederhana? Ini Rahasia Qana'ah dari Raditya Dika & Nabi!",
-      "youtube_url": "https://www.youtube.com/shorts/oBRauERyoRQ",
-      "youtube_id": "oBRauERyoRQ",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T12:00:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-18 04:21:08",
-      "error": ""
     }
   ],
-  "log_tail": "[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 60 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 13 rapid cut 1080x1920 @ 30fps (~2.19s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (28.5 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Doa Gagal Dengar? Ini yang Terlewat!\n  Video     : output\\20261219_070121_shortv3_doa_gagal_dengar_ini_yang_terlewat\\untuknabi_short_v3.mp4 (29.26 MB)\n  Thumbnail : output\\20261219_070121_shortv3_doa_gagal_dengar_ini_yang_terlewat\\thumbnail.png\n[YOUTUBE] Mengunggah 'Doa Gagal Dengar? Ini yang Terlewat! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 13%\n  [Upload] 27%\n  [Upload] 41%\n  [Upload] 54%\n  [Upload] 68%\n  [Upload] 82%\n  [Upload] 95%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/JEIWF3MpwyY\n  YouTube   : https://www.youtube.com/shorts/JEIWF3MpwyY\n========================================================================\n----------------------------------------------------------------\n[2026-12-19 07:02:59] SELESAI SUKSES! https://www.youtube.com/shorts/JEIWF3MpwyY [Jadwal tayang: 2026-12-25T12:00:00+07:00]\n\n[2026-12-19 07:03:15] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-19 07:08:20] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-19 07:13:20] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-19 07:18:20] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-19 07:23:20] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-19 07:28:20] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-19 07:33:20] >>> BATCH VIDEO #2/2 <<<\n[2026-12-19 07:33:20] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-19 07:33:20] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-19T11:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Sakit Kepala Akibat Nadi Terburu-buru?\n  Hook  : SUDUT SEBELUM TIDUR!\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD sinematik untuk rapid cut 2,2 detik...\n  [Footage] Scene 1/12 ('arabic desert horizon twilight') -> pixabay_153976_eclipse_sun_shadow_space.mp4\n  [Footage] Scene 2/12 ('mosque dawn light serene') -> pixabay_227567_mosque_dawn_light_serene.mp4 (cache)\n  [Footage] Scene 3/12 ('sunrise ocean peaceful calm') -> pixabay_237555_sunrise_ocean_peaceful_calm.mp4 (cache)\n  [Footage] Scene 4/12 ('starry sky tranquil dawn') -> pixabay_258799_starry_sky_tranquil_dawn.mp4 (cache)\n  [Footage] Scene 5/12 ('forest sunbeams morning peace') -> pixabay_149455_forest_sunbeams_morning_peace.mp4 (cache)\n  [Footage] Scene 6/12 ('lantern warm dark arabic') -> pixabay_13777_lantern_warm_dark_arabic.mp4 (cache)\n  [Footage] Scene 7/12 ('quran pages warm light') -> pixabay_185096_quran_pages_warm_light.mp4 (cache)\n  [Footage] Scene 8/12 ('palm trees sunset warm sky') -> pixabay_197529_palm_trees_sunset_warm_sky.mp4 (cache)\n  [Footage] Scene 9/12 ('mosque dome golden sunset') -> pixabay_158690_mosque_dome_golden_sunset.mp4 (cache)\n  [Footage] Scene 10/12 ('islamic architecture arches light') -> pixabay_131292_mosque_courtyard_sunlight.mp4\n  [Footage] Scene 11/12 ('desert dunes sunset gold') -> pixabay_233867_desert_dunes_sunset_gold.mp4 (cache)\n  [Footage] Mengunduh media HD -> pixabay_28975_sunrise_desert_palm_silhouette.mp4 ...\n  [Footage] Scene 12/12 ('sunrise desert palm silhouette') -> pixabay_28975_sunrise_desert_palm_silhouette.mp4\n  [Narator] gemini:Fenrir -> durasi padat 26.33 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 60 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 12 rapid cut 1080x1920 @ 30fps (~2.19s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (26.3 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Sakit Kepala Akibat Nadi Terburu-buru?\n  Video     : output\\20261219_073416_shortv3_sakit_kepala_akibat_nadi_terburu_b\\untuknabi_short_v3.mp4 (31.28 MB)\n  Thumbnail : output\\20261219_073416_shortv3_sakit_kepala_akibat_nadi_terburu_b\\thumbnail.png\n[YOUTUBE] Mengunggah 'Sakit Kepala Akibat Nadi Terburu-buru? #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 12%\n  [Upload] 25%\n  [Upload] 38%\n  [Upload] 51%\n  [Upload] 63%\n  [Upload] 76%\n  [Upload] 89%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/JNBWT8Tslpg\n  YouTube   : https://www.youtube.com/shorts/JNBWT8Tslpg\n========================================================================\n----------------------------------------------------------------\n[2026-12-19 07:36:02] SELESAI SUKSES! https://www.youtube.com/shorts/JNBWT8Tslpg [Jadwal tayang: 2026-12-19T11:30:00+07:00]\n\n================================================================\n[2026-12-19 07:36:18] BATCH SELESAI! Total diproses: 2 video."
+  "log_tail": "[2026-12-20 07:00:02] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (11:30, 13:30, 16:30, 17:45, 18:45 WIB)\nAuto-Shutdown   : Mati\n================================================================\n\n[2026-12-20 07:00:02] >>> BATCH VIDEO #1/2 <<<\n[2026-12-20 07:00:02] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-20 07:00:02] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis"
 }
