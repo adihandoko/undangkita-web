@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-21 04:42:39 WIB",
-  "updated_at_iso": "2026-12-21T04:42:39+07:00",
+  "updated_at": "2026-12-21 04:43:46 WIB",
+  "updated_at_iso": "2026-12-21T04:43:46+07:00",
   "state": "IDLE",
-  "status_message": "Siap menerima antrean / menunggu jadwal harian",
+  "status_message": "Selesai: 1 Long PUBLIC (Haji Wada') + 4 Shorts terjadwal YouTube (11:30-18:45 WIB) & terkirim ke Inbox TikTok! Laptop tetap menyala.",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -18,7 +18,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 223.4,
+  "disk_free_gb": 223.5,
   "scheduler": {
     "active": true,
     "tasks": [
