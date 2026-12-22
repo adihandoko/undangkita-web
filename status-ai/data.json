@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-22 01:44:25 WIB",
-  "updated_at_iso": "2026-12-22T01:44:25+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai 22 Des: 1 Long PUBLIC (Perang Badar) + 4 Shorts YT (12:30-18:45 WIB) + 0/4 TikTok Inbox! Laptop tetap menyala.",
+  "updated_at": "2026-12-22 07:00:02 WIB",
+  "updated_at_iso": "2026-12-22T07:00:02+07:00",
+  "state": "RUNNING",
+  "status_message": "Memproduksi: Shorts v3 Modern: Topik Trending Otomatis",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -18,14 +18,14 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 223.4,
+  "disk_free_gb": 222.4,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
-        "state": "Ready",
-        "next": "2026-12-22 07:00"
+        "state": "Running",
+        "next": "2026-12-23 07:00"
       }
     ]
   },
@@ -573,5 +573,5 @@
       "error": ""
     }
   ],
-  "log_tail": "\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (22.7 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Burnout? Nabi SAW Punya Solusinya!\n  Video     : output\\20261222_005758_shortv3_burnout_nabi_saw_punya_solusinya\\untuknabi_short_v3.mp4 (24.09 MB)\n  Thumbnail : output\\20261222_005758_shortv3_burnout_nabi_saw_punya_solusinya\\thumbnail.png\n[YOUTUBE] Mengunggah 'Burnout? Nabi SAW Punya Solusinya! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 16%\n  [Upload] 33%\n  [Upload] 49%\n  [Upload] 66%\n  [Upload] 83%\n  [Upload] 99%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/_hxbLTnrxqs\n  YouTube   : https://www.youtube.com/shorts/_hxbLTnrxqs\n========================================================================\n----------------------------------------------------------------\n[2026-12-22 00:59:29] SELESAI SUKSES! https://www.youtube.com/shorts/_hxbLTnrxqs [Jadwal tayang: 2026-12-22T11:30:00+07:00]\n\n[2026-12-22 00:59:36] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-22 01:04:41] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-22 01:09:41] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-22 01:14:41] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-22 01:19:41] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-22 01:24:41] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-22 01:29:41] >>> BATCH VIDEO #2/2 <<<\n[2026-12-22 01:29:41] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-22 01:29:41] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-22T13:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Persiapkan Ramadhan 2027! Keajaiban Tahajud\n  Hook  : RAMADAN 2027: SIAP?\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD unik (anti-repetitif LRU) untuk rapid cut dinamis...\n  [Footage] Mengunduh media HD baru -> pixabay_262916_sunrise_ocean_peaceful_calm.mp4 ...\n  [Footage] Scene 1/12 ('sunrise ocean peaceful calm') -> pixabay_262916_sunrise_ocean_peaceful_calm.mp4\n  [Footage] Scene 2/12 ('autumn leaves sunlight breeze') -> pixabay_91834_autumn_leaves_sunlight_breeze.mp4 (cache-LRU)\n  [Footage] Scene 3/12 ('mosque dome golden sunset') -> pixabay_158690_mosque_dome_golden_sunset.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_135898_open_book_pages_sunlight.mp4 ...\n  [Footage] Scene 4/12 ('open book pages sunlight') -> pixabay_135898_open_book_pages_sunlight.mp4\n  [Footage] Mengunduh media HD baru -> pixabay_396543_rocky_valley_aerial_dawn.mp4 ...\n  [Footage] Scene 5/12 ('rocky valley aerial dawn') -> pixabay_396543_rocky_valley_aerial_dawn.mp4\n  [Footage] Scene 6/12 ('sunrise desert palm silhouette') -> pixabay_28975_sunrise_desert_palm_silhouette.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_396029_lantern_warm_dark_arabic.mp4 ...\n  [Footage] Scene 7/12 ('lantern warm dark arabic') -> pixabay_396029_lantern_warm_dark_arabic.mp4\n  [Footage] Scene 8/12 ('minaret silhouette twilight sky') -> pixabay_396401_minaret_silhouette_twilight_sky.mp4 (cache-LRU)\n  [Footage] Scene 9/12 ('arabic desert horizon twilight') -> pixabay_262215_arabic_desert_horizon_twilight.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_1101_highway_dawn_mountains.mp4 ...\n  [Footage] Scene 10/12 ('highway dawn mountains') -> pixabay_1101_highway_dawn_mountains.mp4\n  [Footage] Scene 11/12 ('desert dunes sunset gold') -> pixabay_233867_desert_dunes_sunset_gold.mp4 (cache-LRU)\n  [Footage] Scene 12/12 ('calm lake sunrise mist') -> pixabay_154674_calm_lake_sunrise_mist.mp4 (cache-LRU)\n  [Narator] gemini:Fenrir -> durasi padat 30.54 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 63 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 14 rapid cut 1080x1920 @ 30fps (~2.18s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (30.5 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Persiapkan Ramadhan 2027! Keajaiban Tahajud\n  Video     : output\\20261222_013054_shortv3_persiapkan_ramadhan_2027_keajaiban\\untuknabi_short_v3.mp4 (36.83 MB)\n  Thumbnail : output\\20261222_013054_shortv3_persiapkan_ramadhan_2027_keajaiban\\thumbnail.png\n[YOUTUBE] Mengunggah 'Persiapkan Ramadhan 2027! Keajaiban Tahajud #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 10%\n  [Upload] 21%\n  [Upload] 32%\n  [Upload] 43%\n  [Upload] 54%\n  [Upload] 65%\n  [Upload] 76%\n  [Upload] 86%\n  [Upload] 97%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/vCg9HZCjKk4\n  YouTube   : https://www.youtube.com/shorts/vCg9HZCjKk4\n========================================================================\n----------------------------------------------------------------\n[2026-12-22 01:32:51] SELESAI SUKSES! https://www.youtube.com/shorts/vCg9HZCjKk4 [Jadwal tayang: 2026-12-22T13:30:00+07:00]\n\n================================================================\n[2026-12-22 01:32:56] BATCH SELESAI! Total diproses: 2 video."
+  "log_tail": "[2026-12-22 07:00:01] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (11:30, 13:30, 16:30, 17:45, 18:45 WIB)\nAuto-Shutdown   : Mati\n================================================================\n\n[2026-12-22 07:00:01] >>> BATCH VIDEO #1/2 <<<\n[2026-12-22 07:00:02] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-22 07:00:02] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis"
 }
