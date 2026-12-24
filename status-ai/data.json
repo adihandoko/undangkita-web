@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-25 06:12:15 WIB",
-  "updated_at_iso": "2026-12-25T06:12:15+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Jumat 25 Des (Patuh Guardrail): Merender 2 Shorts (07:30 & 18:00 WIB) -> YouTube & TikTok Inbox. Long Video terkunci sampai Senin 28 Des.",
+  "updated_at": "2026-12-25 06:19:04 WIB",
+  "updated_at_iso": "2026-12-25T06:19:04+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Jumat 25 Des: 2 Shorts YT (07:30 & 18:00 WIB -> 3/3 pas!) + 2/2 TikTok Inbox! Long Video berikutnya Senin 28 Des. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 134.9,
+  "disk_free_gb": 134.2,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,30 @@
   ],
   "history": [
     {
+      "id": "4f5b00b8",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Cemas Soal Rezeki & Masa Depan? Pesan Lembut Mbah Moen Ini Langsung Bikin Hati Tenang!",
+      "youtube_url": "https://www.youtube.com/shorts/5qb4GmHNQiI",
+      "youtube_id": "5qb4GmHNQiI",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-25T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-25 06:18:21",
+      "error": ""
+    },
+    {
+      "id": "966a7163",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Satu Waktu Rahasia di Hari Jumat Saat Doa Tidak Tertolak — Tapi Banyak yang Melewatkannya!",
+      "youtube_url": "https://www.youtube.com/shorts/PGyvnOlseEw",
+      "youtube_id": "PGyvnOlseEw",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-25T07:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-25 06:15:27",
+      "error": ""
+    },
+    {
       "id": "4a658958",
       "mode": "short_v3",
       "title": "Rahasia Sukses Pejuang Ujian!",
@@ -543,30 +567,6 @@
       "publish_at": "2026-12-22T18:45:00+07:00",
       "status": "success",
       "created_at": "2026-12-22 01:44:06",
-      "error": ""
-    },
-    {
-      "id": "51ce62f7",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Malam Sebelum Perang Badar: 313 Lawan 1.000 — Doa Nabi Muhammad Sampai Selendangnya Jatuh!",
-      "youtube_url": "https://www.youtube.com/shorts/PShYhMOSzBk",
-      "youtube_id": "PShYhMOSzBk",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T17:45:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 01:41:18",
-      "error": ""
-    },
-    {
-      "id": "ab157282",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Dibesarkan Ibu Tunggal Sejak Bayi — Alasan Reza Rahadian Selalu Menyebut Ibunya di Panggung Terbesar!",
-      "youtube_url": "https://www.youtube.com/shorts/BpbHW9e2H9s",
-      "youtube_id": "BpbHW9e2H9s",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T13:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 01:38:38",
       "error": ""
     }
   ],
