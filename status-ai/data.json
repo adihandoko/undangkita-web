@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-24 07:32:50 WIB",
-  "updated_at_iso": "2026-12-24T07:32:50+07:00",
-  "state": "RUNNING",
-  "status_message": "Memproduksi: Shorts v3 Modern: Topik Trending Otomatis",
+  "updated_at": "2026-12-24 07:35:02 WIB",
+  "updated_at_iso": "2026-12-24T07:35:02+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai: Rahasia Sukses Pejuang Ujian!",
   "batch_count": 6,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -333,6 +333,30 @@
   ],
   "history": [
     {
+      "id": "4a658958",
+      "mode": "short_v3",
+      "title": "Rahasia Sukses Pejuang Ujian!",
+      "youtube_url": "https://www.youtube.com/shorts/I0z_DnGNZRs",
+      "youtube_id": "I0z_DnGNZRs",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-24T16:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-24 07:35:02",
+      "error": ""
+    },
+    {
+      "id": "d37b3f36",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Rahasia Sukses Pejuang Ujian!",
+      "youtube_url": "https://www.youtube.com/shorts/I0z_DnGNZRs",
+      "youtube_id": "I0z_DnGNZRs",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-24T16:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-24 07:35:02",
+      "error": ""
+    },
+    {
       "id": "7cfeb354",
       "mode": "short_v3",
       "title": "Kekuatan Prasangka Baik!",
@@ -547,31 +571,7 @@
       "status": "success",
       "created_at": "2026-12-22 01:38:38",
       "error": ""
-    },
-    {
-      "id": "59e9476c",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Ilmu Tinggi Tapi Tak Punya Adab? Tamparan Lembut KH. Hasyim Asy'ari yang Bikin Kita Merenung!",
-      "youtube_url": "https://www.youtube.com/shorts/XD1UDoi-VXI",
-      "youtube_id": "XD1UDoi-VXI",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T12:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 01:36:04",
-      "error": ""
-    },
-    {
-      "id": "73e599f4",
-      "mode": "long8m_v2",
-      "title": "[8M DINAMIS] Perang Badar (2 H): 313 Pasukan Melawan 1.000 — Doa Nabi Muhammad hingga Selendangnya Jatuh & 1.000 Malaikat!",
-      "youtube_url": "https://www.youtube.com/watch?v=PAuRFsJhu-8",
-      "youtube_id": "PAuRFsJhu-8",
-      "privacy": "public",
-      "publish_at": "",
-      "status": "success",
-      "created_at": "2026-12-22 01:33:28",
-      "error": ""
     }
   ],
-  "log_tail": "[2026-12-24 07:00:02] === MODE BATCH PABRIK KONTEN (scheduler) ===\nTarget          : 2 KONTEN HARIAN\nIstirahat       : 30 menit antar video (Laptop Cool Rest)\nPublish Schedule: AKTIF (11:30, 13:30, 16:30, 17:45, 18:45 WIB)\nAuto-Shutdown   : Mati\n================================================================\n\n[2026-12-24 07:00:02] >>> BATCH VIDEO #1/2 <<<\n[2026-12-24 07:00:02] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-24 07:00:02] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-24T13:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Kekuatan Prasangka Baik!\n  Hook  : NABI S.A.W. SESUAI PRASANKU!\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD unik (anti-repetitif LRU) untuk rapid cut dinamis...\n  [Footage] Mengunduh media HD baru -> pixabay_24746_holding_hands_sunset.mp4 ...\n  [Footage] Scene 1/12 ('holding hands sunset') -> pixabay_24746_holding_hands_sunset.mp4\n  [Footage] Scene 2/12 ('train window view sunrise') -> pixabay_391480_train_window_view_sunrise.mp4 (cache-LRU)\n  [Footage] Scene 3/12 ('lantern warm dark arabic') -> pixabay_30087_lantern_warm_dark_arabic.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_203406_mountain_peak_sunrise_clouds.mp4 ...\n  [Footage] Scene 4/12 ('mountain peak sunrise clouds') -> pixabay_203406_mountain_peak_sunrise_clouds.mp4\n  [Footage] Scene 5/12 ('coffee cup desk morning') -> pixabay_388514_coffee_cup_desk_morning.mp4 (cache-LRU)\n  [Footage] Scene 6/12 ('camel desert caravan sunset') -> pixabay_284566_camel_desert_caravan_sunset.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_91095_mosque_courtyard_sunlight.mp4 ...\n  [Footage] Scene 7/12 ('mosque courtyard sunlight') -> pixabay_91095_mosque_courtyard_sunlight.mp4\n  [Footage] Scene 8/12 ('calm lake sunrise mist') -> pixabay_164777_calm_lake_sunrise_mist.mp4 (cache-LRU)\n  [Footage] Scene 9/12 ('minaret silhouette twilight sky') -> pixabay_10737_minaret_silhouette_twilight_sky.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_289855_mountain_cliff_shadow_sunset.mp4 ...\n  [Footage] Scene 10/12 ('mountain cliff shadow sunset') -> pixabay_289855_mountain_cliff_shadow_sunset.mp4\n  [Footage] Scene 11/12 ('city bokeh lights night') -> pixabay_397459_city_bokeh_lights_night.mp4 (cache-LRU)\n  [Footage] Scene 12/12 ('waterfall mist morning light') -> pixabay_397171_waterfall_mist_morning_light.mp4 (cache-LRU)\n  [Narator] gemini:Fenrir -> durasi padat 30.75 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 70 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 14 rapid cut 1080x1920 @ 30fps (~2.20s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_cinematic_pulse.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (30.7 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Kekuatan Prasangka Baik!\n  Video     : output\\20261224_070055_shortv3_kekuatan_prasangka_baik\\untuknabi_short_v3.mp4 (33.59 MB)\n  Thumbnail : output\\20261224_070055_shortv3_kekuatan_prasangka_baik\\thumbnail.png\n[YOUTUBE] Mengunggah 'Kekuatan Prasangka Baik! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 11%\n  [Upload] 23%\n  [Upload] 35%\n  [Upload] 47%\n  [Upload] 59%\n  [Upload] 71%\n  [Upload] 83%\n  [Upload] 95%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/lHyH9PFRLV8\n  YouTube   : https://www.youtube.com/shorts/lHyH9PFRLV8\n========================================================================\n----------------------------------------------------------------\n[2026-12-24 07:02:39] SELESAI SUKSES! https://www.youtube.com/shorts/lHyH9PFRLV8 [Jadwal tayang: 2026-12-24T13:30:00+07:00]\n\n[2026-12-24 07:02:45] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-24 07:07:49] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-24 07:12:49] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-24 07:17:49] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-24 07:22:50] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-24 07:27:50] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-24 07:32:50] >>> BATCH VIDEO #2/2 <<<\n[2026-12-24 07:32:50] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-24 07:32:50] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis"
+  "log_tail": "[VIDEO] Merender 14 rapid cut 1080x1920 @ 30fps (~2.20s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_cinematic_pulse.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (30.7 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Kekuatan Prasangka Baik!\n  Video     : output\\20261224_070055_shortv3_kekuatan_prasangka_baik\\untuknabi_short_v3.mp4 (33.59 MB)\n  Thumbnail : output\\20261224_070055_shortv3_kekuatan_prasangka_baik\\thumbnail.png\n[YOUTUBE] Mengunggah 'Kekuatan Prasangka Baik! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 11%\n  [Upload] 23%\n  [Upload] 35%\n  [Upload] 47%\n  [Upload] 59%\n  [Upload] 71%\n  [Upload] 83%\n  [Upload] 95%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/lHyH9PFRLV8\n  YouTube   : https://www.youtube.com/shorts/lHyH9PFRLV8\n========================================================================\n----------------------------------------------------------------\n[2026-12-24 07:02:39] SELESAI SUKSES! https://www.youtube.com/shorts/lHyH9PFRLV8 [Jadwal tayang: 2026-12-24T13:30:00+07:00]\n\n[2026-12-24 07:02:45] ❄️ ISTIRAHAT LAPTOP 30 MENIT sebelum video berikutnya...\n[2026-12-24 07:07:49] ❄️ Masih istirahat laptop... sisa 25 menit lagi.\n[2026-12-24 07:12:49] ❄️ Masih istirahat laptop... sisa 20 menit lagi.\n[2026-12-24 07:17:49] ❄️ Masih istirahat laptop... sisa 15 menit lagi.\n[2026-12-24 07:22:50] ❄️ Masih istirahat laptop... sisa 10 menit lagi.\n[2026-12-24 07:27:50] ❄️ Masih istirahat laptop... sisa 5 menit lagi.\n\n[2026-12-24 07:32:50] >>> BATCH VIDEO #2/2 <<<\n[2026-12-24 07:32:50] SHORTS v3 MODERN (scheduler): AI Lokal Ollama + Kinetic Karaoke + Musik Modern...\n[2026-12-24 07:32:50] MEMULAI PRODUKSI — Shorts v3 Modern: Topik Trending Otomatis\nMode Adem (Cool Mode): AKTIF (Low Priority + 4 Threads)\nAuto-Upload YouTube  : AKTIF (Publish Schedule -> 2026-12-24T16:30:00+07:00)\n----------------------------------------------------------------\n[AI LOKAL OLLAMA] Menulis skrip Shorts v3 dengan gemma3:4b (0 token API)...\n========================================================================\n  UNTUK NABI � SHORTS TEMPLATE v3 (KINETIC HOOK + WHISPER KARAOKE)\n  Judul : Rahasia Sukses Pejuang Ujian!\n  Hook  : DOA NABI MUSA!\n========================================================================\n[FOOTAGE] Mengambil 12 klip HD unik (anti-repetitif LRU) untuk rapid cut dinamis...\n  [Footage] Mengunduh media HD baru -> pixabay_201319_desert_wind_sand_golden_hour.mp4 ...\n  [Footage] Scene 1/12 ('desert wind sand golden hour') -> pixabay_201319_desert_wind_sand_golden_hour.mp4\n  [Footage] Scene 2/12 ('mountain peak sunrise clouds') -> pixabay_203406_mountain_peak_sunrise_clouds.mp4 (cache-LRU)\n  [Footage] Scene 3/12 ('camel desert caravan sunset') -> pixabay_248445_camel_desert_caravan_sunset.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_9825_hourglass_sand_time_close_up.mp4 ...\n  [Footage] Scene 4/12 ('hourglass sand time close up') -> pixabay_9825_hourglass_sand_time_close_up.mp4\n  [Footage] Scene 5/12 ('raindrops glass window night') -> pixabay_396571_raindrops_glass_window_night.mp4 (cache-LRU)\n  [Footage] Scene 6/12 ('forest sunbeams morning peace') -> pixabay_382584_forest_sunbeams_morning_peace.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_397382_autumn_leaves_sunlight_breeze.mp4 ...\n  [Footage] Scene 7/12 ('autumn leaves sunlight breeze') -> pixabay_397382_autumn_leaves_sunlight_breeze.mp4\n  [Footage] Scene 8/12 ('coffee cup desk morning') -> pixabay_45358_coffee_cup_desk_morning.mp4 (cache-LRU)\n  [Footage] Scene 9/12 ('desert dunes sunset gold') -> pixabay_394739_desert_dunes_sunset_gold.mp4 (cache-LRU)\n  [Footage] Mengunduh media HD baru -> pixabay_396137_waterfall_mist_morning_light.mp4 ...\n  [Footage] Scene 10/12 ('waterfall mist morning light') -> pixabay_396137_waterfall_mist_morning_light.mp4\n  [Footage] Scene 11/12 ('bridge skyline sunset twilight') -> pixabay_396601_bridge_skyline_sunset_twilight.mp4 (cache-LRU)\n  [Footage] Scene 12/12 ('mosque dome golden sunset') -> pixabay_396136_mosque_dome_golden_sunset.mp4 (cache-LRU)\n  [Narator] gemini:Fenrir -> durasi padat 28.27 detik!\n[WHISPER LOCAL] Menyelaraskan timestamp per-kata untuk Kinetic Karaoke Captions...\n  [Whisper] 63 kata tersinkronisasi (presisi �0.05 dtk)!\n[VIDEO] Merender 13 rapid cut 1080x1920 @ 30fps (~2.17s/cut, GPU NVENC (h264_nvenc))...\n  [Backsound] modern_lofi_chill.wav (normalized -16 LUFS, rich audible mix!)\n[FINAL] Menyatukan Kinetic Word-by-Word Karaoke + audio master ke MP4 9:16...\n\n========================================================================\n  SELESAI! SHORTS TEMPLATE v3 (28.3 DETIK, 1080x1920) SIAP!\n========================================================================\n  Judul     : Rahasia Sukses Pejuang Ujian!\n  Video     : output\\20261224_073337_shortv3_rahasia_sukses_pejuang_ujian\\untuknabi_short_v3.mp4 (34.55 MB)\n  Thumbnail : output\\20261224_073337_shortv3_rahasia_sukses_pejuang_ujian\\thumbnail.png\n[YOUTUBE] Mengunggah 'Rahasia Sukses Pejuang Ujian! #shorts #untuknabi #kisahnabi' (private)...\n[YOUTUBE] Hashtag aktif: #shorts #untuknabi #kisahnabi #hadissahih #doa #islami #hikmah #teladannabi\n  [Upload] 11%\n  [Upload] 23%\n  [Upload] 34%\n  [Upload] 46%\n  [Upload] 57%\n  [Upload] 69%\n  [Upload] 81%\n  [Upload] 92%\n[YOUTUBE] BERHASIL DIUPLOAD! Link: https://www.youtube.com/shorts/I0z_DnGNZRs\n  YouTube   : https://www.youtube.com/shorts/I0z_DnGNZRs\n========================================================================\n----------------------------------------------------------------\n[2026-12-24 07:35:02] SELESAI SUKSES! https://www.youtube.com/shorts/I0z_DnGNZRs [Jadwal tayang: 2026-12-24T16:30:00+07:00]"
 }
