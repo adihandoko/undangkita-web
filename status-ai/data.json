@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-26 05:58:11 WIB",
-  "updated_at_iso": "2026-12-26T05:58:11+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai Sabtu 26 Des: 2 Shorts YT (12:00 & 18:00 WIB) + 2/2 TikTok Inbox! Long Video berikutnya Senin 28 Des. Tanpa shutdown.",
+  "updated_at": "2026-12-26 06:11:52 WIB",
+  "updated_at_iso": "2026-12-26T06:11:52+07:00",
+  "state": "RUNNING",
+  "status_message": "Sprint 2 Minggu Hari 1: Merender Short Doa Nabi Musa (QS. Al-Qashash 24) untuk slot 07:30 WIB (YT 3/3, tanpa TikTok krn sudah 2/2). Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 129.9,
+  "disk_free_gb": 129.5,
   "scheduler": {
     "active": true,
     "tasks": [
