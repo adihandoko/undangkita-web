@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-25 06:19:04 WIB",
-  "updated_at_iso": "2026-12-25T06:19:04+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai Jumat 25 Des: 2 Shorts YT (07:30 & 18:00 WIB -> 3/3 pas!) + 2/2 TikTok Inbox! Long Video berikutnya Senin 28 Des. Tanpa shutdown.",
+  "updated_at": "2026-12-26 05:52:23 WIB",
+  "updated_at_iso": "2026-12-26T05:52:23+07:00",
+  "state": "RUNNING",
+  "status_message": "Batch Sabtu 26 Des (Patuh Guardrail): Merender 2 Shorts (12:00 & 18:00 WIB) -> YouTube & TikTok Inbox. Long Video berikutnya Senin 28 Des.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,14 +15,14 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 134.2,
+  "disk_free_gb": 130.2,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
         "state": "Disabled",
-        "next": "2026-12-25 07:00"
+        "next": "2026-12-26 07:00"
       }
     ]
   },
