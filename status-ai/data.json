@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-26 05:52:23 WIB",
-  "updated_at_iso": "2026-12-26T05:52:23+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Sabtu 26 Des (Patuh Guardrail): Merender 2 Shorts (12:00 & 18:00 WIB) -> YouTube & TikTok Inbox. Long Video berikutnya Senin 28 Des.",
+  "updated_at": "2026-12-26 05:58:11 WIB",
+  "updated_at_iso": "2026-12-26T05:58:11+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Sabtu 26 Des: 2 Shorts YT (12:00 & 18:00 WIB) + 2/2 TikTok Inbox! Long Video berikutnya Senin 28 Des. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 130.2,
+  "disk_free_gb": 129.9,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,54 @@
   ],
   "history": [
     {
+      "id": "19d3756e",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Bertahun-Tahun Setelah Khadijah Wafat, Ini Kebiasaan Lembut Nabi yang Bikin Hati Bergetar!",
+      "youtube_url": "https://www.youtube.com/shorts/aVrqsc9I-hM",
+      "youtube_id": "aVrqsc9I-hM",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-26T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-26 05:57:33",
+      "error": ""
+    },
+    {
+      "id": "e48b70c6",
+      "mode": "short_v3_kinetic",
+      "title": "Bertahun-Tahun Setelah Khadijah Wafat, Ini Kebiasaan Lembut Nabi yang Bikin Hati Bergetar!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-26 05:57:04",
+      "error": ""
+    },
+    {
+      "id": "c6f15406",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Kenapa Ceramah KH. Zainuddin MZ Dicintai Semua Kalangan? Ternyata Ini Sunnah Nabi yang Beliau Pegang!",
+      "youtube_url": "https://www.youtube.com/shorts/9n-E2XoYDow",
+      "youtube_id": "9n-E2XoYDow",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-26T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-26 05:54:57",
+      "error": ""
+    },
+    {
+      "id": "8fac212a",
+      "mode": "short_v3_kinetic",
+      "title": "Kenapa Ceramah KH. Zainuddin MZ Dicintai Semua Kalangan? Ternyata Ini Sunnah Nabi yang Beliau Pegang!",
+      "youtube_url": "",
+      "youtube_id": "",
+      "privacy": "local",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-26 05:54:24",
+      "error": ""
+    },
+    {
       "id": "4f5b00b8",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Cemas Soal Rezeki & Masa Depan? Pesan Lembut Mbah Moen Ini Langsung Bikin Hati Tenang!",
@@ -519,54 +567,6 @@
       "publish_at": "2026-12-23T11:30:00+07:00",
       "status": "success",
       "created_at": "2026-12-22 07:34:50",
-      "error": ""
-    },
-    {
-      "id": "6157d2e4",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Rezeki Seret? Utang Belum Beres?",
-      "youtube_url": "https://www.youtube.com/shorts/sBUokMJ3OQw",
-      "youtube_id": "sBUokMJ3OQw",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T11:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 07:34:50",
-      "error": ""
-    },
-    {
-      "id": "7c09b94f",
-      "mode": "short_v3",
-      "title": "Doa Tak Diumbul? Ini yang Terjadi!",
-      "youtube_url": "https://www.youtube.com/shorts/6c1pcubWQa0",
-      "youtube_id": "6c1pcubWQa0",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T16:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 07:02:19",
-      "error": ""
-    },
-    {
-      "id": "557384b5",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Doa Tak Diumbul? Ini yang Terjadi!",
-      "youtube_url": "https://www.youtube.com/shorts/6c1pcubWQa0",
-      "youtube_id": "6c1pcubWQa0",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T16:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 07:02:19",
-      "error": ""
-    },
-    {
-      "id": "1bf67c59",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Rela Menyerahkan Seluruh Hartanya di Makkah Demi Bertemu Nabi — Lihat Sambutan Rasulullah!",
-      "youtube_url": "https://www.youtube.com/shorts/-PtJDIh1HHM",
-      "youtube_id": "-PtJDIh1HHM",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-22T18:45:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-22 01:44:06",
       "error": ""
     }
   ],
