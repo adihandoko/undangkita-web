@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-27 10:33:38 WIB",
-  "updated_at_iso": "2026-12-27T10:33:38+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Minggu 27 Des (Sprint Hari 2 · Patuh Guardrail): Merender 2 Shorts (12:00 & 18:00 WIB) -> YouTube & TikTok Inbox. Long Video berikutnya Senin 28 Des.",
+  "updated_at": "2026-12-27 10:40:25 WIB",
+  "updated_at_iso": "2026-12-27T10:40:25+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Minggu 27 Des: 2 Shorts YT (12:00 & 18:00 WIB) + 2/2 TikTok Inbox! Long Video berikutnya Senin 28 Des. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 131.5,
+  "disk_free_gb": 131.1,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,30 @@
   ],
   "history": [
     {
+      "id": "2a5d8763",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] 10 Tahun Jadi Pelayan, Anas bin Malik Tak Pernah Sekali Pun Dimarahi Nabi! Ini Rahasia Rumah Tenang",
+      "youtube_url": "https://www.youtube.com/shorts/ksrpEiATqkc",
+      "youtube_id": "ksrpEiATqkc",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-27T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-27 10:39:49",
+      "error": ""
+    },
+    {
+      "id": "c58bbc52",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Terlilit Utang & Cemas Batin? Amalkan Doa Nabi Muhammad Ini Pagi dan Petang!",
+      "youtube_url": "https://www.youtube.com/shorts/ZcWITfwNxkU",
+      "youtube_id": "ZcWITfwNxkU",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-27T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-27 10:36:45",
+      "error": ""
+    },
+    {
       "id": "77520ff8",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Lagi Cari Kerja, Rezeki, atau Jodoh? Jangan Panik — Amalkan Doa Nabi Musa Ini Sekarang!",
@@ -543,30 +567,6 @@
       "publish_at": "2026-12-23T17:45:00+07:00",
       "status": "success",
       "created_at": "2026-12-23 05:53:01",
-      "error": ""
-    },
-    {
-      "id": "6d1d3f57",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Sedang di Puncak Popularitas Film, Kenapa Iqbaal Ramadhan Justru Pilih Fokus Kuliah & Jauhi Sensasi?",
-      "youtube_url": "https://www.youtube.com/shorts/ic5bNhCUXU0",
-      "youtube_id": "ic5bNhCUXU0",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T13:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 05:50:14",
-      "error": ""
-    },
-    {
-      "id": "86b76689",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Difitnah & Dijatuhkan dari Kekuasaan, Kenapa Gus Dur Tetap Tersenyum dan Memilih Memaafkan?",
-      "youtube_url": "https://www.youtube.com/shorts/QcpKc1TjCzI",
-      "youtube_id": "QcpKc1TjCzI",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T12:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 05:48:06",
       "error": ""
     }
   ],
