@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-28 03:57:06 WIB",
-  "updated_at_iso": "2026-12-28T03:57:06+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Senin 28 Des (Minggu 53 · Sprint Hari 3): Merender 1 Long PUBLIC (4 Doa Para Nabi) + 3 Shorts YT (08:00, 12:30, 18:00) + 2 TikTok Inbox (tanpa teaser). Tanpa shutdown.",
+  "updated_at": "2026-12-28 04:58:55 WIB",
+  "updated_at_iso": "2026-12-28T04:58:55+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Senin 28 Des: 1 Long PUBLIC (4 Doa Para Nabi) + 3 Shorts YT (08:00, 12:30, 18:00) + 2/2 TikTok Inbox (tanpa teaser)! Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 129.3,
+  "disk_free_gb": 127.6,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,54 @@
   ],
   "history": [
     {
+      "id": "73174634",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Hafalkan 4 Doa Para Nabi di Saat Paling Terjepit — Tonton Versi Lengkapnya!",
+      "youtube_url": "https://www.youtube.com/shorts/cYTSK6O7xnU",
+      "youtube_id": "cYTSK6O7xnU",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-28T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-28 04:58:09",
+      "error": ""
+    },
+    {
+      "id": "cd6903d8",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Baru Kehilangan Sesuatu yang Berharga? Amalkan Doa Nabi untuk Ummu Salamah Ini!",
+      "youtube_url": "https://www.youtube.com/shorts/bJ0-6_I87yE",
+      "youtube_id": "bJ0-6_I87yE",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-28T12:30:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-28 04:56:01",
+      "error": ""
+    },
+    {
+      "id": "bdbde298",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Jalan Hidup Terasa Buntu Total? Ini Doa Nabi Yunus yang Dijamin Nabi Pasti Dikabulkan!",
+      "youtube_url": "https://www.youtube.com/shorts/IhsWL2QNwU8",
+      "youtube_id": "IhsWL2QNwU8",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-28T08:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-28 04:52:58",
+      "error": ""
+    },
+    {
+      "id": "2fbcff70",
+      "mode": "long8m_v2",
+      "title": "[8M DINAMIS] 4 Doa Para Nabi di Saat Paling Terjepit (Musa, Yunus, Ayyub & Nabi Muhammad SAW) — 100% Sahih!",
+      "youtube_url": "https://www.youtube.com/watch?v=UHthZOWT8ig",
+      "youtube_id": "UHthZOWT8ig",
+      "privacy": "public",
+      "publish_at": "",
+      "status": "success",
+      "created_at": "2026-12-28 04:17:00",
+      "error": ""
+    },
+    {
       "id": "2a5d8763",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] 10 Tahun Jadi Pelayan, Anas bin Malik Tak Pernah Sekali Pun Dimarahi Nabi! Ini Rahasia Rumah Tenang",
@@ -519,54 +567,6 @@
       "publish_at": "2026-12-24T11:30:00+07:00",
       "status": "success",
       "created_at": "2026-12-23 07:35:16",
-      "error": ""
-    },
-    {
-      "id": "86fc7221",
-      "mode": "short_v3",
-      "title": "Cemas Masa Depan? Ini Solusi Rasul!",
-      "youtube_url": "https://www.youtube.com/shorts/RO_HVtqi4ds",
-      "youtube_id": "RO_HVtqi4ds",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T16:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 07:02:53",
-      "error": ""
-    },
-    {
-      "id": "5a86cced",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Cemas Masa Depan? Ini Solusi Rasul!",
-      "youtube_url": "https://www.youtube.com/shorts/RO_HVtqi4ds",
-      "youtube_id": "RO_HVtqi4ds",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T16:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 07:02:53",
-      "error": ""
-    },
-    {
-      "id": "e3cd1712",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Anak Bangsawan yang Rela Dijual Jadi Budak Demi Bertemu Nabi — Kisah Haru Salman Al-Farisi!",
-      "youtube_url": "https://www.youtube.com/shorts/aFq3JHxk-vQ",
-      "youtube_id": "aFq3JHxk-vQ",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T18:45:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 05:56:19",
-      "error": ""
-    },
-    {
-      "id": "60d2047a",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Dilempari Batu di Thaif Sampai Sandalnya Berdarah — Lihat Jawaban Nabi ke Malaikat Penjaga Gunung!",
-      "youtube_url": "https://www.youtube.com/shorts/dbvGJ0qReYY",
-      "youtube_id": "dbvGJ0qReYY",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-23T17:45:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 05:53:01",
       "error": ""
     }
   ],
