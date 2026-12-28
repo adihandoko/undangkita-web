@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-29 05:27:40 WIB",
-  "updated_at_iso": "2026-12-29T05:27:40+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Selasa 29 Des (Sprint Hari 4 · Patuh Guardrail): Merender 2 Shorts (12:00 & 18:00 WIB) -> YouTube & TikTok Inbox. Long Video berikutnya Kamis 31 Des.",
+  "updated_at": "2026-12-29 05:34:22 WIB",
+  "updated_at_iso": "2026-12-29T05:34:22+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Selasa 29 Des: 2 Shorts YT (12:00 & 18:00 WIB) + 2/2 TikTok Inbox! Long Video berikutnya Kamis 31 Des. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 126.1,
+  "disk_free_gb": 125.8,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,30 @@
   ],
   "history": [
     {
+      "id": "d68f2bba",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Hati Gelisah & Sulit Tidur Malam? Tiru Kebiasaan 3 Qul Nabi Muhammad Sebelum Memejamkan Mata!",
+      "youtube_url": "https://www.youtube.com/shorts/y4bUH4QDE4k",
+      "youtube_id": "y4bUH4QDE4k",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-29T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-29 05:33:43",
+      "error": ""
+    },
+    {
+      "id": "0c354960",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Lelah Batin & Fisik Tapi Tak Bisa Mengeluh? Amalan 1 Menit Nabi untuk Fatimah Ini Solusinya!",
+      "youtube_url": "https://www.youtube.com/shorts/FZYlLLm3weg",
+      "youtube_id": "FZYlLLm3weg",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-29T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-29 05:30:38",
+      "error": ""
+    },
+    {
       "id": "73174634",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Hafalkan 4 Doa Para Nabi di Saat Paling Terjepit — Tonton Versi Lengkapnya!",
@@ -543,30 +567,6 @@
       "publish_at": "2026-12-24T13:30:00+07:00",
       "status": "success",
       "created_at": "2026-12-24 07:02:39",
-      "error": ""
-    },
-    {
-      "id": "b6904e24",
-      "mode": "short_v3",
-      "title": "Rahasia Kekuatan Kata Baik!",
-      "youtube_url": "https://www.youtube.com/shorts/3N7FH7hHpgU",
-      "youtube_id": "3N7FH7hHpgU",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-24T11:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 07:35:17",
-      "error": ""
-    },
-    {
-      "id": "ceaaad14",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Rahasia Kekuatan Kata Baik!",
-      "youtube_url": "https://www.youtube.com/shorts/3N7FH7hHpgU",
-      "youtube_id": "3N7FH7hHpgU",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-24T11:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-23 07:35:16",
       "error": ""
     }
   ],
