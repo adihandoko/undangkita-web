@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-30 05:21:59 WIB",
-  "updated_at_iso": "2026-12-30T05:21:59+07:00",
-  "state": "RUNNING",
-  "status_message": "Batch Rabu 30 Des (Sprint Hari 5 · YouTube Shorts saja, skip TikTok): Merender 2 Shorts (12:00 & 18:00 WIB). Tanpa shutdown.",
+  "updated_at": "2026-12-30 05:27:05 WIB",
+  "updated_at_iso": "2026-12-30T05:27:05+07:00",
+  "state": "IDLE",
+  "status_message": "Selesai Rabu 30 Des: 2 Shorts YT terjadwal (12:00 & 18:00 WIB), TikTok di-skip sesuai permintaan. Long Video besok Kamis 31 Des. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 126.8,
+  "disk_free_gb": 126.6,
   "scheduler": {
     "active": true,
     "tasks": [
@@ -330,6 +330,30 @@
   ],
   "history": [
     {
+      "id": "3f547401",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] Jangan Keluar Rumah Sebelum Baca Doa 10 Detik Ini — Malaikat Langsung Menjagamu!",
+      "youtube_url": "https://www.youtube.com/shorts/Gbvd3wPGEek",
+      "youtube_id": "Gbvd3wPGEek",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-30T18:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-30 05:27:02",
+      "error": ""
+    },
+    {
+      "id": "5b3dd912",
+      "mode": "short_v3_kinetic",
+      "title": "[V3 KINETIC] 3 Waktu Doa Paling Mustajab Setiap Hari — Tapi Hampir Semua Orang Melewatkannya!",
+      "youtube_url": "https://www.youtube.com/shorts/Oq-hM6sqvbk",
+      "youtube_id": "Oq-hM6sqvbk",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-30T12:00:00+07:00",
+      "status": "success",
+      "created_at": "2026-12-30 05:24:39",
+      "error": ""
+    },
+    {
       "id": "d68f2bba",
       "mode": "short_v3_kinetic",
       "title": "[V3 KINETIC] Hati Gelisah & Sulit Tidur Malam? Tiru Kebiasaan 3 Qul Nabi Muhammad Sebelum Memejamkan Mata!",
@@ -543,30 +567,6 @@
       "publish_at": "2026-12-24T16:30:00+07:00",
       "status": "success",
       "created_at": "2026-12-24 07:35:02",
-      "error": ""
-    },
-    {
-      "id": "7cfeb354",
-      "mode": "short_v3",
-      "title": "Kekuatan Prasangka Baik!",
-      "youtube_url": "https://www.youtube.com/shorts/lHyH9PFRLV8",
-      "youtube_id": "lHyH9PFRLV8",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-24T13:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-24 07:02:39",
-      "error": ""
-    },
-    {
-      "id": "631632df",
-      "mode": "short_v3_kinetic",
-      "title": "[V3 KINETIC] Kekuatan Prasangka Baik!",
-      "youtube_url": "https://www.youtube.com/shorts/lHyH9PFRLV8",
-      "youtube_id": "lHyH9PFRLV8",
-      "privacy": "scheduled",
-      "publish_at": "2026-12-24T13:30:00+07:00",
-      "status": "success",
-      "created_at": "2026-12-24 07:02:39",
       "error": ""
     }
   ],
