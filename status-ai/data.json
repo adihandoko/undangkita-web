@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-30 05:27:05 WIB",
-  "updated_at_iso": "2026-12-30T05:27:05+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai Rabu 30 Des: 2 Shorts YT terjadwal (12:00 & 18:00 WIB), TikTok di-skip sesuai permintaan. Long Video besok Kamis 31 Des. Tanpa shutdown.",
+  "updated_at": "2026-12-30 05:36:28 WIB",
+  "updated_at_iso": "2026-12-30T05:36:28+07:00",
+  "state": "RUNNING",
+  "status_message": "Percobaan Long Video (Rabu 30 Des · 2/3 Minggu 53): Merender Refleksi Akhir Tahun Hijrah & Gua Tsur (10 menit, PUBLIC + Smart TV). Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,7 +15,7 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 126.6,
+  "disk_free_gb": 126.3,
   "scheduler": {
     "active": true,
     "tasks": [
