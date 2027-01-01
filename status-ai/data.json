@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2027-01-01 20:24:55 WIB",
-  "updated_at_iso": "2027-01-01T20:24:55+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai Batch Awal 2027: 2 Shorts + Kartu Doa Arab Utuh terjadwal Sabtu 2 Jan (12:00 & 18:00 WIB) + 2/2 TikTok Inbox! Tanpa shutdown.",
+  "updated_at": "2027-01-02 06:55:05 WIB",
+  "updated_at_iso": "2027-01-02T06:55:05+07:00",
+  "state": "RUNNING",
+  "status_message": "Batch Sabtu 2 Jan 2027 (3/3 Long Minggu Ini): Merender Long PUBLIC (Pembuka Pintu Rezeki & Berkah Rumah Tangga) + 1 Teaser Short 08:00 WIB (Kartu Doa Arab). Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
