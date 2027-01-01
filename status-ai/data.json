@@ -1,9 +1,9 @@
 {
   "channel": "@untuknabi",
-  "updated_at": "2026-12-30 05:56:04 WIB",
-  "updated_at_iso": "2026-12-30T05:56:04+07:00",
-  "state": "IDLE",
-  "status_message": "Selesai Long Video Hijrah & Gua Tsur PUBLIC: https://www.youtube.com/watch?v=yuwtFw4Q-yw. Laptop tetap menyala.",
+  "updated_at": "2027-01-01 20:18:54 WIB",
+  "updated_at_iso": "2027-01-01T20:18:54+07:00",
+  "state": "RUNNING",
+  "status_message": "Batch 2027 (Jumat malam 1 Jan -> jadwal Sabtu 2 Jan 12:00 & 18:00 WIB): Merender 2 Shorts + Kartu Doa Arab Utuh -> YouTube & TikTok Inbox. Tanpa shutdown.",
   "batch_count": 2,
   "cooldown_minutes": 15,
   "publish_slots": [
@@ -15,14 +15,14 @@
   "cool_mode": true,
   "stt_engine": "faster-whisper (lokal)",
   "music_count": 14,
-  "disk_free_gb": 125.0,
+  "disk_free_gb": 123.1,
   "scheduler": {
     "active": true,
     "tasks": [
       {
         "name": "UntukNabi_PabrikKonten_Batch4",
         "state": "Disabled",
-        "next": "2026-12-30 07:00"
+        "next": "2027-01-02 07:00"
       }
     ]
   },
